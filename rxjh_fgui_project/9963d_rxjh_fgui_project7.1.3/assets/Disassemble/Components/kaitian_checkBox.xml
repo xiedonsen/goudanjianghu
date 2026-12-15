@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="32,32">
+  <controller name="isSelected" exported="true" pages="0,不选中,1,选中" selected="0"/>
+  <displayList>
+    <image id="n0_ktc" name="n0" src="ktdzkd2" fileName="Images/duanzao/kuangdi2.png" xy="0,0"/>
+    <image id="n1_ktc" name="n1" src="ktdzgou" fileName="Images/duanzao/gou.png" xy="0,0">
+      <gearDisplay controller="isSelected" pages="1"/>
+    </image>
+  </displayList>
+</component>

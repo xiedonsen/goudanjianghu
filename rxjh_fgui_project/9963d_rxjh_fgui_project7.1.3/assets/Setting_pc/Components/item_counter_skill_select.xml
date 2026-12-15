@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="35,35" extention="Button">
+  <displayList>
+    <image id="n32_gnrf" name="n32" src="emvc3r" fileName="image/icon_item1.png" pkg="qa9a7rit" xy="0,0" size="35,35">
+      <relation target="" sidePair="width-width,height-height,center-center,middle-middle"/>
+    </image>
+    <loader id="n33_gnrf" name="icon" xy="2,2" size="31,31" url="ui://ugfowotktj4vy" align="center" vAlign="middle" fill="scaleFree" shrinkOnly="true" clearOnPublish="true">
+      <relation target="" sidePair="width-width,height-height,center-center,middle-middle"/>
+    </loader>
+    <image id="n35_gnrf" name="select" src="gnrf6w" fileName="Images/item_skill_select.png" xy="0,0" size="35,35" visible="false">
+      <relation target="" sidePair="width-width,height-height,center-center,middle-middle"/>
+    </image>
+  </displayList>
+  <Button/>
+</component>

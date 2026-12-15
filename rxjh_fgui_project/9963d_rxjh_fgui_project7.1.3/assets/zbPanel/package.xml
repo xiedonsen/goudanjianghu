@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="hecm0vno">
+  <resources>
+    <component id="9sl90" name="zbmb.xml" path="/" exported="true"/>
+    <component id="9sl91" name="itemRoot.xml" path="/Components/" exported="true"/>
+    <image id="9sl92" name="btn_second_green.png" path="/Images/" exported="true" scale="9grid" scale9grid="13,12,11,27"/>
+    <component id="9sl93" name="btn_zbfs.xml" path="/Components/" exported="true"/>
+    <movieclip id="fnel4" name="TitleSFX.jta" path="/Components/" exported="true"/>
+    <component id="fnel5" name="TitleSFX1.xml" path="/Components/" exported="true"/>
+    <component id="fnel6" name="TitleSFX2.xml" path="/Components/" exported="true"/>
+    <movieclip id="fnel7" name="TitleSFX2.jta" path="/Components/" exported="true"/>
+    <component id="fnel8" name="TitleSFX3.xml" path="/Components/" exported="true"/>
+    <movieclip id="fnel9" name="TitleSFX3.jta" path="/Components/" exported="true"/>
+    <component id="v7yia" name="txtret.xml" path="/Components/" exported="true"/>
+    <image id="qt54b" name="1.png" path="/Images/"/>
+    <image id="qt54c" name="2.png" path="/Images/"/>
+    <image id="qt54d" name="3.png" path="/Images/"/>
+    <image id="qt54e" name="4.png" path="/Images/"/>
+    <component id="qt54g" name="btn_close.xml" path="/Components/"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

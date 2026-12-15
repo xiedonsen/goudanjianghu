@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750">
+  <controller name="itemlist" exported="true" pages="0,装备,1,背包" selected="0"/>
+  <displayList>
+    <component id="n1_ler3" name="bg" src="kra4vor" fileName="common/CommonBg.xml" pkg="st7dgeqq" xy="129,43" size="1076,640">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n42_vf8c" name="closebtn" src="vf8c3p" fileName="Components/closebtn_yuan.xml" xy="1156,47">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n4_ler3" name="n4" xy="610,53" pivot="0.5,0.5" size="160,34" fontSize="22" color="#ffffff" autoSize="none" text="无极开天符">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <image id="n43_ou79" name="n43" src="ou79klq" fileName="Images/icon_hei_bg.png" xy="145,99" size="533,574">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <list id="n24_ger5" name="List_Filter" xy="145,98" size="529,47" layout="row" scroll="horizontal" margin="4,2,6,0" colGap="2" defaultItem="ui://pdgereo5vf8c7">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item title="装备"/>
+      <item title="背包"/>
+    </list>
+    <list id="n25_ger5" name="List_equip" xy="146,146" size="529,532" layout="flow_hz" overflow="scroll" margin="2,0,4,2" lineGap="5" colGap="5" lineItemCount="7" defaultItem="ui://pdgereo5vf8c1" autoClearItems="true">
+      <gearDisplay controller="itemlist" pages="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <list id="n28_ger5" name="List_bag" xy="146,146" size="529,532" layout="flow_hz" overflow="scroll" margin="2,0,4,2" lineGap="5" colGap="5" lineItemCount="7" defaultItem="ui://pdgereo5vf8c1" autoClearItems="true">
+      <gearDisplay controller="itemlist" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <component id="n40_kt" name="panl_kaitian" src="kt01" fileName="Components/kaitian_right.xml" xy="692,96">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+  </displayList>
+</component>

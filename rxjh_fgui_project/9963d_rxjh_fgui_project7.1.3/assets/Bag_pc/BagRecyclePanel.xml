@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750">
+  <displayList>
+    <graph id="n57_km9o" name="mask" xy="0,0" size="1334,750" alpha="0.3" touchable="false" type="rect" lineSize="0" fillColor="#ff000000">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <component id="n56_kra4" name="bg" src="kra4vor" fileName="common/CommonBg.xml" pkg="st7dgeqq" xy="308,89" size="697,535">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <image id="n26_hgpp" name="n26" src="orj1vo4" fileName="image/di_2.png" pkg="st7dgeqq" xy="360,184" size="300,225">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n16_80j1" name="MoneyBg1" src="lxrgv52" fileName="image/bg_tips.png" pkg="st7dgeqq" xy="395,448" size="244,36">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n17_80j1" name="MoneyBg2" src="lxrgv52" fileName="image/bg_tips.png" pkg="st7dgeqq" xy="395,497" size="244,36">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n25_hgpp" name="n25" src="uaxw64" fileName="Images/title_bg(1).png" xy="340,418" size="252,26">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <component id="n12_ljsg" name="BtnClose" src="kxj1v4c" fileName="ScaleButton.xml" pkg="o8ixb2zy" xy="972,118" pivot="0.5,0.5" anchor="true" size="45,45">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button icon="ui://st7dgeqqje63v3b"/>
+    </component>
+    <component id="n10_ljsg" name="BtnSell" src="kxj1v3f" fileName="ScaleButtonText.xml" pkg="o8ixb2zy" xy="469,564" size="84,28">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="手动出售" titleColor="#f2c82a" titleFontSize="12" icon="ui://st7dgeqqje63v3e"/>
+    </component>
+    <richtext id="n58_nnji" name="MoneyText1" xy="510,449" size="120,34" touchable="false" fontSize="13" color="#ffffff" align="right" vAlign="middle" ubb="true" autoSize="none" text="0">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </richtext>
+    <richtext id="n59_nnji" name="MoneyText2" xy="510,498" size="120,34" touchable="false" fontSize="13" color="#ffffff" align="right" vAlign="middle" ubb="true" autoSize="none" text="0">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </richtext>
+    <text id="n3_xzvr" name="n3" xy="645,117" pivot="0.5,0.5" anchor="true" size="197,34" fontSize="18" color="#9aafbb" align="center" vAlign="middle" autoSize="none" text="随身回收">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n23_80j1" name="TipInCome" xy="335,416" size="104,30" fontSize="13" color="#ffffff" align="right" vAlign="middle" ubb="true" autoSize="none" text="出售收益">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n24_80j1" name="TipLvDetail" xy="545,147" size="93,38" visible="false" fontSize="14" color="#e1e0c6" align="right" vAlign="middle" ubb="true" autoSize="none" underline="true" text="查看等级筛选">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n62_gusf" name="AutoSell" src="uaxw65" fileName="Components/bag_old/BagRecycleCheckBox.xml" xy="538,538" size="150,33">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="自动回收" selectedTitle="自动回收"/>
+    </component>
+    <component id="n61_gusf" name="AutoPick" src="uaxw65" fileName="Components/bag_old/BagRecycleCheckBox.xml" xy="407,540" size="87,24" aspect="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="自动拾取" selectedTitle="自动拾取"/>
+    </component>
+    <component id="n37_hgpp" name="Btn_LvDetail" src="kxj1v3f" fileName="ScaleButtonText.xml" pkg="o8ixb2zy" xy="545,147" size="86,38" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <list id="n30_hgpp" name="List_CheckBox" xy="360,196" size="300,210" layout="flow_hz" overflow="scroll" margin="4,0,48,0" lineGap="22" colGap="66" lineItemCount="2" defaultItem="ui://brz7yunluaxw65" autoClearItems="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <list id="n36_hgpp" name="List_Tab" xy="356,152" size="147,28" layout="row" overflow="scroll" scrollBarFlags="424" scrollBar="hidden" margin="0,0,4,0" colGap="9" defaultItem="ui://brz7yunluaxw67" autoItemSize="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item title="其他" selectedTitle="其他"/>
+    </list>
+    <component id="n51_j9ot" name="MoneyIcon1" src="u13q2" fileName="Icons/CommonItem.xml" pkg="st7dgeqq" xy="400,451" size="30,30" aspect="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n52_j9ot" name="MoneyIcon2" src="u13q2" fileName="Icons/CommonItem.xml" pkg="st7dgeqq" xy="400,498" size="30,30">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n63_gusf" name="CheckBoxTotalLv" src="uaxw65" fileName="Components/bag_old/BagRecycleCheckBox.xml" xy="500,155" size="24,20">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n83_recy" name="combox_filter" src="n0552i" fileName="Components/ComboBox1.xml" xy="528,154" size="102,22">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <ComboBox title="任意等级" visibleItemCount="6" autoClearItems="true">
+        <item title="神品及以下" value="5"/>
+        <item title="极品及以下" value="4"/>
+        <item title="上品及以下" value="3"/>
+        <item title="中品及以下" value="2"/>
+        <item title="下品及以下" value="1"/>
+        <item title="凡品" value="0"/>
+      </ComboBox>
+    </component>
+    <component id="n60_gusf" name="BagPanel" src="uaxw68" fileName="Components/huishou/PCBagPanelForHS.xml" xy="671,159">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n48_hgpp" name="MaskLv" src="kxj1v4c" fileName="ScaleButton.xml" pkg="o8ixb2zy" xy="0,0" size="1334,750" group="n50_hgpp">
+      <relation target="" sidePair="width-width,height-height"/>
+    </component>
+    <image id="n43_hgpp" name="n43" src="k5e7v6a" fileName="image/img_d2_9.png" pkg="st7dgeqq" xy="167,85" size="1000,580" group="n50_hgpp"/>
+    <text id="n66_recy" name="TitleRecycleSetting" xy="667,95" pivot="0.5,0" anchor="true" size="100,34" group="n50_hgpp" fontSize="24" color="#9aafbb" align="center" text="回收设置"/>
+    <text id="n44_hgpp" name="n44" xy="285,170" pivot="0.5,0.5" anchor="true" size="48,32" group="n50_hgpp" visible="false" fontSize="22" color="#ddfdd9" align="center" text="防具"/>
+    <text id="n45_hgpp" name="n45" xy="490,170" pivot="0.5,0.5" anchor="true" size="48,32" group="n50_hgpp" visible="false" fontSize="22" color="#ddfdd9" align="center" text="武器"/>
+    <text id="n73_recy" name="n46" xy="695,170" pivot="0.5,0.5" anchor="true" size="48,32" group="n50_hgpp" visible="false" fontSize="22" color="#ddfdd9" align="center" text="首饰"/>
+    <text id="n74_recy" name="n47" xy="900,170" pivot="0.5,0.5" anchor="true" size="70,32" group="n50_hgpp" visible="false" fontSize="22" color="#ddfdd9" align="center" text="合成石"/>
+    <text id="n65_recy" name="TipKeepCol" xy="290,186" pivot="0.5,0.5" anchor="true" size="92,32" group="n50_hgpp" visible="false" fontSize="22" color="#ddfdd9" align="center" text="装备名称"/>
+    <text id="n68_recy" name="TipKeepCol2" xy="1105,215" pivot="0.5,0.5" anchor="true" size="92,32" group="n50_hgpp" visible="false" fontSize="22" color="#ddfdd9" align="center" text="勾选回收"/>
+    <component id="n64_recy" name="CheckBoxAutoRecycle" src="uaxw65" fileName="Components/bag_old/BagRecycleCheckBox.xml" xy="185,133" size="150,33" group="n50_hgpp">
+      <Button title="开启自动回收" selectedTitle="开启自动回收"/>
+    </component>
+    <component id="n81_recy" name="CheckBoxKeepOwnJob" src="uaxw65" fileName="Components/bag_old/BagRecycleCheckBox.xml" xy="335,133" size="140,33" group="n50_hgpp">
+      <Button title="保留本职业" selectedTitle="保留本职业"/>
+    </component>
+    <component id="n95_recy" name="AutoPickDetail" src="uaxw65" fileName="Components/bag_old/BagRecycleCheckBox.xml" xy="485,133" size="140,33" group="n50_hgpp">
+      <Button title="自动拾取" selectedTitle="自动拾取"/>
+    </component>
+    <component id="n82_recy" name="BtnRestoreDefault" src="ighbkvp6" fileName="common/btn_first_green.xml" pkg="st7dgeqq" xy="185,192" size="140,42" group="n50_hgpp">
+      <Button title="默认勾选" titleColor="#fced00" titleFontSize="20"/>
+    </component>
+    <component id="n96_recy" name="BtnToggleAllKeep" src="ighbkvp6" fileName="common/btn_first_green.xml" pkg="st7dgeqq" xy="335,192" size="140,42" group="n50_hgpp" visible="false">
+      <Button title="一键全选" titleColor="#fced00" titleFontSize="20"/>
+    </component>
+    <component id="n97_recy" name="BtnToggleSecondaryKeep" src="ighbkvp6" fileName="common/btn_first_green.xml" pkg="st7dgeqq" xy="485,192" size="140,42" group="n50_hgpp" visible="false">
+      <Button title="不选次级" titleColor="#fced00" titleFontSize="20"/>
+    </component>
+    <text id="n69_recy" name="TipRecycleDesc" xy="878,205" size="224,29" group="n50_hgpp" fontSize="20" color="#ffcc66" text="勾选进包回收，不勾保留"/>
+    <component id="n93_recyhelp" name="btn_recycle_help" src="fbc0v4p" fileName="common/btn_help.xml" pkg="st7dgeqq" xy="1104,108" pivot="0.5,0.5" anchor="true" size="30,30" group="n50_hgpp"/>
+    <component id="n47_hgpp" name="BtnDetailClose" src="kxj1v4c" fileName="ScaleButton.xml" pkg="o8ixb2zy" xy="1144,108" pivot="0.5,0.5" anchor="true" size="45,45" group="n50_hgpp">
+      <Button icon="ui://st7dgeqqje63v3b"/>
+    </component>
+    <component id="n72_recy" name="BtnBackLevel" src="kxj1v3f" fileName="ScaleButtonText.xml" pkg="o8ixb2zy" xy="180,88" size="140,40" group="n50_hgpp" visible="false">
+      <Button title="&lt;&lt; 返回" titleColor="#ffcc66" titleFontSize="22"/>
+    </component>
+    <graph id="n71_recy" name="ListAreaBg" xy="185,280" size="964,370" group="n50_hgpp" type="rect" lineSize="0" fillColor="#ff1e1e1e"/>
+    <list id="n75_recy" name="List_Armor" xy="185,280" size="200,370" group="n50_hgpp" overflow="scroll" lineGap="2" defaultItem="ui://brz7yunluaxw6e" autoItemSize="false" autoClearItems="true">
+      <item/>
+    </list>
+    <list id="n76_recy" name="List_Weapon" xy="390,280" size="200,370" group="n50_hgpp" overflow="scroll" lineGap="2" defaultItem="ui://brz7yunluaxw6e" autoItemSize="false" autoClearItems="true">
+      <item/>
+    </list>
+    <list id="n77_recy" name="List_Jewelry" xy="595,280" size="200,370" group="n50_hgpp" overflow="scroll" lineGap="2" defaultItem="ui://brz7yunluaxw6e" autoItemSize="false" autoClearItems="true">
+      <item/>
+    </list>
+    <list id="n78_recy" name="List_Stone" xy="800,280" size="349,370" group="n50_hgpp" overflow="scroll" lineGap="2" defaultItem="ui://brz7yunluaxw6e" autoItemSize="false" autoClearItems="true">
+      <item/>
+    </list>
+    <list id="n46_hgpp" name="List_LvCheckBox" xy="185,280" size="964,370" group="n50_hgpp" visible="false" layout="flow_hz" overflow="scroll" lineGap="8" colGap="12" lineItemCount="3" defaultItem="ui://brz7yunluaxw6e" autoItemSize="false" autoClearItems="true">
+      <item/>
+    </list>
+    <group id="n50_hgpp" name="LvDetail" xy="0,0" size="1334,750" visible="false" advanced="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </group>
+    </displayList>
+</component>

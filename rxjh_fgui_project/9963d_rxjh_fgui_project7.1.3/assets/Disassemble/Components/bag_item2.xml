@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="70,70" extention="Button">
+  <controller name="button" pages="0,up,1,down" selected="0"/>
+  <controller name="BagItemType" pages="0,empty,1,item" selected="0"/>
+  <displayList>
+    <image id="n26_vf8c" name="n26" src="vf8c3" fileName="Images/kuangdi2.png" xy="0,0" size="70,70"/>
+    <component id="n27_vf8c" name="itemRoot" src="vf8c2" fileName="Components/itemRoot.xml" xy="0,0" size="66,66"/>
+    <image id="n19_hgpp" name="n19" src="fbc0v4y" fileName="image/icon_item_select.png" pkg="st7dgeqq" xy="0,0" size="70,70" group="n21_hgpp"/>
+    <image id="n20_hgpp" name="n20" src="lxrgv57" fileName="image/checkbox_icon.png" pkg="st7dgeqq" xy="4,4" size="61,61" group="n21_hgpp"/>
+    <group id="n21_hgpp" name="RecycleSelect" xy="0,0" size="70,70" advanced="true">
+      <gearDisplay controller="button" pages="1"/>
+    </group>
+  </displayList>
+  <Button mode="Radio"/>
+</component>

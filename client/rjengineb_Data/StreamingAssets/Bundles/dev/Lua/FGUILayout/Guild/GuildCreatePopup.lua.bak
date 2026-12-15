@@ -1,0 +1,75 @@
+local BaseFGUILayout = requireFGUI("BaseFGUILayout")
+local GuildCreatePopup = class("GuildCreatePopup", BaseFGUILayout)
+
+local CREATE_COST = {
+    [1] = {1, 1000000},  -- 金币
+    [2] = {2, 100000},   -- 元宝（10万）
+}
+
+function GuildCreatePopup:Create()
+    self.super.Create(self)
+    self._ui = FGUI:ui_delegate(self.component)
+
+    -- 新FGUI: btn_pay_gold/btn_pay_yuanbao；未发布时回退 btn_cancel(左)/btn_create(右)
+    local btnGold = self._ui.btn_pay_gold or self._ui.btn_cancel
+    local btnYuanbao = self._ui.btn_pay_yuanbao or self._ui.btn_create
+    if not btnGold or not btnYuanbao then
+        SL:ShowSystemTips("创建门派界面按钮未找到，请发布FGUI")
+        return
+    end
+
+    FGUI:setOnClickEvent(btnGold, function()
+        self:OnClickCreate(1)
+    end)
+    FGUI:setOnClickEvent(btnYuanbao, function()
+        self:OnClickCreate(2)
+    end)
+    if self._ui.btn_close then
+        FGUI:setOnClickEvent(self._ui.btn_close, handler(self, self.OnClickClose))
+    end
+end
+
+function GuildCreatePopup:Enter()
+end
+
+function GuildCreatePopup:OnClickCreate(payType)
+    local guildName = FGUI:GTextField_getText(self._ui.input_name) or ""
+    guildName = string.gsub(guildName, "^%s+", "")
+    guildName = string.gsub(guildName, "%s+$", "")
+    if guildName == "" then
+        SL:ShowSystemTips("请输入门派名称")
+        return
+    end
+
+    local cost = CREATE_COST[payType]
+    if not cost then
+        return
+    end
+
+    local moneyName = SL:GetValue("ITEM_NAME", cost[1]) or ""
+    local btnTitle = (payType == 1) and "100万金币" or "10万元宝"
+    local dataDlg = {
+        title = "创建门派",
+        str = "确定使用【" .. btnTitle .. "】创建门派吗？\n消耗：" .. tostring(cost[2]) .. moneyName,
+        btnDesc = {"确定", "取消"},
+        callback = function(tag)
+            if tag == 1 then
+                SL:SendNetMsg(97010, payType, 0, 0, "")
+                SL:RequestGuildCreate(guildName)
+            end
+        end,
+    }
+    SL:OpenCommonDialog(dataDlg)
+end
+
+function GuildCreatePopup:OnClickClose()
+    FGUI:Close("Guild", "GuildCreatePopup")
+end
+
+function GuildCreatePopup:Exit()
+end
+
+function GuildCreatePopup:Destroy()
+end
+
+return GuildCreatePopup

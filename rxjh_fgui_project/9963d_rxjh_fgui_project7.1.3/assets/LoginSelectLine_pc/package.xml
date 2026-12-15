@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="vgzhk5fd">
+  <resources>
+    <image id="ay021" name="015.png" path="/Images/"/>
+    <image id="ay022" name="014.png" path="/Images/"/>
+    <image id="ay023" name="013.png" path="/Images/"/>
+    <image id="ay024" name="012.png" path="/Images/"/>
+    <image id="ay025" name="011.png" path="/Images/"/>
+    <image id="ay026" name="010.png" path="/Images/"/>
+    <image id="ay027" name="09.png" path="/Images/"/>
+    <image id="ay028" name="workload_red.png" path="/Images/" exported="true"/>
+    <image id="ay029" name="workload_yellow.png" path="/Images/" exported="true"/>
+    <image id="ay02a" name="workload_gray.png" path="/Images/" exported="true"/>
+    <image id="ay02b" name="workload_green.png" path="/Images/" exported="true"/>
+    <image id="ay02c" name="workload_empt.png" path="/Images/" exported="true"/>
+    <image id="ay02d" name="03.png" path="/Images/"/>
+    <image id="ay02e" name="02.png" path="/Images/"/>
+    <image id="ay02f" name="01.png" path="/Images/"/>
+    <image id="ay02g" name="PC-货币栏.jpg" path="/Images/"/>
+    <image id="ay02h" name="PC-货币栏01.jpg" path="/Images/"/>
+    <component id="ay02i" name="PCLoginSelectLinePanel.xml" path="/" exported="true"/>
+    <component id="ay02j" name="lable_srv_workload.xml" path="/Components/"/>
+    <component id="ay02k" name="srv_line_item.xml" path="/Components/"/>
+    <component id="ay02s" name="btn_refresh_lines.xml" path="/Components/"/>
+    <component id="ay02t" name="btn_back.xml" path="/Components/"/>
+    <image id="ay02u" name="btn_back.png" path="/Images/"/>
+    <component id="ay02v" name="btn_enter.xml" path="/Components/"/>
+    <image id="q2lzw" name="03_selected.png" path="/Images/"/>
+    <image id="q2lzx" name="item_selected.png" path="/Images/" scale="9grid" scale9grid="25,25,14,11"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="480,110" opaque="false" designImage="ui://zj419n3ddpxov3f">
+  <controller name="type" alias="类型" pages="0,,1," selected="0">
+    <remark page="0" value="怪物"/>
+    <remark page="1" value="角色"/>
+  </controller>
+  <controller name="isShowBuffList" pages="0,,1," selected="0">
+    <remark page="0" value="显示"/>
+    <remark page="1" value="不显示"/>
+  </controller>
+  <controller name="moveBuffList" pages="0,,1," selected="0">
+    <remark page="0" value="正常"/>
+    <remark page="1" value="下移"/>
+  </controller>
+  <displayList>
+    <loader id="n68_r075" name="bg" xy="78,17" size="324,54" url="ui://zj419n3dk5e7v9e" fill="scaleFree">
+      <gearXY controller="type" pages="0,1" values="78,17|10,10"/>
+      <gearSize controller="type" pages="0,1" values="324,54,1,1|392,68,1,1"/>
+      <gearIcon controller="type" pages="1" values="ui://zj419n3d9c3pfvd6" default="ui://zj419n3dk5e7v9e"/>
+    </loader>
+    <image id="n69_r075" name="bg_hp" src="k5e7v9i" fileName="Images/Target/main_target_hp_bg_9.png" xy="83,47" size="314,20"/>
+    <component id="n63_w622" name="ProgressBar_hpTween" src="o6ikv5o" fileName="ProgressBar.xml" pkg="o8ixb2zy" xy="83,47" size="314,20" alpha="0.5">
+      <ProgressBar value="50" max="100"/>
+      <property target="bar" propertyId="1" value="ui://zj419n3dk5e7v9h"/>
+    </component>
+    <component id="n16_mxa7" name="ProgressBar_hp" src="o6ikv5o" fileName="ProgressBar.xml" pkg="o8ixb2zy" xy="83,47" size="314,20">
+      <ProgressBar value="100" max="100"/>
+      <property target="bar" propertyId="1" value="ui://zj419n3dk5e7v9h"/>
+    </component>
+    <component id="n47_mcs4" name="Comp_head" src="dssq1a" fileName="common/CommonPlayerFrame.xml" pkg="st7dgeqq" xy="10,10" size="68,68" aspect="true">
+      <gearDisplay controller="type" pages="1"/>
+    </component>
+    <text id="n19_mxa7" name="Text_hp" xy="83,44" size="313,27" fontSize="18" color="#ffffff" align="center" autoSize="none" strokeColor="#681616" autoClearText="true" text="0/0"/>
+    <text id="n52_ne4j" name="Text_level" xy="83,18" size="58,26" fontSize="18" color="#ffffff" text="Lv.999"/>
+    <text id="n74_and1" name="Text_name" xy="141,18" size="126,26" customData="2#2#1#1" fontSize="18" color="#ffffff" ubb="true" autoSize="none" singleLine="true" autoClearText="true" text="名字名字名字名字名字">
+      <relation target="n52_ne4j" sidePair="leftext-right"/>
+      <relation target="n71_r075" sidePair="rightext-left"/>
+    </text>
+    <text id="n71_r075" name="Text_belong" xy="268,18" pivot="1,0" size="130,26" restrictSize="0,130,0,0" customData="2#2#1#1" fontSize="18" color="#ffffff" align="right" leading="0" ubb="true" singleLine="true" autoClearText="true" text="名字一共几个字"/>
+    <component id="n45_yd58" name="Button_close" src="rrqifvds" fileName="Components/Target/TargetClose.xml" xy="380,-3"/>
+    <graph id="n81_rxqx" name="TouchArea" xy="-427,0" size="1334,750" type="rect" lineColor="#00000000" fillColor="#00ffffff">
+      <gearDisplay controller="isShowBuffList" pages="0"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <image id="n80_nsoy" name="img_buff_bg" src="q9lsv5j" fileName="image/icon_money_bg.png" pkg="st7dgeqq" xy="78,110" size="300,300" color="#000000">
+      <gearDisplay controller="isShowBuffList" pages="0"/>
+      <gearXY controller="moveBuffList" pages="1" values="78,150" default="78,110"/>
+    </image>
+    <list id="n75_nsoy" name="list_buff_icon" xy="78,72" size="330,72" layout="pagination" overflow="scroll" scrollBarFlags="128" lineGap="2" colGap="2" lineItemCount="9" lineItemCount2="2" defaultItem="ui://zj419n3d8s5ivah">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <list id="n78_nsoy" name="list_buff" xy="78,110" size="300,300" overflow="scroll" defaultItem="ui://zj419n3d8s5ivai" autoClearItems="true">
+      <gearDisplay controller="isShowBuffList" pages="0"/>
+      <gearXY controller="moveBuffList" pages="0" values="78,110" default="78,150"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+  </displayList>
+</component>

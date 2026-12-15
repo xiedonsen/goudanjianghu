@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750">
+  <controller name="tanchuang" exported="true" pages="0,,1," selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <displayList>
+    <component id="n54_svai" name="bg" src="kra4vor" fileName="common/CommonBg.xml" pkg="st7dgeqq" xy="1,374" pivot="0,0.5" anchor="true" size="296,326" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n83_o2in" name="title" xy="91,222" size="92,32" visible="false" fontSize="22" color="#ffffff" align="center" vAlign="middle" text="山鬼副本"/>
+    <richtext id="n84_o2in" name="info" xy="13,297" size="168,116" visible="false" fontSize="20" color="#ffffff" leading="5" autoClearText="true" text="剩余挑战次数：&lt;font color=&apos;#00FF36&apos;&gt;0&lt;/font&gt;&lt;br&gt;增加挑战次数：&lt;br&gt;剩余挑战券：0&lt;br&gt;推荐防御力：1111"/>
+    <component id="n85_o2in" name="itemshow1" pkg="fgihxfye" src="ger551" fileName="Components/tongyong/itemkuang.xml" xy="20,427" visible="false"/>
+    <component id="n86_o2in" name="itemshow2" pkg="fgihxfye" src="ger551" fileName="Components/tongyong/itemkuang.xml" xy="102,427" visible="false"/>
+    <component id="n87_o2in" name="itemshow3" pkg="fgihxfye" src="ger551" fileName="Components/tongyong/itemkuang.xml" xy="186,427" visible="false"/>
+    <component id="n88_o2in" name="btn_fanhui" src="o2inbi" fileName="Components/05boss/btn_fanhui.xml" xy="188,127"/>
+    <text id="n89_o2in" name="daojishi1" xy="229,200" pivot="0.5,0.5" anchor="true" size="54,29" fontSize="20" color="#ff0000" vAlign="middle" strokeColor="#000000" shadowColor="#000000" shadowOffset="1,1" autoClearText="true" text="29:59"/>
+    <text id="n90_o2in" name="daojishi2" xy="664,232" pivot="0.5,0.5" anchor="true" size="198,34" fontSize="24" color="#ff0000" vAlign="middle" strokeColor="#000000" shadowColor="#000000" shadowOffset="1,1" autoClearText="true" text="结束倒计时：60秒"/>
+    <component id="n80_o2in" name="panl_tanchuang" src="o2inbc" fileName="Components/Tip/page_tanchuang.xml" xy="0,0">
+      <gearDisplay controller="tanchuang" pages="1"/>
+    </component>
+  </displayList>
+</component>

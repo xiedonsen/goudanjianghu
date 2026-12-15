@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="s7gyh5sv">
+  <resources>
+    <component id="la2y3" name="btn_wenhao.xml" path="/Components/common/"/>
+    <component id="la2y4" name="btn_closeyuan.xml" path="/Components/common/"/>
+    <component id="la2y5" name="xialvMain.xml" path="/" exported="true"/>
+    <image id="la2y6" name="bg_lv2.png" path="/images/" scale="9grid" scale9grid="52,54,2,1"/>
+    <image id="la2yc" name="greenBtn.png" path="/images/"/>
+    <component id="la2yf" name="btn_green.xml" path="/Components/common/"/>
+    <component id="la2yg" name="page_xunyuan.xml" path="/Components/xialv/"/>
+    <component id="la2yi" name="default_jieyuan.xml" path="/Components/xialv/"/>
+    <image id="la2yj" name="default_jieyuan.png" path="/images/"/>
+    <component id="la2yk" name="xialv_default.xml" path="/Components/xialv/"/>
+    <image id="la2yl" name="default_backGround.png" path="/images/"/>
+    <component id="la2ym" name="xialv_qinyuan.xml" path="/Components/xialv/"/>
+    <component id="la2yn" name="xialv_jieyi.xml" path="/Components/xialv/"/>
+    <component id="la2yo" name="xialv_jinlan.xml" path="/Components/xialv/"/>
+    <image id="la2yp" name="qinyuan.png" path="/images/"/>
+    <image id="la2yr" name="jinlan.png" path="/images/"/>
+    <image id="la2ys" name="jieyi.png" path="/images/"/>
+    <image id="la2yt" name="pageMark_noSelect.png" path="/images/" scale="9grid" scale9grid="19,10,38,20"/>
+    <image id="la2yu" name="pageMark_Select.png" path="/images/" scale="9grid" scale9grid="23,22,30,8"/>
+    <component id="la2yw" name="btn_page_select.xml" path="/Components/common/"/>
+    <component id="la2yx" name="page_yuanjie.xml" path="/" exported="true"/>
+    <component id="la2yy" name="page_xialv.xml" path="/" exported="true"/>
+    <component id="la2yz" name="page_task.xml" path="/" exported="true"/>
+    <image id="la2y10" name="input_background.png" path="/images/" scale="9grid" scale9grid="14,12,28,24"/>
+    <component id="la2y11" name="friendList.xml" path="/Components/xialv/" exported="true"/>
+    <image id="la2y12" name="informationBackground.png" path="/images/" scale="9grid" scale9grid="59,22,118,44"/>
+    <image id="la2y13" name="select.png" path="/images/"/>
+    <image id="la2y14" name="redBtn.png" path="/images/" scale="9grid" scale9grid="16,13,32,26"/>
+    <component id="la2y15" name="btn_red.xml" path="/Components/common/"/>
+    <component id="la2y16" name="jieyuanApply.xml" path="/Components/xialv/" exported="true"/>
+    <component id="c1p917" name="page_giftItem.xml" path="/Components/xialv/"/>
+    <image id="eoqr18" name="frame_info.png" path="/images/" scale="9grid" scale9grid="8,7,7,6"/>
+    <image id="eoqr19" name="icon_money_bg.png" path="/images/" scale="9grid" scale9grid="8,6,16,12"/>
+    <component id="eoqr1a" name="ProgressBar.xml" path="/Components/common/"/>
+    <image id="eoqr1c" name="icon_brown.png" path="/images/"/>
+    <image id="eoqr1d" name="icon_red.png" path="/images/"/>
+    <image id="eoqr1e" name="icon_item0.png" path="/images/"/>
+    <component id="eoqr1f" name="show_head.xml" path="/Components/common/"/>
+    <component id="eoqr1h" name="show_item(brown).xml" path="/Components/common/"/>
+    <component id="eoqr1i" name="show_item(red).xml" path="/Components/common/"/>
+    <component id="eoqr1j" name="selectItemNum.xml" path="/Components/xialv/"/>
+    <image id="eoqr1k" name="tips底.png" path="/images/" scale="9grid" scale9grid="13,13,26,26"/>
+    <image id="eoqr1l" name="花纹1.png" path="/images/"/>
+    <image id="eoqr1m" name="花纹2.png" path="/images/"/>
+    <image id="eoqr1q" name="inputField_bg_9.png" path="/images/" scale="9grid" scale9grid="6,6,2,2"/>
+    <image id="eoqr1r" name="+.png" path="/images/"/>
+    <image id="eoqr1s" name="-.png" path="/images/"/>
+    <image id="eoqr1t" name="smallBaseFrame.png" path="/images/"/>
+    <component id="eoqr1u" name="btn_add.xml" path="/Components/common/"/>
+    <component id="eoqr1w" name="btn_reduce.xml" path="/Components/common/"/>
+    <component id="eoqr1x" name="page_marriage.xml" path="/" exported="true"/>
+    <image id="eoqr1y" name="marriageBackground.png" path="/images/"/>
+    <image id="eoqr1z" name="lock.png" path="/images/"/>
+    <image id="eoqr20" name="下拉箭头.png" path="/images/"/>
+    <image id="eoqr22" name="xin.png" path="/images/"/>
+    <image id="eoqr23" name="日期底衬.png" path="/images/" scale="9grid" scale9grid="2,2,4,4"/>
+    <image id="eoqr24" name="誓言底衬.png" path="/images/" scale="9grid" scale9grid="3,3,6,6"/>
+    <image id="eoqr25" name="关闭.png" path="/images/"/>
+    <image id="eoqr26" name="戒指底衬.png" path="/images/" scale="9grid" scale9grid="25,8,50,30"/>
+    <component id="eoqr2d" name="selectMarriageTime_item.xml" path="/Components/drop_down box/"/>
+    <component id="eoqr2e" name="selectMarriageTime_popup.xml" path="/Components/drop_down box/"/>
+    <component id="eoqr2f" name="selectMarriageTime.xml" path="/Components/drop_down box/"/>
+    <component id="eoqr2g" name="btn_pink.xml" path="/Components/common/"/>
+    <component id="eoqr2h" name="selectMarriryWord_item.xml" path="/Components/drop_down box/"/>
+    <component id="eoqr2i" name="selectMarriryWord_popup.xml" path="/Components/drop_down box/"/>
+    <component id="eoqr2j" name="selectMarriryWord.xml" path="/Components/drop_down box/"/>
+    <component id="eoqr2k" name="MarriageRingModel.xml" path="/Components/common/"/>
+    <image id="eoqr2l" name="yuanbao.png" path="/images/"/>
+    <component id="eoqr2m" name="show_item(green).xml" path="/Components/common/"/>
+    <image id="eoqr2n" name="icon_green.png" path="/images/"/>
+    <image id="eoqr2o" name="qinmidu.png" path="/images/marriage/"/>
+    <image id="eoqr2p" name="chuansong.png" path="/images/marriage/"/>
+    <image id="eoqr2q" name="qingyuan.png" path="/images/marriage/"/>
+    <image id="eoqr2r" name="qingyuandi.png" path="/images/marriage/"/>
+    <image id="eoqr2s" name="jieyi.png" path="/images/marriage/"/>
+    <image id="eoqr2t" name="jieyidi.png" path="/images/marriage/"/>
+    <image id="eoqr2u" name="releaseYuan.png" path="/images/marriage/"/>
+    <image id="eoqr2v" name="jinlan.png" path="/images/marriage/"/>
+    <image id="eoqr2w" name="jinlandi.png" path="/images/marriage/"/>
+    <component id="eoqr2y" name="btn_transmission.xml" path="/Components/common/"/>
+    <component id="eoqr30" name="btn_intimacy.xml" path="/Components/common/"/>
+    <component id="eoqr31" name="btn_releaseYuan.xml" path="/Components/common/"/>
+    <component id="eoqr34" name="show_itemUnlock.xml" path="/Components/common/"/>
+    <component id="eoqr35" name="item_select.xml" path="/Components/common/"/>
+    <component id="eoqr37" name="page_divorce.xml" path="/Components/xialv/"/>
+    <image id="eoqr38" name="bg_second_panel.png" path="/images/" scale="9grid" scale9grid="38,54,76,3"/>
+    <component id="eoqr39" name="star.xml" path="/Components/common/"/>
+    <image id="eoqr3a" name="xing_hui.png" path="/images/marriage/"/>
+    <image id="eoqr3b" name="xing)liang.png" path="/images/marriage/"/>
+    <component id="eoqr3c" name="model_attribute.xml" path="/Components/xialv/"/>
+    <component id="eoqr3e" name="model_costItem.xml" path="/Components/xialv/"/>
+    <component id="l4xx3g" name="page_tips.xml" path="/Components/xialv/"/>
+    <component id="gwga3h" name="page_jieyuan.xml" path="/Components/xialv/"/>
+    <component id="gwga3i" name="page_jieyuan2.xml" path="/Components/xialv/"/>
+    <component id="shks3j" name="skillTips.xml" path="/Components/xialv/"/>
+    <image id="ggv03k" name="nan.png" path="/images/marriage/"/>
+    <image id="ggv03l" name="nv.png" path="/images/marriage/"/>
+    <image id="owir3o" name="半透内容底.png" path="/images/" scale="9grid" scale9grid="13,13,26,26"/>
+    <component id="m7gi3q" name="itemkuang.xml" path="/Components/common/"/>
+    <component id="m7gi3r" name="ScaleButton.xml" path="/Components/common/"/>
+    <component id="m7gi3s" name="fangbtn.xml" path="/Components/common/"/>
+    <image id="m7gi3u" name="btn_hong.png" path="/images/" scale="9grid" scale9grid="16,13,32,26"/>
+    <component id="m7gi3v" name="item_tips.xml" path="/Components/common/"/>
+    <component id="m7gi3w" name="kongbg.xml" path="/Components/common/"/>
+    <image id="m7gi3x" name="tipsdi.png" path="/images/" scale="9grid" scale9grid="13,13,26,26" duplicatePadding="true"/>
+    <component id="m7gi40" name="bag_item3.xml" path="/Components/common/" exported="true"/>
+    <image id="m7gi41" name="kuangdi2.png" path="/images/" scale="9grid" scale9grid="8,8,16,16" duplicatePadding="true"/>
+    <component id="m7gi42" name="itemRoot.xml" path="/Components/common/"/>
+    <image id="m7gi43" name="close_yuan.png" path="/images/"/>
+    <component id="tpm344" name="item_tips.xml" path="/Components/xialv/"/>
+    <component id="tpm345" name="kongbg.xml" path="/Components/xialv/"/>
+    <component id="tpm347" name="itemkuang.xml" path="/Components/xialv/"/>
+    <image id="tpm349" name="main_player_exp_9.png" path="/images/" exported="true" scale="9grid" scale9grid="2,3,-1,6" duplicatePadding="true"/>
+    <image id="tpm34a" name="下拉箭头-心.png" path="/images/"/>
+    <image id="m6xm4b" name="srbbg.png" path="/images/" scale="9grid" scale9grid="28,20,56,40" duplicatePadding="true"/>
+    <component id="ndm44c" name="marriageMain.xml" path="/" exported="true"/>
+    <image id="ndm44d" name="xin2.png" path="/images/"/>
+    <component id="mwoy4e" name="tips.xml" path="/Components/"/>
+    <component id="mwoy4f" name="closebtn_yuan.xml" path="/Components/"/>
+    <image id="mwoy4g" name="close_yuan(1).png" path="/images/"/>
+    <component id="mwoy4h" name="infoScro.xml" path="/Components/"/>
+    <image id="mwoy4i" name="wenhao.png" path="/images/"/>
+    <component id="hrzv4j" name="btn_transmission2.xml" path="/Components/common/"/>
+    <component id="hrzv4k" name="cdmask.xml" path="/Components/common/"/>
+    <image id="uaxw4l" name="kuangdi1.png" path="/images/"/>
+    <image id="uaxw4m" name="jia2.png" path="/images/"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

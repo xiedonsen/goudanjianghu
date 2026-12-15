@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="150,200">
+  <displayList>
+    <image id="n0_10pmd" name="n0" src="fbc0v4r" fileName="image/frame_info.png" pkg="st7dgeqq" xy="0,0" size="150,200">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <list id="n1_10pmd" name="list" xy="0,0" size="150,200" overflow="scroll" margin="4,4,2,2" lineGap="3" defaultItem="ui://dak5wnw9uaxwvpl" autoClearItems="true">
+      <relation target="" sidePair="width-width"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+  </displayList>
+  <relation target="n1_10pmd" sidePair="height-height"/>
+</component>

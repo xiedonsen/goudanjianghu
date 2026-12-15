@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="88,32" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <controller name="isSelected" pages="0,选中,1,未选中" selected="1"/>
+  <displayList>
+    <image id="n3_u2za" name="n3" src="lxrgv56" fileName="image/checkbox_bg.png" pkg="st7dgeqq" xy="0,0"/>
+    <image id="n4_u2za" name="n4" src="lxrgv57" fileName="image/checkbox_icon.png" pkg="st7dgeqq" xy="0,0">
+      <gearDisplay2 controller="isSelected" pages="0" condition="0"/>
+    </image>
+    <text id="n5_u2za" name="n5" xy="34,3" size="52,24" fontSize="16" color="#94c6e2" text="绑定币"/>
+  </displayList>
+  <Button/>
+</component>

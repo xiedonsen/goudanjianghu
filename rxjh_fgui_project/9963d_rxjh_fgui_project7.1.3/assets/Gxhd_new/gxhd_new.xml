@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1344,750">
+  <displayList>
+    <image id="n8_jopu" name="n3" src="jopu2" fileName="Images/gxhddi.png" xy="0,116">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n7_jopu" name="n4" src="jopu1" fileName="Images/gxhd.png" xy="480,162">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <list id="n6_x44m" name="list" xy="301,359" size="739,74" layout="row" overflow="scroll" scroll="horizontal" margin="0,0,10,10" colGap="20" align="center">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item url="ui://f9xf0k78jopu3"/>
+    </list>
+  </displayList>
+</component>

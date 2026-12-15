@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="6nhe7xn9">
+  <resources>
+    <image id="jirr0" name="00000.png" path="/img/"/>
+    <image id="jirr1" name="00001.png" path="/img/"/>
+    <image id="jirr2" name="00002.png" path="/img/"/>
+    <image id="jirr3" name="00003.png" path="/img/"/>
+    <image id="jirr4" name="00004.png" path="/img/"/>
+    <image id="jirr5" name="00005.png" path="/img/"/>
+    <image id="jirr6" name="00006.png" path="/img/"/>
+    <image id="jirr7" name="00007.png" path="/img/"/>
+    <image id="jirr8" name="00008.png" path="/img/"/>
+    <image id="jirr9" name="00009.png" path="/img/"/>
+    <image id="jirra" name="00010.png" path="/img/"/>
+    <image id="jirrb" name="00011.png" path="/img/"/>
+    <movieclip id="jirrc" name="100000004.jta" path="/" exported="true"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

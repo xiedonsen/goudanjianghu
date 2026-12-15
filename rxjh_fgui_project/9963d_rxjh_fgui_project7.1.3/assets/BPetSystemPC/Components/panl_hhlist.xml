@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="718,476">
+  <displayList>
+    <component id="n21_kdof" name="back" src="f511kvpd" fileName="Layout.xml" pkg="o8ixb2zy" xy="0,2" size="718,476">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n28_rdgb" name="n28" src="emvcm" fileName="common/CommonBg.xml" pkg="qa9a7rit" xy="159,-1" size="394,476">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n3_eoqr" name="text_tips" xy="288,3" size="112,35" font="SimHei" fontSize="12" color="#ffffff" align="center" vAlign="middle" autoSize="none" bold="true" text="选择幻化外观">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n27_mhqw" name="btn_qdhh" src="m0m25x" fileName="wybtn.xml" xy="277,408">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="确定" titleFontSize="14"/>
+    </component>
+    <component id="n23_awm1" name="selectHHModel" src="m0m2m" fileName="Components/hhitem.xml" xy="235,52" size="264,343">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n25_awm1" name="toLeft" src="m0m2t" fileName="Components/toRight.xml" xy="188,234" pivot="0.5,0.5" anchor="true" rotation="90">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n26_awm1" name="toRight" src="m0m2t" fileName="Components/toRight.xml" xy="523,234" pivot="0.5,0.5" anchor="true" rotation="270">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n29_rdgb" name="btn_close" src="emvc8" fileName="common/btn_close.xml" pkg="qa9a7rit" xy="534,19">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+  </displayList>
+</component>

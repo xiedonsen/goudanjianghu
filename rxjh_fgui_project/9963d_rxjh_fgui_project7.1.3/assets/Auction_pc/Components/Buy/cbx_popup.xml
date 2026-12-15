@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="154,174">
+  <displayList>
+    <graph id="n3_tqs0" name="n3" xy="0,0" size="154,174" type="rect" lineSize="0" fillColor="#e6000000">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <list id="n1_nojs" name="list" xy="0,0" size="154,174" overflow="scroll" defaultItem="ui://1e928y1xoxr70">
+      <relation target="" sidePair="width-width"/>
+    </list>
+  </displayList>
+  <relation target="n1_nojs" sidePair="height-height"/>
+</component>

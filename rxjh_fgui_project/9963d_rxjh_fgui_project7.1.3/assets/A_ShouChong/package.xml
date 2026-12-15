@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="nj8jej11">
+  <resources>
+    <image id="q03ze" name="6.png" path="/Images/"/>
+    <image id="q03zf" name="50.png" path="/Images/"/>
+    <image id="q03zg" name="98.png" path="/Images/"/>
+    <image id="q03zh" name="98hs.png" path="/Images/"/>
+    <image id="q03zi" name="bgd.png" path="/Images/"/>
+    <image id="q03zk" name="djd.png" path="/Images/"/>
+    <image id="q03zl" name="gb.png" path="/Images/"/>
+    <image id="q03zm" name="qlwq.png" path="/Images/"/>
+    <image id="q03zn" name="xxd.png" path="/Images/"/>
+    <image id="q03zo" name="yq1.png" path="/Images/"/>
+    <image id="q03zp" name="yq2.png" path="/Images/"/>
+    <image id="q03zq" name="zdgm.png" path="/Images/"/>
+    <component id="q03zr" name="ShouChongPanl.xml" path="/" exported="true"/>
+    <component id="q03zs" name="closebtn.xml" path="/Components/"/>
+    <component id="q03zu" name="pagebtn.xml" path="/Components/"/>
+    <component id="q03zv" name="fangbtn.xml" path="/Components/"/>
+    <image id="q03zw" name="btn_hong.png" path="/Images/" scale="9grid" scale9grid="16,13,32,26"/>
+    <component id="q03zx" name="itemkuang2.xml" path="/Components/"/>
+    <component id="q03zz" name="itemRoot.xml" path="/Components/"/>
+    <image id="q03z10" name="ylq.png" path="/Images/"/>
+    <component id="zadi11" name="bg.xml" path="/Components/"/>
+    <image id="y0mn12" name="02.png" path="/Images/"/>
+    <image id="y0mn13" name="03.png" path="/Images/"/>
+    <image id="y0mn14" name="pcsc.png" path="/Images/"/>
+    <image id="uaxw15" name="98自动回收.png" path="/Images/"/>
+    <image id="uaxw16" name="信息底.png" path="/Images/"/>
+    <image id="uaxw17" name="关闭.png" path="/Images/"/>
+    <image id="uaxw18" name="已领取.png" path="/Images/"/>
+    <image id="uaxw19" name="强力武器.png" path="/Images/"/>
+    <image id="uaxw1a" name="背景底.png" path="/Images/"/>
+    <image id="uaxw1b" name="自动购买.png" path="/Images/"/>
+    <image id="uaxw1c" name="道具底.png" path="/Images/"/>
+    <image id="uaxw1d" name="页签-未选中.png" path="/Images/"/>
+    <image id="uaxw1e" name="页签-选中.png" path="/Images/"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="200,80">
+  <displayList>
+    <text id="n1_h8of" name="n1" xy="3,0" size="187,80" fontSize="18" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="请穿戴灵兽召唤符">
+      <relation target="" sidePair="width-width,height-height"/>
+    </text>
+  </displayList>
+</component>

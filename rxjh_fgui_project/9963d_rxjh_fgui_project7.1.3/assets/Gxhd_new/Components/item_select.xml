@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="739,74">
+  <displayList>
+    <component id="n0_vp1p" name="itermshow_2" src="jopu6" fileName="Components/itemRoot.xml" xy="231,3"/>
+    <component id="n1_vp1p" name="itermshow_1" src="jopu6" fileName="Components/itemRoot.xml" xy="332,3" size="78,68"/>
+    <component id="n2_vp1p" name="itermshow_3" src="jopu6" fileName="Components/itemRoot.xml" xy="433,3" size="78,68"/>
+    <component id="n9_vp1p" name="itermshow_4" src="jopu6" fileName="Components/itemRoot.xml" xy="130,3"/>
+    <component id="n10_vp1p" name="itermshow_5" src="jopu6" fileName="Components/itemRoot.xml" xy="534,3" size="78,68"/>
+    <component id="n11_vp1p" name="itermshow_6" src="jopu6" fileName="Components/itemRoot.xml" xy="29,3" size="78,68"/>
+    <component id="n12_vp1p" name="itermshow_7" src="jopu6" fileName="Components/itemRoot.xml" xy="635,2" size="78,68"/>
+  </displayList>
+</component>

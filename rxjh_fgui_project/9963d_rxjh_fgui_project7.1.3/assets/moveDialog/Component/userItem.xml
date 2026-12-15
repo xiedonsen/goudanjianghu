@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="242,56">
+  <controller name="isSelect" pages="0,,1," selected="1"/>
+  <displayList>
+    <image id="n4_b6fx" name="n4" src="b6fxvp7" fileName="Images/main_team_member_bg.png" xy="5,1"/>
+    <richtext id="n0_vf8c" name="name" xy="61,4" size="173,51" fontSize="22" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="名字"/>
+    <component id="n2_vf8c" name="avator" src="dssq1a" fileName="common/CommonPlayerFrame.xml" pkg="st7dgeqq" xy="0,0" size="56,56" aspect="true"/>
+    <image id="n3_vf8c" name="n3" src="vf8c2" fileName="Images/道具选中效果框.png" xy="0,0" size="242,56">
+      <gearDisplay controller="isSelect" pages="1"/>
+    </image>
+  </displayList>
+</component>

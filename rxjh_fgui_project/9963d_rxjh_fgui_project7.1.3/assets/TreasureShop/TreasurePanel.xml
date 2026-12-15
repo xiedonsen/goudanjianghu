@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750" designImage="ui://p8mjxubrowd7dv7o" designImageOffsetX="-2" designImageAlpha="100">
+  <controller name="isHaveStore" pages="0,没有商品,1,有商品" selected="0"/>
+  <displayList>
+    <graph id="n328_km9o" name="mask" xy="0,0" size="1334,750" alpha="0.3" touchable="false" type="rect" lineSize="0" fillColor="#ff000000">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <component id="n324_kra4" name="bg" src="kra4vor" fileName="common/CommonBg.xml" pkg="st7dgeqq" xy="166,50">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n307_qhgz" name="btn_close" src="fbc0v4o" fileName="common/btn_close.xml" pkg="st7dgeqq" xy="1144,75">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <image id="n326_kra4" name="bg_left" src="owd7dv7l" fileName="Images/di_panel.png" xy="-56,-60" size="603,51" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <graph id="n382_fykx" name="v_bg" xy="177,163" size="604,51" alpha="0.4" type="rect" lineSize="0" lineColor="#00000000" fillColor="#ff000000" corner="4">
+      <relation target="" sidePair="rightext-left,rightext-right"/>
+    </graph>
+    <image id="n327_kra4" name="bg_right" src="owd7dv7l" fileName="Images/di_panel.png" xy="177,212" size="979,480">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <list id="n309_gqfi" name="costFilterList" xy="295,-57" size="789,44" visible="false" alpha="0" layout="row" overflow="scroll" scrollBarFlags="128" margin="0,0,3,0" defaultItem="ui://p8mjxubrseb1v6o" autoClearItems="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <list id="n310_gqfi" name="pageList" xy="182,167" size="596,46" layout="row" overflow="scroll" scrollBarFlags="128" colGap="-1" defaultItem="ui://p8mjxubrbxaz3q" autoClearItems="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <image id="n313_seb1" name="title" src="jyobdv84" fileName="Images/new/bbg.png" xy="656,75" pivot="0.5,0.5" anchor="true" size="142,46">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <component id="n320_ojv2" name="Node_attach" src="ilk5vnm" fileName="Node.xml" pkg="o8ixb2zy" xy="174,694" size="0,0"/>
+    <image id="n330_izrx" name="n330" src="izrxdv7p" fileName="Images/new/aa.png" xy="175,101" size="96,57">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n331_izrx" name="n331" xy="304,116" size="202,32" fontSize="22" color="#ffff00" bold="true" strokeColor="#000000" strokeSize="3" text="热血江湖武林百宝阁">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n332_izrx" name="toTopUp" src="ighbkvp6" fileName="common/btn_first_green.xml" pkg="st7dgeqq" xy="1005,132">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="充值" selectedTitle="充值"/>
+    </component>
+    <graph id="n345_u2za" name="n345" xy="791,104" size="196,45" type="rect" lineSize="2" lineColor="#ff3f7f9b" fillColor="#ff000000" corner="4"/>
+    <graph id="n346_u2za" name="n346" xy="790,155" size="199,45" type="rect" lineSize="2" lineColor="#ff3f7f9b" fillColor="#ff000000" corner="4"/>
+    <component id="n333_izrx" name="moneyRoot" src="ilk5vnm" fileName="Node.xml" pkg="o8ixb2zy" xy="795,109" size="36,36" aspect="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n334_izrx" name="moneyNum" xy="835,106" size="149,42" fontSize="22" color="#33ff00" vAlign="middle" autoSize="none" singleLine="true" text="0">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n380_fykx" name="moneyRoot_bind" src="fykxdv82" fileName="Components/MoneyIcon.xml" xy="797,161" size="32,32" aspect="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n381_fykx" name="moneyNum_bind" xy="835,157" size="151,42" fontSize="22" color="#33ff00" vAlign="middle" autoSize="none" singleLine="true" text="0">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <graph id="n337_u2za" name="n337" xy="183,217" size="478,469" type="rect" lineSize="2" lineColor="#ff2f5d68" fillColor="#ff000000" corner="5,5,0,0"/>
+    <list id="n311_seb1" name="storeList" xy="185,266" size="474,417" overflow="scroll" margin="1,0,0,0" lineGap="-1" defaultItem="ui://p8mjxubrcym74q" renderOrder="descent" autoClearItems="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </list>
+    <graph id="n339_u2za" name="n339" xy="183,217" size="478,49" type="rect" lineSize="2" lineColor="#ff2f5d68" fillColor="#ff0a2c44" corner="5,5,0,0"/>
+    <component id="n329_iwlb" name="noItemtip" src="iwlbkvq1" fileName="common/iconNotingCom.xml" pkg="st7dgeqq" xy="234,331">
+      <gearDisplay controller="isHaveStore" pages="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Label title="暂无商品"/>
+    </component>
+    <graph id="n338_u2za" name="n338" xy="669,217" size="478,469" type="rect" lineSize="2" lineColor="#ff61a7bf" fillColor="#ff000000" corner="5,5,0,0"/>
+    <graph id="n357_u2za" name="n357" xy="183,217" size="102,49" type="rect" lineSize="2" lineColor="#ff2f5d68" fillColor="#ff0a2c44" corner="5,0,0,0"/>
+    <text id="n340_u2za" name="n340" xy="210,228" size="49,29" fontSize="20" color="#ffffff" letterSpacing="5" text="物品"/>
+    <graph id="n358_u2za" name="n358" xy="283,217" size="132,49" type="rect" lineSize="2" lineColor="#ff2f5d68" fillColor="#ff0a2c44"/>
+    <text id="n341_u2za" name="n341" xy="325,228" size="60,29" fontSize="20" color="#ffffff" letterSpacing="5" text="名 称"/>
+    <graph id="n359_u2za" name="n359" xy="413,217" size="89,49" type="rect" lineSize="2" lineColor="#ff2f5d68" fillColor="#ff0a2c44"/>
+    <text id="n342_u2za" name="n342" xy="439,228" size="49,29" fontSize="20" color="#ffffff" letterSpacing="5" text="价格"/>
+    <text id="n343_u2za" name="n343" xy="550,228" size="60,29" fontSize="20" color="#ffffff" letterSpacing="5" text="说 明"/>
+    <component id="n356_u2za" name="btn_payjf" src="c7hudv7q" fileName="Components/btn_payjf.xml" xy="544,116" size="95,34" aspect="true">
+      <Button title="购买金符" titleColor="#ffff00" titleFontSize="18"/>
+    </component>
+    <graph id="n344_u2za" name="n344" xy="682,229" size="451,286" type="rect" lineSize="2" lineColor="#ff34a9cb" fillColor="#ff082134" corner="4"/>
+    <component id="n383_fykx" name="PreviewModel" src="fykxdv83" fileName="Components/TreasureItemPreview.xml" xy="682,229" size="451,286" touchable="false"/>
+    <component id="n347_u2za" name="commonItem" src="u13q2" fileName="Icons/CommonItem.xml" pkg="st7dgeqq" xy="700,242" size="78,78" aspect="true"/>
+    <text id="n348_u2za" name="n348" xy="817,244" size="74,29" fontSize="20" color="#ffffff" letterSpacing="5" text="名称："/>
+    <text id="n349_u2za" name="n349" xy="817,286" size="74,29" fontSize="20" color="#ffffff" letterSpacing="5" text="价格："/>
+    <text id="n350_u2za" name="item_name" xy="909,245" size="199,29" fontSize="20" color="#ffffff" letterSpacing="5" text="商品名称（自动）"/>
+    <text id="n351_u2za" name="item_price" xy="957,286" size="41,29" fontSize="20" color="#ff0000" letterSpacing="2" bold="true" text="999"/>
+    <component id="n376_fykx" name="item_detail" src="fykxdv81" fileName="Components/item_detail.xml" xy="697,324" size="420,184"/>
+    <graph id="n355_u2za" name="n355" xy="683,520" size="451,154" type="rect" lineSize="2" lineColor="#ff34a9cb" fillColor="#ff082134" corner="4"/>
+    <component id="n361_u2za" name="max_num" src="u2zadv7z" fileName="Components/btn_max.xml" xy="971,533"/>
+    <component id="n362_u2za" name="min_num" src="u2zadv80" fileName="Components/btn_min.xml" xy="761,533"/>
+    <component id="n363_u2za" name="add_num" src="u2zadv7x" fileName="Components/btn_add.xml" xy="934,533"/>
+    <component id="n364_u2za" name="sub_num" src="u2zadv7y" fileName="Components/btn_sub.xml" xy="798,533"/>
+    <graph id="n365_u2za" name="n365" xy="837,533" size="94,36" type="rect" lineSize="2" lineColor="#ff3f7f9b" fillColor="#ff000000" corner="4"/>
+    <text id="n366_u2za" name="needed_num" xy="841,538" size="85,26" fontSize="18" color="#ffff00" align="center" vAlign="middle" letterSpacing="1" autoSize="none" bold="true" text="99"/>
+    <text id="n367_u2za" name="num" xy="693,537" size="71,28" fontSize="19" color="#ffffff" align="center" letterSpacing="5" bold="true" text="数量："/>
+    <text id="n368_u2za" name="n368" xy="693,582" size="71,28" fontSize="19" color="#ffffff" align="center" letterSpacing="5" bold="true" text="总价："/>
+    <text id="n377_fykx" name="n377" xy="693,626" size="71,28" fontSize="19" color="#ffffff" letterSpacing="5" autoSize="none" bold="true" text="拥有："/>
+    <graph id="n369_u2za" name="n369" xy="799,578" size="171,36" type="rect" lineSize="2" lineColor="#ff3f7f9b" fillColor="#ff000000" corner="4"/>
+    <text id="n371_u2za" name="total_price" xy="803,582" size="162,28" fontSize="19" color="#ff0000" align="center" autoSize="none" bold="true" text="99999"/>
+    <component id="n370_u2za" name="checkbox" src="u2zadv7w" fileName="Components/use_bound_coin.xml" xy="1033,535"/>
+    <component id="n372_fykx" name="buy_now" src="c7hudv7q" fileName="Components/btn_payjf.xml" xy="977,577" size="144,79">
+      <Button title="立即购买" titleColor="#ff0000" titleFontSize="28"/>
+    </component>
+    <component id="n374_fykx" name="money_type" src="fykxdv82" fileName="Components/MoneyIcon.xml" xy="910,281" size="32,32" aspect="true">
+      <relation target="" sidePair=""/>
+    </component>
+    <component id="n375_fykx" name="money_type2" src="fykxdv82" fileName="Components/MoneyIcon.xml" xy="759,577" size="32,32" aspect="true">
+      <relation target="" sidePair=""/>
+    </component>
+    <component id="n378_fykx" name="money_type3" src="fykxdv82" fileName="Components/MoneyIcon.xml" xy="759,622" size="32,32" aspect="true">
+      <relation target="" sidePair=""/>
+    </component>
+    <text id="n379_fykx" name="property" xy="799,626" size="162,28" fontSize="19" color="#00ff00" align="center" vAlign="middle" autoSize="none" bold="true" text="99999"/>
+  </displayList>
+</component>

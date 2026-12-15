@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="119,45" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n0_dsj7" name="n0" src="dsj722" fileName="Images/7.png" xy="0,0">
+      <gearDisplay controller="button" pages="0"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n1_dsj7" name="n1" src="dsj723" fileName="Images/8.png" xy="0,0">
+      <gearDisplay controller="button" pages="1"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n2_dsj7" name="n2" src="dsj71y" fileName="Images/10.png" xy="0,0">
+      <gearDisplay controller="button" pages="2"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n3_dsj7" name="n3" src="dsj71y" fileName="Images/10.png" xy="0,0">
+      <gearDisplay controller="button" pages="3"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <text id="n4_dsj7" name="n4" xy="35,4" size="52,34" fontSize="24" color="#ffff00" align="center" vAlign="middle" strokeColor="#000000" text="领取"/>
+  </displayList>
+  <Button/>
+</component>

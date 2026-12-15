@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="102,22" extention="ComboBox" designImageOffsetX="-229" designImageOffsetY="-195">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n0_80vf" name="n0" src="emvc54" fileName="image/comobox_frame.png" pkg="qa9a7rit" xy="0,0" size="102,22">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <text id="n1_80vf" name="title" xy="4,0" size="74,22" fontSize="12" color="#6eae9f" vAlign="middle" autoSize="shrink" singleLine="true" text="全部">
+      <relation target="" sidePair="left-left,top-top,bottom-bottom"/>
+    </text>
+    <image id="n2_yqmu" name="n2" src="emvc52" fileName="image/combobox_arrow_bg.png" pkg="qa9a7rit" xy="84,2">
+      <relation target="" sidePair="middle-middle,right-right"/>
+    </image>
+    <image id="n3_yqmu" name="n3" src="emvc51" fileName="image/combobox_arrow.png" pkg="qa9a7rit" xy="87,7">
+      <relation target="" sidePair="middle-middle,right-right"/>
+    </image>
+  </displayList>
+  <ComboBox dropdown="ui://brz7yunln0552k"/>
+</component>

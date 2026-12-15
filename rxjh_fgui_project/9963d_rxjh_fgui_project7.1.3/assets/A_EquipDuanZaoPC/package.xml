@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="wbxsy8rr">
+  <resources>
+    <component id="ix5u0" name="PcEquipDuanZao.xml" path="/" exported="true"/>
+    <component id="ix5u1" name="itemRoot.xml" path="/Components/01duanzao/"/>
+    <component id="ix5u2" name="item_select.xml" path="/Components/01duanzao/"/>
+    <image id="ix5u3" name="cost1.png" path="/Images/01duanzao/"/>
+    <image id="ix5u4" name="cost2.png" path="/Images/01duanzao/"/>
+    <image id="ix5u5" name="gou.png" path="/Images/01duanzao/"/>
+    <image id="ix5u6" name="jia1.png" path="/Images/01duanzao/"/>
+    <image id="ix5u7" name="jia2.png" path="/Images/01duanzao/"/>
+    <image id="ix5u8" name="kuangdi1.png" path="/Images/01duanzao/"/>
+    <image id="ix5u9" name="kuangdi2.png" path="/Images/01duanzao/" scale="9grid" scale9grid="8,8,16,16" duplicatePadding="true"/>
+    <image id="ix5ua" name="rightbg.png" path="/Images/01duanzao/"/>
+    <component id="ix5ub" name="qhpanl.xml" path="/Components/01duanzao/"/>
+    <component id="ix5uc" name="tanchuang1.xml" path="/Components/01duanzao/"/>
+    <component id="ix5ud" name="btn_text.xml" path="/Components/01duanzao/"/>
+    <component id="pcqh01" name="checkBox.xml" path="/Components/01duanzao/"/>
+    <component id="ix5ue" name="jgpanl.xml" path="/Components/01duanzao/"/>
+    <component id="ix5uf" name="hcpanl.xml" path="/Components/01duanzao/"/>
+    <component id="ix5ug" name="fypanl.xml" path="/Components/01duanzao/"/>
+    <component id="ix5uh" name="page_rightlv.xml" path="/Components/"/>
+    <image id="ix5ui" name="pagerilv1.png" path="/Images/"/>
+    <image id="ix5uj" name="pagerilv2.png" path="/Images/"/>
+    <image id="nph5k" name="01.png" path="/Images/newimg/"/>
+    <image id="nph5l" name="02.png" path="/Images/newimg/"/>
+    <image id="nph5m" name="03.png" path="/Images/newimg/"/>
+    <image id="nph5n" name="04.png" path="/Images/newimg/"/>
+    <image id="nph5o" name="05.png" path="/Images/newimg/"/>
+    <image id="nph5p" name="06.png" path="/Images/newimg/"/>
+    <image id="nph5q" name="07.png" path="/Images/newimg/"/>
+    <image id="nph5r" name="08.png" path="/Images/newimg/"/>
+    <image id="nph5s" name="09.png" path="/Images/newimg/"/>
+    <image id="nph5t" name="010.png" path="/Images/newimg/"/>
+    <image id="nph5u" name="011.png" path="/Images/newimg/"/>
+    <image id="nph5v" name="012.png" path="/Images/newimg/"/>
+    <image id="nph5w" name="013.png" path="/Images/newimg/"/>
+    <image id="nph5x" name="014.png" path="/Images/newimg/"/>
+    <image id="nph5y" name="015.png" path="/Images/newimg/"/>
+    <image id="8v8xz" name="08.png" path="/Images/01duanzao/"/>
+    <image id="8v8x10" name="09.png" path="/Images/01duanzao/"/>
+    <image id="8v8x11" name="010.png" path="/Images/01duanzao/"/>
+    <image id="8v8x12" name="011.png" path="/Images/01duanzao/"/>
+    <image id="8v8x13" name="012.png" path="/Images/01duanzao/"/>
+    <image id="8v8x14" name="013.png" path="/Images/01duanzao/"/>
+    <image id="8v8x15" name="014.png" path="/Images/01duanzao/"/>
+    <image id="8v8x16" name="015.png" path="/Images/01duanzao/"/>
+    <image id="8v8x17" name="01.png" path="/Images/01duanzao/"/>
+    <image id="8v8x18" name="02.png" path="/Images/01duanzao/"/>
+    <image id="8v8x19" name="03.png" path="/Images/01duanzao/"/>
+    <image id="8v8x1a" name="04.png" path="/Images/01duanzao/"/>
+    <image id="8v8x1b" name="05.png" path="/Images/01duanzao/"/>
+    <image id="8v8x1c" name="06.png" path="/Images/01duanzao/"/>
+    <image id="8v8x1d" name="07.png" path="/Images/01duanzao/"/>
+    <component id="iyhl1e" name="zhpanl.xml" path="/Components/01duanzao/"/>
+    <image id="iyhl1f" name="01.png" path="/Components/01duanzao/"/>
+    <image id="iyhl1g" name="07.png" path="/Images/01duanzao/newimg/"/>
+    <image id="iyhl1h" name="06.png" path="/Images/01duanzao/newimg/"/>
+    <image id="iyhl1i" name="05.png" path="/Images/01duanzao/newimg/"/>
+    <image id="iyhl1j" name="04.png" path="/Images/01duanzao/newimg/"/>
+    <image id="iyhl1k" name="03.png" path="/Images/01duanzao/newimg/"/>
+    <image id="iyhl1l" name="02.png" path="/Images/01duanzao/newimg/"/>
+    <image id="iyhl1m" name="015.png" path="/Images/01duanzao/newimg/"/>
+    <image id="iyhl1n" name="014.png" path="/Images/01duanzao/newimg/"/>
+    <image id="iyhl1o" name="013.png" path="/Images/01duanzao/newimg/"/>
+    <image id="iyhl1p" name="012.png" path="/Images/01duanzao/newimg/"/>
+    <image id="iyhl1q" name="011.png" path="/Images/01duanzao/newimg/"/>
+    <image id="iyhl1r" name="010.png" path="/Images/01duanzao/newimg/"/>
+    <image id="iyhl1s" name="01.png" path="/Images/01duanzao/newimg/"/>
+    <image id="iyhl1t" name="09.png" path="/Components/01duanzao/"/>
+    <image id="iyhl1u" name="08.png" path="/Components/01duanzao/"/>
+    <image id="iyhl1v" name="07.png" path="/Components/01duanzao/"/>
+    <image id="iyhl1w" name="06.png" path="/Components/01duanzao/"/>
+    <image id="iyhl1x" name="05.png" path="/Components/01duanzao/"/>
+    <image id="iyhl1y" name="04.png" path="/Components/01duanzao/"/>
+    <image id="iyhl1z" name="03.png" path="/Components/01duanzao/"/>
+    <image id="iyhl20" name="02.png" path="/Components/01duanzao/"/>
+    <image id="iyhl21" name="015.png" path="/Components/01duanzao/"/>
+    <image id="iyhl22" name="014.png" path="/Components/01duanzao/"/>
+    <image id="iyhl23" name="013.png" path="/Components/01duanzao/"/>
+    <image id="iyhl24" name="012.png" path="/Components/01duanzao/"/>
+    <image id="iyhl25" name="011.png" path="/Components/01duanzao/"/>
+    <image id="iyhl26" name="010.png" path="/Components/01duanzao/"/>
+    <image id="iyhl27" name="08.png" path="/Images/01duanzao/newimg/"/>
+    <image id="iyhl28" name="09.png" path="/Images/01duanzao/newimg/"/>
+    <image id="cspu29" name="icon_hei_bg.png" path="/Images/" scale="9grid" scale9grid="8,6,16,12"/>
+    <component id="s04x2a" name="item_select2.xml" path="/Components/01duanzao/"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

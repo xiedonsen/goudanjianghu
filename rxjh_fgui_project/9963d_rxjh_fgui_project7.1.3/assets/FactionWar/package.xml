@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="sgmta2jc">
+  <resources>
+    <component id="drckf" name="iconItem.xml" path="/Components/" exported="true"/>
+    <image id="k77dk" name="btn_zong.png" path="/Images/" exported="true"/>
+    <component id="k77dl" name="TipWarDiePanl.xml" path="/" exported="true"/>
+    <image id="k77dm" name="btn_hong.png" path="/Images/" exported="true" scale="9grid" scale9grid="16,13,32,26"/>
+    <component id="k77do" name="ydfhBtn.xml" path="/Components/" exported="true"/>
+    <component id="rg1tq" name="FactionWarResultPanel.xml" path="/" exported="true"/>
+    <image id="r1x31e" name="01(2).png" path="/Images/" exported="true"/>
+    <image id="r1x31f" name="02(2).png" path="/Images/" exported="true"/>
+    <image id="r1x31g" name="03(1).png" path="/Images/" exported="true"/>
+    <image id="r1x31h" name="04(1).png" path="/Images/" exported="true"/>
+    <image id="r1x31i" name="分割线.png" path="/Images/" exported="true"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="120,34" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="3"/>
+  <displayList>
+    <image id="n5_nic4" name="n5" src="lxrgv56" fileName="image/checkbox_bg.png" pkg="st7dgeqq" xy="1,1"/>
+    <image id="n6_nic4" name="Select" src="lxrgv57" fileName="image/checkbox_icon.png" pkg="st7dgeqq" xy="1,1">
+      <gearDisplay controller="button" pages="1,3"/>
+    </image>
+    <text id="n7_nic4" name="title" xy="35,2" size="84,29" fontSize="20" color="#ffffff" text="怪物优先"/>
+  </displayList>
+  <Button mode="Check"/>
+</component>

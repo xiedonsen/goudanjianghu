@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="230,340">
+  <controller name="IsActive" pages="0,,1," selected="0"/>
+  <displayList>
+    <graph id="n0_j9zz" name="modelRoot" xy="0,0" pivot="0.5,1" size="230,312"/>
+    <text id="n1_j9zz" name="monName" xy="0,318" size="230,22" fontSize="14" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="怪物名字">
+      <gearColor controller="IsActive" pages="1" values="#00ff00,#000000" default="#ffffff,#000000"/>
+    </text>
+  </displayList>
+</component>

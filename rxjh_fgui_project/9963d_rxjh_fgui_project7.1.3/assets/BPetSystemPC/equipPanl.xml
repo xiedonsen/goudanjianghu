@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="210,429">
+  <displayList>
+    <list id="n50_mawg" name="equipList" xy="-1,0" size="210,334" layout="flow_hz" overflow="scroll" lineGap="5" colGap="5" lineItemCount="4" defaultItem="ui://ty1r2y5fm0m25p" autoClearItems="true">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <text id="n54_mawg" name="n54" xy="151,350" pivot="0.5,0.5" size="39,22" font="SimHei" fontSize="14" color="#ffff00" align="center" vAlign="middle" text="0/120"/>
+    <component id="n52_mawg" name="btn_zl" src="m0m2g" fileName="Components/shuxing/btn_zong.xml" xy="46,373" size="120,40">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="整 理" titleColor="#ffffff" titleFontSize="14"/>
+    </component>
+  </displayList>
+</component>

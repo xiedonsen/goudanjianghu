@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="70,28" pivot="0.5,0.5" extention="Button">
+  <displayList>
+    <image id="n0_kwu7" name="n0" src="k5e7v8m" fileName="Images/Assist/main_assist_mission_bg_9.png" xy="0,0" size="70,28" alpha="0.8">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <text id="n1_kwu7" name="title" xy="0,0" size="70,28" fontSize="18" color="#e5e2e2" align="center" vAlign="middle" letterSpacing="3" autoSize="none" text="标题"/>
+  </displayList>
+  <Button downEffect="scale" downEffectValue="0.8"/>
+</component>

@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750">
+  <controller name="itemlist" exported="true" pages="0,装备,1,背包" selected="0"/>
+  <controller name="tips" exported="true" pages="0,关闭tips,1,打开tips" selected="0"/>
+  <controller name="page" exported="true" pages="3,合成,0,装备强化,2,装备赋予,4,组合" selected="0"/>
+  <displayList>
+    <component id="n1_ler3" name="bg" src="kra4vor" fileName="common/CommonBg.xml" pkg="st7dgeqq" xy="154,46" size="1007,645">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n3_ler3" name="closebtn" src="izp31" fileName="Components/tongyong/closebtn_yuan.xml" xy="1105,51">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n4_ler3" name="n4" xy="575,53" pivot="0.5,0.5" size="145,36" font="ui://st7dgeqq9kdgkvpj" fontSize="22" color="#9aafbb" align="center" autoSize="none" text="锻造">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <image id="n6_ler3" name="n6" src="outzz" fileName="Images/04duanzao/015.png" xy="637,104" size="504,572">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n44_e79e" name="n44" xy="344,372" pivot="0.5,0.5" size="99,32" fontSize="22" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="背 包">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n45_e79e" name="n45" xy="344,104" pivot="0.5,0.5" size="99,32" fontSize="22" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="装 备">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <image id="n46_mg2j" name="n46" src="izp34" fileName="Images/0tongyong/0tongyong/huawen1.png" xy="429,109">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n47_mg2j" name="n47" src="izp34" fileName="Images/0tongyong/0tongyong/huawen1.png" xy="429,376">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n48_mg2j" name="n48" src="izp35" fileName="Images/0tongyong/0tongyong/huawen2.png" xy="315,109">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n49_mg2j" name="n49" src="izp35" fileName="Images/0tongyong/0tongyong/huawen2.png" xy="315,376">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n52_outz" name="n52" src="outzy" fileName="Images/04duanzao/04.png" xy="168,105" size="456,575" color="#666666">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <list id="n25_ger5" name="List_equip" xy="180,141" size="430,226" layout="pagination" overflow="scroll" margin="2,0,4,2" lineGap="5" colGap="5" lineItemCount="6" defaultItem="ui://fhcrjsfdz97f10" autoClearItems="true">
+      <gearDisplay controller="itemlist" pages="0,1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <list id="n28_ger5" name="List_bag" xy="180,416" size="430,262" layout="flow_hz" overflow="scroll" margin="2,0,4,2" lineGap="5" colGap="5" lineItemCount="6" defaultItem="ui://fhcrjsfdz97f10" autoClearItems="true">
+      <gearDisplay controller="itemlist" pages="0,1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <list id="n26_ger5" name="List_Page" xy="1149,92" size="51,554" scroll="horizontal" margin="4,2,6,0" lineGap="2" colGap="2" defaultItem="ui://st7dgeqquaxwkvq2" selectionController="page">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item title="合成"/>
+      <item title="强化"/>
+      <item title="赋予"/>
+      <item title="组合"/>
+    </list>
+    <component id="n23_ger5" name="panl_qh" src="izp3c" fileName="Components/duanzao/qianghua.xml" xy="643,107" size="498,580">
+      <gearDisplay2 controller="page" pages="0" condition="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n37_faep" name="panl_fy" src="izp3q" fileName="Components/duanzao/fuyu.xml" xy="643,107">
+      <gearDisplay controller="page" pages="2"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n39_bmxb" name="panl_hc" src="izp3r" fileName="Components/duanzao/hecheng.xml" xy="643,107">
+      <gearDisplay controller="page" pages="3"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n51_tkz5" name="panl_zh" src="izp3s" fileName="Components/duanzao/zhuhe.xml" xy="643,107">
+      <gearDisplay controller="page" pages="4"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n30_o4l6" name="btntips" src="izp3t" fileName="Components/tongyong/btn_wenhao.xml" xy="1104,109" size="30,30" aspect="true">
+      <gearDisplay controller="tips" pages="0,1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n40_qxgu" name="panl_tip" src="izp3v" fileName="Components/duanzao/tips.xml" xy="432,67">
+      <gearDisplay controller="tips" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+  </displayList>
+</component>

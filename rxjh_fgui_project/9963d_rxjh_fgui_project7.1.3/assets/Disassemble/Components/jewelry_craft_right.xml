@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="500,580">
+  <displayList>
+    <image id="n24_bv06" name="n24" src="vf8c4" fileName="Images/rightbg.png" xy="38,12"/>
+    <text id="n_tip" name="tip_text" xy="50,24" size="406,48" fontSize="18" color="#fcf1bf" align="center" vAlign="middle" autoSize="none" strokeColor="#000000" text="选择首饰类型，消耗碎片进行合成或升级"/>
+        <component id="n_btn_help" name="btn_help" src="fbc0v4p" fileName="common/btn_help.xml" pkg="st7dgeqq" xy="468,18" size="30,30"/>
+    <component id="n_btn_neck" name="btn_type1" src="vf8c7" fileName="Components/page_btn_toplv.xml" xy="50,88" size="120,41">
+      <Button title="项链"/>
+    </component>
+    <component id="n_btn_ear" name="btn_type2" src="vf8c7" fileName="Components/page_btn_toplv.xml" xy="190,88" size="120,41">
+      <Button title="耳环"/>
+    </component>
+    <component id="n_btn_ring" name="btn_type3" src="vf8c7" fileName="Components/page_btn_toplv.xml" xy="330,88" size="120,41">
+      <Button title="戒指"/>
+    </component>
+    <text id="n_lbl_equip" name="lbl_equip" xy="155,149" size="190,28" fontSize="18" color="#00ff00" align="center" autoSize="none" text="选择首饰"/>
+    <component id="n26_ouy5" name="xzequip" src="ei02" fileName="Components/inherit_item_select.xml" xy="217,305"/>
+    <text id="n_lbl_frag" name="lbl_frag" xy="155,268" size="190,28" fontSize="18" color="#ffff00" align="center" autoSize="none" text="消耗碎片"/>
+    <component id="n_xz_frag" name="xz_frag" src="ei02" fileName="Components/inherit_item_select.xml" xy="217,200"/>
+    <text id="n_lbl_result" name="lbl_result" xy="155,387" size="190,28" fontSize="18" color="#ffff00" align="center" autoSize="none" text="合成结果"/>
+    <component id="n_xz_result" name="xz_result" src="ei02" fileName="Components/inherit_item_select.xml" xy="216,419"/>
+    <text id="n_cost" name="txt_cost" xy="100,490" size="300,28" fontSize="18" color="#ffffff" align="center" autoSize="none" text="消耗：碎片×200"/>
+    <component id="n25_bv06" name="qhbtn" src="bv06klk" fileName="Components/tybtn1.xml" xy="171,516">
+      <Button title="合成"/>
+    </component>
+  </displayList>
+</component>

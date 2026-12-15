@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1024,768" opaque="false">
+  <displayList>
+    <image id="n59_mh2i" name="bg" src="g2qekvp1" fileName="image/black_bg.png" pkg="st7dgeqq" xy="512,400" pivot="0.5,0.5" anchor="true" size="390,410">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <list id="n61_wysv" name="list_page" xy="512,178" pivot="0.5,0.5" anchor="true" size="380,28" layout="row" overflow="hidden" scroll="horizontal" defaultItem="ui://0vpx0897f0so4" align="center" vAlign="middle">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <list id="n36_w0rg" name="list_skill" xy="512,400" pivot="0.5,0.5" anchor="true" size="380,400" overflow="scroll" defaultItem="ui://0vpx0897w0rgc">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <richtext id="n62_spth" name="text_myScore" xy="629,620" pivot="0.5,0.5" anchor="true" size="150,24" fontSize="12" color="#f1ffeb" align="center" vAlign="middle" autoSize="none" strokeColor="#000000" text="剩余历练：10000">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </richtext>
+    <richtext id="n66_oh64" name="text_info" xy="350,620" pivot="0.5,0.5" anchor="true" size="60,24" visible="false" fontSize="12" color="#ff0000" align="center" vAlign="middle" autoSize="none" text="挂机设置">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </richtext>
+    <component id="n54_hb5x" name="btn_reset" src="emvc4" fileName="common/btn_first_red.xml" pkg="qa9a7rit" xy="528,620" pivot="0.5,0.5" anchor="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="重置键位" titleColor="#fced00" titleFontSize="12"/>
+    </component>
+    <graph id="n90_release" name="mask" xy="512,384" pivot="0.5,0.5" anchor="true" size="1024,768" visible="false" alpha="0" type="rect" fillColor="#ff000000">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <image id="n91_release" name="bg_release" src="emvc54" fileName="image/comobox_frame.png" pkg="qa9a7rit" xy="400,622" pivot="0.5,0.5" anchor="true" size="160,24" group="n95_release">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n92_release" name="text_release" xy="395,622" pivot="0.5,0.5" anchor="true" size="120,22" group="n95_release" fontSize="14" color="#7cc3b3" align="center" vAlign="middle" autoSize="none" singleLine="true" text="循环释放">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n93_release" name="btn_release" src="fvar1l" fileName="Components/btn_combox.xml" xy="468,623" pivot="0.5,0.5" anchor="true" size="30,30" group="n95_release">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <list id="n94_release" name="list_release" xy="400,604" pivot="0.5,1" anchor="true" size="160,120" group="n95_release" visible="false" overflow="scroll" defaultItem="ui://0vpx0897fvar1m" align="center" vAlign="bottom" renderOrder="descent">
+      <relation target="" sidePair="center-center,top-top"/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <group id="n95_release" name="panel_release" xy="320,484" size="163,154"/>
+    <component id="n64_oh64" name="btn_switch" src="oh641h" fileName="Components/btn_switch.xml" xy="420,620" pivot="0.5,0.5" anchor="true" visible="false"/>
+  </displayList>
+</component>

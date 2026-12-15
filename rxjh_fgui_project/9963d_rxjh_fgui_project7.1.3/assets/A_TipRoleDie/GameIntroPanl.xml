@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750">
+  <displayList>
+    <graph id="n0_mask" name="mask" xy="0,0" size="1334,750" alpha="0.3" touchable="false" type="rect" lineSize="0" fillColor="#ff000000">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <component id="n1_bg" name="bg" src="kra4vor" fileName="common/CommonBg.xml" pkg="st7dgeqq" xy="667,375" pivot="0.5,0.5" anchor="true" size="1000,650" group="n99_root"/>
+    <component id="n2_close" name="btn_close" src="fbc0v4o" fileName="common/btn_close.xml" pkg="st7dgeqq" xy="1144,78" group="n99_root"/>
+    <text id="n3_title" name="title" xy="667,78" pivot="0.5,0.5" anchor="true" size="500,34" group="n99_root" font="ui://st7dgeqq9kdgkvpj" fontSize="24" color="#9aafbb" align="center" vAlign="middle" autoSize="none" text="游戏说明"/>
+    <component id="n10_tab1" name="btn_tab1" src="oqrp10" fileName="GameIntroTab.xml" xy="185,115" size="120,36" group="n99_root">
+      <Button title="组队说明"/>
+    </component>
+    <component id="n11_tab2" name="btn_tab2" src="oqrp10" fileName="GameIntroTab.xml" xy="185,158" size="120,36" group="n99_root">
+      <Button title="武勋说明"/>
+    </component>
+    <component id="n14_tab3" name="btn_tab3" src="oqrp10" fileName="GameIntroTab.xml" xy="185,201" size="120,36" group="n99_root">
+      <Button title="善恶说明"/>
+    </component>
+    <component id="n12_tab4" name="btn_tab4" src="oqrp10" fileName="GameIntroTab.xml" xy="185,244" size="120,36" group="n99_root">
+      <Button title="等级说明"/>
+    </component>
+    <component id="n13_tab5" name="btn_tab5" src="oqrp10" fileName="GameIntroTab.xml" xy="185,287" size="120,36" group="n99_root">
+      <Button title="死亡说明"/>
+    </component>
+    <component id="n16_tab6" name="btn_tab6" src="oqrp10" fileName="GameIntroTab.xml" xy="185,330" size="120,36" group="n99_root">
+      <Button title="用药说明"/>
+    </component>
+    <component id="n17_tab7" name="btn_tab7" src="oqrp10" fileName="GameIntroTab.xml" xy="185,373" size="120,36" group="n99_root">
+      <Button title="灵兽说明"/>
+    </component>
+    <component id="n18_tab8" name="btn_tab8" src="oqrp10" fileName="GameIntroTab.xml" xy="185,416" size="120,36" group="n99_root">
+      <Button title="排行说明"/>
+    </component>
+    <component id="n19_tab9" name="btn_tab9" src="oqrp10" fileName="GameIntroTab.xml" xy="185,459" size="120,36" group="n99_root">
+  <Button title="首饰说明"/>
+</component>
+    <component id="n20_tab10" name="btn_tab10" src="oqrp10" fileName="GameIntroTab.xml" xy="185,502" size="120,36" group="n99_root">
+      <Button title="常见问题"/>
+    </component>
+        <component id="n21_tab11" name="btn_tab11" src="oqrp10" fileName="GameIntroTab.xml" xy="185,545" size="120,36" group="n99_root">
+      <Button title="回收说明"/>
+    </component>
+    <image id="n15_bginfo" name="bg_info" src="g2qekvp1" fileName="image/black_bg.png" pkg="st7dgeqq" xy="320,115" size="790,510" group="n99_root"/>
+    <text id="n20_subtitle" name="subtitle" xy="715,125" pivot="0.5,0" anchor="true" size="400,28" group="n99_root" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="死亡说明"/>
+    <component id="n21_scroll" name="content_scroll" src="oqrp30" fileName="GameIntroContentScroll.xml" xy="335,155" size="760,400" group="n99_root"/>
+    <text id="n22_footer" name="text_footer" xy="715,575" pivot="0.5,0" anchor="true" size="500,24" group="n99_root" fontSize="16" color="#ffff00" align="center" vAlign="middle" autoSize="none" text=""/>
+    <group id="n99_root" name="root" xy="167,50" size="1034,650" advanced="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </group>
+  </displayList>
+</component>

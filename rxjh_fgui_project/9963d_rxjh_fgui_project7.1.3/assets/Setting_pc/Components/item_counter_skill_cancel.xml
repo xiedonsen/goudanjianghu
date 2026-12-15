@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="35,53" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n32_gnrf" name="n32" src="emvc3r" fileName="image/icon_item1.png" pkg="qa9a7rit" xy="0,0" size="35,35"/>
+    <text id="n36_qc7t" name="n36" xy="2,2" size="31,31" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" singleLine="true" text="无"/>
+    <text id="n34_gnrf" name="title" xy="18,34" pivot="0.5,0" anchor="true" size="24,16" fontSize="10" color="#f1ffeb" align="center" vAlign="middle" text="默认"/>
+    <image id="n35_gnrf" name="select" src="gnrf6w" fileName="Images/item_skill_select.png" xy="0,0" size="35,35">
+      <gearDisplay controller="button" pages="1,3"/>
+    </image>
+  </displayList>
+  <Button mode="Check"/>
+</component>

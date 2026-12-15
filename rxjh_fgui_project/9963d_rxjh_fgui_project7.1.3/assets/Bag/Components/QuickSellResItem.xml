@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="60,60">
+  <displayList>
+    <loader id="n2_qsell" name="loader_di" xy="0,0" size="60,60" url="ui://st7dgeqqorj1vo4" fill="scale">
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+    <component id="n3_qsell" name="node_root" src="ilk5vnm" fileName="Node.xml" pkg="o8ixb2zy" xy="0,0" size="60,60">
+      <relation target="" sidePair="width-width,height-height"/>
+    </component>
+  </displayList>
+</component>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1000,588" opaque="false">
+  <controller name="RightState" pages="0,empty,1,has" selected="0"/>
+  <controller name="who" pages="0,徒弟,1,师傅" selected="0"/>
+  <displayList>
+    <image id="n21_leye" name="bg_left" src="fbc0v4r" fileName="image/frame_info.png" pkg="st7dgeqq" xy="0,1" size="235,585"/>
+    <image id="n183_tnn2" name="bg_left2" src="fbc0v4r" fileName="image/frame_info.png" pkg="st7dgeqq" xy="238,1" size="763,585"/>
+    <image id="n179_xpkf" name="n179" src="uaxwa" fileName="Images/content_bg_9.png" xy="241,1" size="371,585">
+      <gearDisplay controller="who" pages="1"/>
+    </image>
+    <image id="n82_nxdg" name="n82" src="uaxwa" fileName="Images/content_bg_9.png" xy="620,1" size="377,585">
+      <gearDisplay controller="who" pages="1"/>
+    </image>
+    <image id="n70_nxdg" name="n74" src="as7kvno" fileName="image/btn_first_9.png" pkg="st7dgeqq" xy="8,14" size="220,55" group="n73_nxdg"/>
+    <text id="n71_nxdg" name="text_mentor" xy="8,14" size="220,55" group="n73_nxdg" fontSize="22" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="我的师父"/>
+    <list id="n72_nxdg" name="list_mentor" xy="8,72" size="220,75" group="n73_nxdg" overflow="hidden" lineGap="8" defaultItem="ui://1rj0xwn4uaxw2g">
+      <item/>
+    </list>
+    <group id="n73_nxdg" name="n73" xy="8,14" size="220,133" advanced="true"/>
+    <image id="n74_nxdg" name="n78" src="as7kvno" fileName="image/btn_first_9.png" pkg="st7dgeqq" xy="8,152" size="220,55" group="n77_nxdg"/>
+    <text id="n75_nxdg" name="text_apprentice" xy="8,152" size="220,55" group="n77_nxdg" fontSize="22" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="我的徒弟"/>
+    <component id="n160_hk3n" name="btn_break" src="uaxw1p" fileName="Components/btn_second_green.xml" xy="57,520" size="130,45" group="n77_nxdg">
+      <gearDisplay controller="RightState" pages="1"/>
+      <Button title="解除关系"/>
+    </component>
+    <list id="n76_nxdg" name="list_apprentice" xy="8,210" size="220,230" group="n77_nxdg" overflow="hidden" lineGap="5" defaultItem="ui://1rj0xwn4uaxw2g">
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <text id="n161_oh3h" name="timeout" xy="51,490" size="140,22" group="n77_nxdg" visible="false" fontSize="14" color="#ff0000" ubb="true" text="将于23小时6分后解除">
+      <gearDisplay controller="RightState" pages="1"/>
+    </text>
+    <component id="n162_oh3h" name="btn_cancel" src="uaxw1p" fileName="Components/btn_second_green.xml" xy="57,520" size="130,45" group="n77_nxdg" visible="false">
+      <gearDisplay controller="RightState" pages="1"/>
+    </component>
+    <group id="n77_nxdg" name="n77" xy="8,152" size="220,413" advanced="true"/>
+    <image id="n182_vmzf" name="n182" src="uaxw8" fileName="Images/E1AE33960FEA08ACBDEBA49752FE1B3E.jpg" xy="242,2" size="757,495" group="n97_nxdg"/>
+    <component id="n79_nxdg" name="btn_applylist" src="uaxw1p" fileName="Components/btn_second_green.xml" xy="340,519" size="129,45" group="n97_nxdg">
+      <Button title="申请列表" titleColor="#ffff00" titleFontSize="18"/>
+    </component>
+    <text id="n159_hk3n" name="rule" xy="283,58" size="712,356" group="n97_nxdg" fontSize="18" color="#ffffff" leading="8" ubb="true" autoSize="none" autoClearText="true" text="拜师规则：&#xA;        徒弟一转后方可拜师&#xA;        师傅二转以上方可收徒&#xA;&#x9;&#x9;师徒之间等级差需20级才可以结成师徒关系，只在最初结成师徒关系时适用&#xA;&#x9;&#x9;作为师傅可以接收的徒弟上限为3名&#xA;&#x9;&#x9;作为徒弟只可以选择1名师傅&#xA;&#x9;&#x9;不同职业间不可结成师徒关系&#xA;&#x9;&#x9;师傅只可传授相差1转的武功给徒弟适用&#xA;&#x9;&#x9;已经结为师徒关系的一转玩家，在选择二钻派别时(正/邪)如与师傅不同，自动解除师徒关系，师傅已传授的武功无法再使用"/>
+    <component id="n180_jait" name="xzsf" src="uaxw1p" fileName="Components/btn_second_green.xml" xy="600,519" size="129,45" group="n97_nxdg">
+      <Button title="申请师傅" titleColor="#ffff00" titleFontSize="18"/>
+    </component>
+    <component id="n181_jait" name="xztd" src="uaxw1p" fileName="Components/btn_second_green.xml" xy="765,519" size="129,45" group="n97_nxdg">
+      <Button title="申请徒弟" titleColor="#ffff00" titleFontSize="18"/>
+    </component>
+    <group id="n97_nxdg" name="group_empty" xy="242,2" size="757,562" advanced="true">
+      <gearDisplay controller="RightState" pages="0"/>
+    </group>
+    <image id="n177_xpkf" name="n177" src="uaxwv" fileName="Images/UserBg.png" xy="244,35" size="359,480" group="n115_k27e"/>
+    <graph id="n154_hk3n" name="model" xy="362,318" pivot="0.5,1" size="118,100" group="n115_k27e" type="rect" lineSize="0" fillColor="#00000000"/>
+    <list id="n127_hk3n" name="getSkill" xy="620,87" size="359,113" group="n143_hk3n" layout="row" overflow="scroll" margin="0,0,20,20" colGap="10" defaultItem="ui://1rj0xwn4uaxwk">
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <image id="n176_mgo5" name="n176" src="uaxwj" fileName="Images/011.png" xy="675,318" group="n143_hk3n"/>
+    <image id="n163_mgo5" name="n163" src="uaxwj" fileName="Images/011.png" xy="674,36" group="n143_hk3n"/>
+    <text id="n128_hk3n" name="n128" xy="620,40" size="346,32" group="n143_hk3n" fontSize="22" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="武功传授"/>
+    <text id="n129_hk3n" name="n129" xy="620,321" size="346,32" group="n143_hk3n" fontSize="22" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="贡献度"/>
+    <text id="n130_hk3n" name="n130" xy="624,390" size="120,26" group="n143_hk3n" fontSize="18" color="#ffffff" align="right" vAlign="middle" autoSize="none" text="贡献度等级："/>
+    <text id="n131_hk3n" name="n131" xy="624,461" size="120,26" group="n143_hk3n" fontSize="18" color="#ffffff" align="right" vAlign="middle" autoSize="none" text="贡献度："/>
+    <text id="n139_hk3n" name="wdgxd" xy="764,391" size="170,26" group="n143_hk3n" fontSize="18" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="1"/>
+    <component id="n140_hk3n" name="gxdjd" src="uaxwn" fileName="Components/ProgressBar1.xml" xy="764,464" size="170,20" group="n143_hk3n">
+      <ProgressBar max="100"/>
+    </component>
+    <group id="n143_hk3n" name="group_skill" xy="620,36" size="359,451" group="n115_k27e" advanced="true">
+      <gearDisplay controller="RightState" pages="1"/>
+      <gearDisplay2 controller="who" pages="0" condition="0"/>
+    </group>
+    <list id="n146_hk3n" name="giveSkillList" xy="620,63" size="359,113" group="n157_hk3n" layout="row" overflow="scroll" margin="0,0,20,20" colGap="10" defaultItem="ui://1rj0xwn4uaxwk" align="center">
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <image id="n164_mgo5" name="n164" src="uaxwj" fileName="Images/011.png" xy="678,12" group="n157_hk3n"/>
+    <image id="n166_mgo5" name="n166" src="uaxwj" fileName="Images/011.png" xy="678,433" group="n157_hk3n"/>
+    <image id="n165_mgo5" name="n165" src="uaxwj" fileName="Images/011.png" xy="678,184" group="n157_hk3n"/>
+    <text id="n147_hk3n" name="n147" xy="620,16" size="359,32" group="n157_hk3n" fontSize="22" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="武功传授"/>
+    <text id="n148_hk3n" name="n148" xy="620,189" size="359,32" group="n157_hk3n" fontSize="22" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="当前属性"/>
+    <list id="n149_hk3n" name="attrList" xy="620,232" size="359,198" group="n157_hk3n" overflow="scroll" defaultItem="ui://1rj0xwn4uaxw2q" align="center" autoClearItems="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <text id="n150_hk3n" name="n150" xy="620,439" size="359,32" group="n157_hk3n" fontSize="22" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="贡献度"/>
+    <text id="n151_hk3n" name="n151" xy="620,484" size="120,26" group="n157_hk3n" fontSize="18" color="#ffffff" align="right" vAlign="middle" autoSize="none" text="贡献度等级："/>
+    <text id="n152_hk3n" name="n152" xy="620,531" size="120,26" group="n157_hk3n" fontSize="18" color="#ffffff" align="right" vAlign="middle" autoSize="none" text="贡献度："/>
+    <text id="n153_hk3n" name="gxdlv" xy="764,484" size="170,26" group="n157_hk3n" fontSize="18" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="1"/>
+    <component id="n155_hk3n" name="gxdjdt" src="uaxwn" fileName="Components/ProgressBar1.xml" xy="764,532" size="170,20" group="n157_hk3n">
+      <ProgressBar max="100"/>
+    </component>
+    <group id="n157_hk3n" name="group_skill_master" xy="620,12" size="359,545" group="n115_k27e" advanced="true">
+      <gearDisplay controller="RightState" pages="1"/>
+      <gearDisplay2 controller="who" pages="1" condition="0"/>
+    </group>
+    <group id="n115_k27e" name="group_has" xy="244,12" size="735,545" advanced="true">
+      <gearDisplay controller="RightState" pages="1"/>
+    </group>
+    <component id="n116_dcne" name="dialog" src="uaxw27" fileName="Components/CommonDialog.xml" xy="-183,-69" visible="false"/>
+    <component id="n156_hk3n" name="setSkillView" src="uaxw21" fileName="MySkill.xml" xy="160,16" size="696,570" visible="false"/>
+  </displayList>
+</component>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="1rj0xwn4">
+  <resources>
+    <component id="uaxw0" name="BreakRlationship.xml" path="/" exported="true"/>
+    <image id="uaxw1" name="icon_class6.png" path="/Images/"/>
+    <image id="uaxw2" name="icon_class5.png" path="/Images/"/>
+    <image id="uaxw3" name="icon_class4.png" path="/Images/"/>
+    <image id="uaxw4" name="icon_class3.png" path="/Images/"/>
+    <image id="uaxw5" name="icon_class2.png" path="/Images/"/>
+    <image id="uaxw6" name="icon_class1.png" path="/Images/"/>
+    <image id="uaxw7" name="friend_item_select_9.png" path="/Images/" scale="9grid" scale9grid="68,22,43,44"/>
+    <image id="uaxw8" name="E1AE33960FEA08ACBDEBA49752FE1B3E.jpg" path="/Images/"/>
+    <image id="uaxw9" name="discount_bg.png" path="/Images/"/>
+    <image id="uaxwa" name="content_bg_9.png" path="/Images/" scale="9grid" scale9grid="9,10,18,20"/>
+    <image id="uaxwb" name="checkbox_bg2.png" path="/Images/" scale="9grid" scale9grid="3,3,6,6"/>
+    <image id="uaxwc" name="btn_team_write.png" path="/Images/"/>
+    <image id="uaxwd" name="btn_team_set.png" path="/Images/"/>
+    <image id="uaxwe" name="btn_team_add.png" path="/Images/"/>
+    <image id="uaxwf" name="btn_menu4.png" path="/Images/"/>
+    <image id="uaxwg" name="btn_friend_info.png" path="/Images/"/>
+    <image id="uaxwh" name="bg_limit.png" path="/Images/"/>
+    <image id="uaxwi" name="02.png" path="/Images/" scale="9grid" scale9grid="51,8,102,16"/>
+    <image id="uaxwj" name="011.png" path="/Images/"/>
+    <component id="uaxwk" name="skillItem.xml" path="/Components/"/>
+    <component id="uaxwl" name="searchView.xml" path="/Components/"/>
+    <component id="uaxwm" name="searchBtn.xml" path="/Components/"/>
+    <component id="uaxwn" name="ProgressBar1.xml" path="/Components/"/>
+    <image id="uaxwo" name="img_d2_9.png" path="/Images/" scale="9grid" scale9grid="4,8,2,16"/>
+    <image id="uaxwp" name="img_di1.png" path="/Images/"/>
+    <image id="uaxwq" name="input_team_9.png" path="/Images/"/>
+    <image id="uaxwr" name="item_normal_9.png" path="/Images/"/>
+    <image id="uaxws" name="标题栏-分割线.png" path="/Images/"/>
+    <image id="uaxwt" name="标题栏-九宫.png" path="/Images/" scale="9grid" scale9grid="6,4,6,8"/>
+    <image id="uaxwu" name="半透内容底.png" path="/Images/"/>
+    <image id="uaxwv" name="UserBg.png" path="/Images/"/>
+    <image id="uaxww" name="team_zhenying3.png" path="/Images/"/>
+    <image id="uaxwx" name="team_zhenying2.png" path="/Images/"/>
+    <image id="uaxwy" name="team_zhenying1.png" path="/Images/"/>
+    <image id="uaxwz" name="team_item_bg.png" path="/Images/"/>
+    <image id="uaxw10" name="team_info_bg_9.png" path="/Images/" scale="9grid" scale9grid="59,6,118,12"/>
+    <image id="uaxw11" name="team_frame_top.png" path="/Images/"/>
+    <image id="uaxw12" name="taskbg.png" path="/Images/"/>
+    <component id="uaxw13" name="personTitle2.xml" path="/Components/"/>
+    <image id="uaxw14" name="split.png" path="/Images/"/>
+    <image id="uaxw15" name="skill_icon_attack(1).png" path="/Images/"/>
+    <image id="uaxw16" name="skill_frame.png" path="/Images/"/>
+    <image id="uaxw17" name="skill_add.png" path="/Images/"/>
+    <image id="uaxw18" name="shop_item_bg.png" path="/Images/"/>
+    <image id="uaxw19" name="neirongDI.png" path="/Images/"/>
+    <image id="uaxw1a" name="Mentor_frame_info.png" path="/Images/"/>
+    <image id="uaxw1b" name="main_player_bg_9.png" path="/Images/" scale="9grid" scale9grid="5,5,2,4"/>
+    <image id="uaxw1c" name="main_player_addition_add.png" path="/Images/"/>
+    <image id="uaxw1d" name="main_assist_unselect_btn_9.png" path="/Images/"/>
+    <image id="uaxw1e" name="item_publis_left_select_9.png" path="/Images/" scale="9grid" scale9grid="7,7,14,14"/>
+    <image id="uaxw1f" name="item_publis_left_bg_9.png" path="/Images/" scale="9grid" scale9grid="8,7,16,14"/>
+    <image id="uaxw1g" name="skill_icon_attack.png" path="/Images/"/>
+    <image id="uaxw1h" name="结义背景.png" path="/Images/"/>
+    <component id="uaxw1i" name="personTitle.xml" path="/Components/"/>
+    <component id="uaxw1j" name="personItem.xml" path="/Components/"/>
+    <component id="uaxw1k" name="checkBox.xml" path="/Components/"/>
+    <component id="uaxw1l" name="btn_tab.xml" path="/Components/"/>
+    <component id="uaxw1m" name="btn_skill.xml" path="/Components/"/>
+    <component id="uaxw1n" name="btn_setting.xml" path="/Components/"/>
+    <component id="uaxw1o" name="btn_second_red.xml" path="/Components/"/>
+    <component id="uaxw1p" name="btn_second_green.xml" path="/Components/"/>
+    <component id="uaxw1q" name="btn_search.xml" path="/Components/"/>
+    <component id="uaxw1r" name="btn_info.xml" path="/Components/"/>
+    <component id="uaxw1s" name="btn_help.xml" path="/Components/"/>
+    <component id="uaxw1t" name="btn_config.xml" path="/Components/"/>
+    <component id="uaxw1u" name="btn_close.xml" path="/Components/"/>
+    <component id="uaxw1v" name="btn_add.xml" path="/Components/"/>
+    <component id="uaxw1w" name="BreakTitle.xml" path="/Components/"/>
+    <component id="uaxw1x" name="BreakRlationship.xml" path="/Components/"/>
+    <component id="uaxw1y" name="BreakItem.xml" path="/Components/"/>
+    <component id="uaxw1z" name="SkillTipsPanel.xml" path="/" exported="true"/>
+    <component id="uaxw20" name="ShipApplyLists.xml" path="/" exported="true"/>
+    <component id="uaxw21" name="MySkill.xml" path="/" exported="true"/>
+    <component id="uaxw22" name="MyShipApplyLists.xml" path="/" exported="true"/>
+    <component id="uaxw23" name="MentorShipPanel.xml" path="/" exported="true"/>
+    <component id="uaxw24" name="FindPublishPanel.xml" path="/" exported="true"/>
+    <component id="uaxw25" name="FindMentorPanel.xml" path="/" exported="true"/>
+    <component id="uaxw26" name="FindApprenticePanel.xml" path="/" exported="true"/>
+    <component id="uaxw27" name="CommonDialog.xml" path="/Components/"/>
+    <component id="uaxw28" name="ComponentTouch.xml" path="/Components/"/>
+    <component id="uaxw29" name="gonow.xml" path="/Components/"/>
+    <component id="uaxw2a" name="group_apprentice.xml" path="/Components/"/>
+    <component id="uaxw2b" name="panel_Mentor_main.xml" path="/Components/"/>
+    <component id="uaxw2c" name="MentorShipShop.xml" path="/Components/"/>
+    <component id="uaxw2d" name="MentorCheckBox.xml" path="/Components/"/>
+    <component id="uaxw2e" name="item_waiting_slot.xml" path="/Components/"/>
+    <component id="uaxw2f" name="item_task.xml" path="/Components/"/>
+    <component id="uaxw2g" name="item_slot.xml" path="/Components/"/>
+    <component id="uaxw2h" name="item_select_slot.xml" path="/Components/"/>
+    <component id="uaxw2i" name="item_publish_right.xml" path="/Components/"/>
+    <component id="uaxw2j" name="item_publish_left.xml" path="/Components/"/>
+    <component id="uaxw2k" name="item_intro_task.xml" path="/Components/"/>
+    <component id="uaxw2l" name="item_graduate_cond.xml" path="/Components/"/>
+    <component id="uaxw2m" name="personItem2.xml" path="/Components/"/>
+    <component id="uaxw2n" name="item_findlist2.xml" path="/Components/"/>
+    <component id="uaxw2o" name="item_cost.xml" path="/Components/"/>
+    <component id="uaxw2p" name="item_candidate.xml" path="/Components/"/>
+    <component id="uaxw2q" name="item_attr_1.xml" path="/Components/"/>
+    <component id="uaxw2r" name="item_apply.xml" path="/Components/"/>
+    <image id="uaxw2s" name="img_di1.png" path="/Components/"/>
+    <component id="uaxw2t" name="iconItem.xml" path="/Components/"/>
+    <component id="uaxw2u" name="header_master.xml" path="/Components/"/>
+    <component id="uaxw2v" name="header_apprentice.xml" path="/Components/"/>
+    <component id="uaxw2w" name="group_master.xml" path="/Components/"/>
+    <component id="uaxw2x" name="group_left.xml" path="/Components/"/>
+    <component id="uaxw2y" name="group_has.xml" path="/Components/"/>
+    <component id="uaxw2z" name="item_findlist.xml" path="/Components/"/>
+    <image id="uaxw30" name="道具选中效果框.png" path="/Images/" scale="9grid" scale9grid="16,16,32,32"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="229,128">
+  <displayList>
+    <image id="n0_qt54" name="n0" src="qt54fvmd" fileName="Images/qhshow/asfas.png" xy="0,0" size="229,128"/>
+    <text id="n1_qt54" name="n1" xy="57,22" size="40,18" font="ui://st7dgeqquaxwkvq5" fontSize="11" color="#ffff00" strokeColor="#000000" text="玩家名:">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n2_qt54" name="RoleNameTxt" xy="97,21" size="127,20" font="ui://st7dgeqquaxwkvq5" fontSize="13" color="#00ff00" vAlign="middle" autoSize="none" strokeColor="#000000" text="玩家名字试试"/>
+    <text id="n3_qt54" name="n3" xy="58,44" size="29,16" visible="false" font="ui://st7dgeqquaxwkvq5" fontSize="10" color="#ffff00" align="center" autoSize="none" strokeColor="#000000" text="事件:"/>
+    <text id="n4_qt54" name="RoleEventTxt" xy="58,44" size="165,58" font="ui://st7dgeqquaxwkvq5" fontSize="13" color="#ffffff" ubb="true" autoSize="none" strokeColor="#000000" text="中文字测试中文字测试中文字测试中文字测试中文字测试中文字测试"/>
+    <text id="n5_qt54" name="dw" xy="100,109" size="28,19" font="ui://st7dgeqquaxwkvq5" fontSize="12" color="#ff0000" strokeColor="#000000" text="通报"/>
+    <text id="n6_qt54" name="n6" xy="83,-2" size="60,22" font="ui://st7dgeqquaxwkvq5" fontSize="14" color="#ffffff" strokeColor="#000000" text="江湖急报"/>
+    <image id="n7_o7ho" name="n7" src="qt54fvme" fileName="Images/qhshow/rw.png" xy="2,27" size="58,69"/>
+    <graph id="n9_hitname" name="hit_roleName" xy="55,18" size="175,26" type="rect" lineSize="0" fillColor="#00ffffff"/>
+    <component id="n8_close" name="btn_close" src="fbc0v4o" fileName="common/btn_close.xml" pkg="st7dgeqq" xy="219,8" scale="0.55,0.55"/>
+  </displayList>
+</component>

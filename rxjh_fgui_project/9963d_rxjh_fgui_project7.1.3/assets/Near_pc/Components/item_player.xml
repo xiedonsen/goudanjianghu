@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="650,50" extention="Button" designImageOffsetX="-187" designImageOffsetY="-367">
+  <controller name="button" pages="2,up,3,down,4,over,5,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n0_zah9" name="bg" src="k5y21" fileName="Images/list_bg_9.png" xy="0,0" size="650,50">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <loader id="n11_w8l9" name="icon_job" xy="200,5" size="40,40" url="ui://ja5fet7sufvd68" align="center" vAlign="middle" fill="scaleFree"/>
+    <component id="n14_k5y2" name="Head" src="emvc7" fileName="common/CommonPlayerFrame.xml" pkg="qa9a7rit" xy="30,25" size="44,44"/>
+    <text id="n1_zah9" name="text_name" xy="58,15" size="100,19" fontSize="12" color="#f1ffeb" align="center" vAlign="middle" ubb="true" autoSize="none" text="抚琴的人抚琴的"/>
+    <text id="n2_zah9" name="text_level" xy="290,15" size="100,19" fontSize="12" color="#03d3d9" align="center" vAlign="middle" autoSize="none" text="999级"/>
+    <text id="n4_zah9" name="text_camp" xy="410,15" size="100,19" fontSize="12" color="#e9eae9" align="center" vAlign="middle" autoSize="none" text="123456"/>
+    <text id="n12_w8l9" name="text_guild" xy="530,15" size="100,19" fontSize="12" color="#e9eae9" align="center" vAlign="middle" autoSize="none" text="哈哈哈哈哈哈哈"/>
+  </displayList>
+  <Button mode="Radio"/>
+</component>

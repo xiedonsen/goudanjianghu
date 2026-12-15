@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="854,646">
+  <controller name="tips" exported="true" pages="0,关闭tips,1,打开tips" selected="0"/>
+  <controller name="pagetype" exported="true" pages="0,通用,1,外观,2,首饰,3,装备,4,预留5,5,预留6,6,预留7,7,预留8,8,预留9,9,预留10" selected="0"/>
+  <controller name="selectequip" exported="true" pages="0,关闭,1,打开" selected="0"/>
+  <displayList>
+    <component id="n1_ler3" name="bg" src="kra4vor" fileName="common/CommonBg.xml" pkg="st7dgeqq" xy="-5,-1" size="854,646"/>
+    <text id="n4_ler3" name="n4" xy="372,10" pivot="0.5,0.5" size="139,34" fontSize="22" color="#ffffff" autoSize="none" text="首饰融合"/>
+    <list id="n5_fovl" name="List_zhupage" xy="8,50" size="198,590" overflow="scroll" margin="4,2,2,2" colGap="2" defaultItem="ui://fgihxfyes9up6t">
+      <item title="首饰"/>
+    </list>
+    <image id="n8_fovl" name="n8" src="ler34j" fileName="Images/04duanzao/rightbg.png" xy="420,65"/>
+    <component id="n11_fovl" name="qhbtn" src="ijnx4w" fileName="Components/tongyong/tybtn1.xml" xy="559,576">
+      <Button title="制造"/>
+    </component>
+    <component id="n18_fovl" name="equip" src="fovl6r" fileName="Components/zhizhao/item_select.xml" xy="597,254"/>
+    <component id="n19_fovl" name="item1" src="fovl6r" fileName="Components/zhizhao/item_select.xml" xy="596,76"/>
+    <component id="n20_fovl" name="item2" src="fovl6r" fileName="Components/zhizhao/item_select.xml" xy="475,157"/>
+    <component id="n21_fovl" name="item3" src="fovl6r" fileName="Components/zhizhao/item_select.xml" xy="724,157"/>
+    <component id="n22_fovl" name="item4" src="fovl6r" fileName="Components/zhizhao/item_select.xml" xy="474,345"/>
+    <component id="n23_fovl" name="item5" src="fovl6r" fileName="Components/zhizhao/item_select.xml" xy="597,422"/>
+    <component id="n24_fovl" name="item6" src="fovl6r" fileName="Components/zhizhao/item_select.xml" xy="724,343"/>
+    <image id="n25_fovl" name="n25" src="ih0u2l" fileName="Images/0tongyong/srbbg.png" xy="576,529" size="119,36"/>
+    <text id="n26_fovl" name="srk601" xy="581,532" size="115,30" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="数量：0" input="true" keyboardType="4"/>
+    <component id="n27_fovl" name="btnmax" src="fovl6s" fileName="Components/zhizhao/maxbtn.xml" xy="695,528">
+      <Button title="MAX" titleColor="#ffffff" titleFontSize="20"/>
+    </component>
+    <component id="n28_fovl" name="btnmin" src="fovl6s" fileName="Components/zhizhao/maxbtn.xml" xy="521,529">
+      <Button title="MIN" titleColor="#ffffff" titleFontSize="20"/>
+    </component>
+    <component id="n29_fovl" name="btntips" src="o4l658" fileName="Components/tongyong/btn_wenhao.xml" xy="808,61">
+      <gearDisplay controller="tips" pages="0,1"/>
+    </component>
+    <list id="n31_fovl" name="List_zipage1" xy="201,52" size="203,590" overflow="scroll" margin="4,2,2,2" colGap="2" defaultItem="ui://fgihxfyefovl6k" autoClearItems="true" treeView="true" indent="5" clickToExpand="1">
+      <gearDisplay controller="pagetype" pages="0"/>
+      <item title="通用" level="0"/>
+      <item url="ui://fgihxfyefovl6o" title="通用子组件1" level="1"/>
+      <item url="ui://fgihxfyefovl6o" title="通用子组件2" level="1"/>
+      <item title="外观" level="0"/>
+      <item url="ui://fgihxfyefovl6o" title="外观子组件2" level="1"/>
+      <item title="首饰" level="0"/>
+      <item title="装备" level="0"/>
+    </list>
+    <list id="n32_s9up" name="List_zipage2" xy="202,51" size="198,590" overflow="scroll" margin="4,2,2,2" colGap="2" defaultItem="ui://fgihxfyefovl6k" autoClearItems="true" treeView="true" indent="5" clickToExpand="1">
+      <gearDisplay controller="pagetype" pages="1"/>
+    </list>
+    <list id="n33_s9up" name="List_zipage3" xy="202,51" size="198,590" overflow="scroll" margin="4,2,2,2" colGap="2" defaultItem="ui://fgihxfyefovl6k" autoClearItems="true" treeView="true" indent="5" clickToExpand="1">
+      <gearDisplay controller="pagetype" pages="2"/>
+    </list>
+    <list id="n34_s9up" name="List_zipage4" xy="202,51" size="198,590" overflow="scroll" margin="4,2,2,2" colGap="2" defaultItem="ui://fgihxfyefovl6k" autoClearItems="true" treeView="true" indent="5" clickToExpand="1">
+      <gearDisplay controller="pagetype" pages="3"/>
+    </list>
+    <list id="n41_ciua" name="List_zipage5" xy="202,50" size="198,590" overflow="scroll" margin="4,2,2,2" colGap="2" defaultItem="ui://fgihxfyefovl6k" autoClearItems="true" treeView="true" indent="5" clickToExpand="1">
+      <gearDisplay controller="pagetype" pages="4"/>
+    </list>
+    <list id="n42_ciua" name="List_zipage6" xy="202,50" size="198,590" overflow="scroll" margin="4,2,2,2" colGap="2" defaultItem="ui://fgihxfyefovl6k" autoClearItems="true" treeView="true" indent="5" clickToExpand="1">
+      <gearDisplay controller="pagetype" pages="5"/>
+    </list>
+    <list id="n43_ciua" name="List_zipage7" xy="202,50" size="198,590" overflow="scroll" margin="4,2,2,2" colGap="2" defaultItem="ui://fgihxfyefovl6k" autoClearItems="true" treeView="true" indent="5" clickToExpand="1">
+      <gearDisplay controller="pagetype" pages="6"/>
+    </list>
+    <list id="n44_ciua" name="List_zipage8" xy="202,50" size="198,590" overflow="scroll" margin="4,2,2,2" colGap="2" defaultItem="ui://fgihxfyefovl6k" autoClearItems="true" treeView="true" indent="5" clickToExpand="1">
+      <gearDisplay controller="pagetype" pages="7"/>
+    </list>
+    <list id="n45_ciua" name="List_zipage9" xy="202,50" size="198,590" overflow="scroll" margin="4,2,2,2" colGap="2" defaultItem="ui://fgihxfyefovl6k" autoClearItems="true" treeView="true" indent="5" clickToExpand="1">
+      <gearDisplay controller="pagetype" pages="8"/>
+    </list>
+    <list id="n46_ciua" name="List_zipage10" xy="202,50" size="198,590" overflow="scroll" margin="4,2,2,2" colGap="2" defaultItem="ui://fgihxfyefovl6k" autoClearItems="true" treeView="true" indent="5" clickToExpand="1">
+      <gearDisplay controller="pagetype" pages="9"/>
+    </list>
+    <component id="n39_s9up" name="selectspeitem" src="o4l659" fileName="Components/zhizhao/additempanl.xml" xy="-247,-43">
+      <gearDisplay controller="selectequip" pages="1"/>
+    </component>
+    <component id="n40_qxgu" name="panl_tip" src="l4xxak" fileName="Components/duanzao/tips.xml" xy="199,9">
+      <gearDisplay controller="tips" pages="1"/>
+    </component>
+  </displayList>
+</component>

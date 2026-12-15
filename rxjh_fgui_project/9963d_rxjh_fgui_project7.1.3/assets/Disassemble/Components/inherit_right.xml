@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="500,580">
+  <displayList>
+    <image id="n24_bv06" name="n24" src="vf8c4" fileName="Images/rightbg.png" xy="38,12"/>
+    <text id="n_tip" name="tip_text" xy="50,72" size="406,64" fontSize="20" color="#fcf1bf" align="center" vAlign="middle" autoSize="none" strokeColor="#000000" text="只能同等级武器之间才能继承"/>
+    <text id="n_lbl_src" name="lbl_src" xy="155,149" size="190,28" fontSize="18" color="#ffff00" align="center" autoSize="none" text="源武器（被继承）"/>
+    <component id="n26_ouy5" name="xzequip" src="ei02" fileName="Components/inherit_item_select.xml" xy="216,201"/>
+    <text id="n_lbl_dst" name="lbl_dst" xy="155,387" size="190,28" fontSize="18" color="#00ff00" align="center" autoSize="none" text="目标武器（接受）"/>
+    <text id="n_cost" name="txt_cost" xy="100,430" size="300,28" fontSize="18" color="#ffffff" align="center" autoSize="none" text="消耗元宝：--"/>
+    <component id="n25_bv06" name="qhbtn" src="bv06klk" fileName="Components/tybtn1.xml" xy="171,516">
+      <Button title="继承"/>
+    </component>
+    <component id="n27_dst" name="xzequip_dst" src="ei02" fileName="Components/inherit_item_select.xml" xy="214,313"/>
+  </displayList>
+</component>

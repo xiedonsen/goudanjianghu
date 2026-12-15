@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="73,73">
+  <controller name="c2" pages="0,可添加物品,1,不可添加物品" selected="1"/>
+  <displayList>
+    <image id="n8_jopu" name="n0" src="jopu8" fileName="Images/kuangdi1.png" xy="0,0"/>
+    <image id="n10_jopu" name="n6" src="jopu9" fileName="Images/suo.png" xy="8,23">
+      <gearDisplay controller="c2" pages="1"/>
+    </image>
+    <image id="n9_jopu" name="n4" src="jopu7" fileName="Images/jia2.png" xy="21,20">
+      <gearDisplay2 controller="c2" pages="0" condition="0"/>
+    </image>
+    <component id="n11_jopu" name="itemRoot" src="jopu6" fileName="Components/itemRoot.xml" xy="-2,0"/>
+    <text id="n7_s9up" name="num" xy="0,50" size="64,22" fontSize="14" color="#ffffff" align="right" vAlign="bottom" autoSize="none" strokeColor="#000000" singleLine="true" text="">
+      <gearDisplay controller="c2" pages="0"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </text>
+  </displayList>
+</component>

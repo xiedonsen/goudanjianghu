@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="79,30" extention="Button">
+  <displayList>
+    <image id="n20_ay02" name="n0" src="ay022" fileName="Images/014.png" xy="0,0"/>
+    <text id="n22_ay02" name="title" xy="36,3" size="33,22" fontSize="14" color="#0b0a03" letterSpacing="1" text="刷新"/>
+    <image id="n21_ay02" name="n3" src="ay021" fileName="Images/015.png" xy="20,8"/>
+  </displayList>
+  <Button downEffect="dark" downEffectValue="0.8"/>
+</component>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750">
+  <controller name="tanchuang" exported="true" pages="0,,1," selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <displayList>
+    <component id="n54_svai" name="bg" src="kra4vor" fileName="common/CommonBg.xml" pkg="st7dgeqq" xy="667,366" pivot="0.5,0.5" anchor="true" size="996,638">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n55_p6qf" name="closebtn" src="ler348" fileName="Components/tongyong/closebtn_yuan.xml" xy="1112,52">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <image id="n70_o2in" name="n70" src="p6qfb3" fileName="Images/05boss/内容底.png" xy="184,108" size="272,569">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n56_p6qf" name="title" xy="611,61" pivot="0.5,0.5" size="110,32" fontSize="22" color="#ffffff" align="center" vAlign="middle" text="挑战BOSS">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <image id="n58_p6qf" name="n58" src="p6qfax" fileName="Images/05boss/BOSS框底.png" xy="461,109">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <richtext id="n59_p6qf" name="tzinfo" xy="475,257" size="200,133" fontSize="24" color="#fff7d1" leading="4" autoClearText="true" text="剩余挑战次数：&lt;font color=&apos;#00FF36&apos;&gt;0&lt;/font&gt;&lt;br&gt;增加挑战次数：&lt;br&gt;剩余挑战券：0&lt;br&gt;推荐防御力：1111">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </richtext>
+    <image id="n62_o2in" name="n62" src="o2inba" fileName="Images/05boss/BOSS血条底.png" xy="672,112" size="332,80" scale="0.8,0.8">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n63_o2in" name="bossname" xy="747,135" pivot="0.5,0.5" size="110,32" fontSize="22" color="#ffffff" align="center" vAlign="middle" text="BOSS名字">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <graph id="n64_o2in" name="graph_model_boss" xy="816,507" pivot="0.5,0.5" anchor="true" size="100,100" blend="screen">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </graph>
+    <image id="n65_o2in" name="n65" src="p6qfb2" fileName="Images/05boss/爆率较高.png" xy="993,128">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n66_o2in" name="n66" src="km0sa9" fileName="Images/0tongyong/huawen1.png" xy="1096,131">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n67_o2in" name="n67" src="km0saa" fileName="Images/0tongyong/huawen2.png" xy="949,131">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n68_o2in" name="n68" src="p6qfb3" fileName="Images/05boss/内容底.png" xy="960,172" size="171,254">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <component id="n79_o2in" name="entermap" src="wgst5v" fileName="Components/tongyong/Bbtnlv.xml" xy="969,581">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="进入副本" titleColor="#ffffff"/>
+    </component>
+    <list id="n57_p6qf" name="monlist" xy="187,108" size="267,566" overflow="scroll" margin="2,2,1,1" lineGap="2" defaultItem="ui://fgihxfyep6qfb6" autoClearItems="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </list>
+    <list id="n82_mpdv" name="itemlist" xy="972,174" size="149,251" layout="flow_hz" overflow="scroll" margin="5,5,5,5" lineGap="5" colGap="10" lineItemCount="2" defaultItem="ui://fgihxfyeger552" autoClearItems="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </list>
+    <component id="n81_o2in" name="btn_jia" src="o2inbd" fileName="Components/05boss/btn_jia.xml" xy="634,152" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n80_o2in" name="panl_tanchuang" src="o2inbc" fileName="Components/Tip/page_tanchuang.xml" xy="1,0">
+      <gearDisplay controller="tanchuang" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+  </displayList>
+</component>

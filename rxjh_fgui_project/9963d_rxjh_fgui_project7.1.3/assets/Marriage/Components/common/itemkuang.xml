@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="72,72">
+  <displayList>
+    <component id="n0_ger5" name="targetClick" src="m7gi3r" fileName="Components/tongyong/ScaleButton.xml" xy="1,-2" size="72,72">
+      <relation target="" sidePair="width-width,height-height"/>
+    </component>
+    <loader id="n2_ger5" name="Image_icon" xy="5,3" pivot="0.5,0.5" size="64,62" align="right" fill="scaleFree" useResize="true" clearOnPublish="true">
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+    <loader id="n1_ger5" name="Image_bg" xy="1,-1" pivot="0.5,0.5" size="72,72" align="right" fill="scaleFree" clearOnPublish="true">
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+    <loader id="n3_ger5" name="Image_bind" xy="3,54" size="17,14" visible="false" url="ui://st7dgeqqq9lsv5n" fill="scale">
+      <relation target="" sidePair="left-left,bottom-bottom,rightext-left,leftext-left"/>
+    </loader>
+    <text id="n4_ger5" name="Text_count" xy="27,36" pivot="1,0" size="40,32" fontSize="22" color="#ffffff" align="right" strokeColor="#000000" autoClearText="true" text="121">
+      <relation target="" sidePair="right-right,bottom-bottom,rightext-left,leftext-left"/>
+    </text>
+    <text id="n5_ger5" name="Text_Subscript" xy="1,-2" size="71,71" fontSize="16" color="#ffffff" leading="0" autoSize="none" strokeColor="#000000" autoClearText="true" text="柳正+17">
+      <relation target="n2_ger5" sidePair="width-width%,height-height%"/>
+    </text>
+  </displayList>
+</component>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="48,48" pivot="0.5,0.5" extention="Button">
+  <controller name="button" pages="0,up,1,down" selected="0"/>
+  <displayList>
+    <image id="n4_n22n" name="n4" src="fbc0v4t" fileName="image/icon_item1.png" pkg="st7dgeqq" xy="0,0" size="48,48">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <component id="n15_owf4" name="itemRoot" src="m0m25t" fileName="itemRoot.xml" xy="0,0" size="48,48">
+      <relation target="" sidePair="width-width,height-height"/>
+    </component>
+    <image id="n10_qdwv" name="n10" src="fbc0v4y" fileName="image/icon_item_select.png" pkg="st7dgeqq" xy="0,0" size="48,48" group="n12_qdwv">
+      <gearDisplay controller="button" pages=""/>
+    </image>
+    <image id="n11_qdwv" name="n11" src="lxrgv57" fileName="image/checkbox_icon.png" pkg="st7dgeqq" xy="4,4" size="39,39" group="n12_qdwv" visible="false"/>
+    <group id="n12_qdwv" name="RecycleSelect" xy="0,0" size="48,48" advanced="true">
+      <gearDisplay controller="button" pages="1"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </group>
+    <text id="n6_98nd" name="num" xy="43,45" pivot="1,1" anchor="true" size="22,19" font="SimHei" fontSize="12" color="#ffff00" align="right" vAlign="bottom" strokeColor="#000000" autoClearText="true" text="000">
+      <relation target="" sidePair="right-right,bottom-bottom"/>
+    </text>
+    <image id="n13_mawg" name="n13" src="m0m22x" fileName="Images/newhc/01(1).png" xy="0,0" size="48,48" visible="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+  </displayList>
+  <Button mode="Check"/>
+</component>

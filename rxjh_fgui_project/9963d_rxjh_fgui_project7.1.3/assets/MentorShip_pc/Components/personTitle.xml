@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="510,42">
+  <displayList>
+    <image id="n11_supg" name="n11" src="supg2y" fileName="Images/标题栏-九宫.png" xy="0,0" size="510,42"/>
+    <text id="n1_h138" name="name" xy="55,0" size="96,42" fontSize="12" color="#ddfdd9" align="center" vAlign="middle" autoSize="none" text="姓名"/>
+    <text id="n2_h138" name="lv" xy="166,1" size="55,40" fontSize="12" color="#ddfdd9" align="center" vAlign="middle" autoSize="none" text="等级"/>
+    <text id="n3_h138" name="guildName" xy="238,0" size="75,40" fontSize="12" color="#ddfdd9" align="center" vAlign="middle" autoSize="none" text="门派"/>
+    <text id="n8_h138" name="n8" xy="325,3" size="159,40" fontSize="12" color="#ddfdd9" align="center" vAlign="middle" autoSize="none" text="操作"/>
+    <image id="n12_supg" name="n12" src="supg2z" fileName="Images/标题栏-分割线.png" xy="157,0" size="2,42"/>
+    <image id="n13_supg" name="n13" src="supg2z" fileName="Images/标题栏-分割线.png" xy="229,0" size="2,42"/>
+    <image id="n14_supg" name="n14" src="supg2z" fileName="Images/标题栏-分割线.png" xy="319,0" size="2,42"/>
+  </displayList>
+</component>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="120,46" extention="Button">
+  <controller name="state" pages="0,,1,,2," selected="0">
+    <remark page="0" value="同地图"/>
+    <remark page="1" value="不同地图"/>
+    <remark page="2" value="离线"/>
+  </controller>
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <graph id="n38_pgg1" name="bg" xy="0,0" size="120,46" type="rect" lineColor="#ff006600" fillColor="#a6333333" corner="2"/>
+    <image id="n34_9c3p" name="bg2" src="k5e7v9i" fileName="Images/Target/main_target_hp_bg_9.png" xy="21,21" size="94,8">
+      <gearDisplay controller="state" pages="0,1,2"/>
+      <gearColor controller="state" pages="1" values="#000000" default="#ffffff"/>
+      <relation target="n29_ke93" sidePair="leftext-right"/>
+    </image>
+    <component id="n25_o3hv" name="ProgressBar_hp" src="o6ikv5o" fileName="ProgressBar.xml" pkg="o8ixb2zy" xy="21,21" size="94,8">
+      <gearLook controller="state" pages="1" values="1,0,1,1" default="1,0,0,1"/>
+      <relation target="n29_ke93" sidePair="leftext-right"/>
+      <ProgressBar value="100" max="100"/>
+      <property target="bar" propertyId="1" value="ui://zj419n3dgcudfvcc"/>
+    </component>
+    <text id="n27_o3hv" name="Text_name" xy="3,-1" size="114,22" fontSize="14" color="#ffff00" ubb="true" autoSize="ellipsis" strokeColor="#000000" text="玩家名字七个字"/>
+    <text id="n29_ke93" name="Text_level" xy="3,15" size="18,19" fontSize="12" color="#ffffff" vAlign="middle" leading="0" strokeColor="#000000" text="00"/>
+    <text id="n30_ke93" name="Text_map" xy="3,28" size="114,19" fontSize="12" color="#00ff00" leading="0" autoSize="height" strokeColor="#000000" autoClearText="true" text="地图">
+      <gearDisplay controller="state" pages="1,2"/>
+      <gearColor controller="state" pages="2" values="#ffffff,#000000" default="#00ff00,#000000"/>
+      <gearText controller="state" pages="1,2" values="泫勃派-1线|离线" default="地图"/>
+    </text>
+    <image id="n36_my96" name="Img_leader" src="my96fvdt" fileName="Images/Assist/main_team_leader.png" xy="100,-3"/>
+    <list id="n39_rco9" name="List_buff" xy="4,30" size="111,14" layout="row" colGap="2" defaultItem="ui://zj419n3dmmi3fvmv" autoClearItems="true">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <image id="n40_l0x6" name="select_player" src="fbc0v4y" fileName="image/icon_item_select.png" pkg="st7dgeqq" xy="0,0" size="120,46">
+      <gearDisplay controller="button" pages="1,3"/>
+    </image>
+  </displayList>
+  <Button mode="Radio"/>
+</component>

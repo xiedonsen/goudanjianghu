@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="ty1r2y5f">
+  <resources>
+    <component id="m0m20" name="btnlist.xml" path="/Components/shuxing/" exported="true"/>
+    <component id="m0m21" name="itemxing.xml" path="/Components/shuxing/" exported="true"/>
+    <component id="m0m22" name="equipItem.xml" path="/Components/shuxing/" exported="true"/>
+    <component id="m0m23" name="attritem.xml" path="/Components/shuxing/" exported="true"/>
+    <component id="m0m25" name="ProgressBar.xml" path="/Components/shuxing/" exported="true"/>
+    <component id="m0m28" name="attritem2.xml" path="/Components/shuxing/" exported="true"/>
+    <component id="m0m2b" name="topBtn.xml" path="/Components/shuxing/" exported="true"/>
+    <component id="m0m2c" name="wyitem.xml" path="/Components/shuxing/" exported="true"/>
+    <component id="m0m2d" name="btn_upstar.xml" path="/Components/shuxing/" exported="true"/>
+    <component id="m0m2e" name="btn_attrzl.xml" path="/Components/shuxing/" exported="true"/>
+    <component id="m0m2f" name="attritem3.xml" path="/Components/shuxing/" exported="true"/>
+    <component id="m0m2g" name="btn_zong.xml" path="/Components/shuxing/" exported="true"/>
+    <component id="m0m2h" name="jhItem.xml" path="/Components/shuxing/" exported="true"/>
+    <component id="m0m2i" name="itemRoot.xml" path="/Components/shuxing/" exported="true"/>
+    <component id="m0m2k" name="hhbtn.xml" path="/Components/" exported="true"/>
+    <component id="m0m2l" name="panl_hhlist.xml" path="/Components/" exported="true"/>
+    <component id="m0m2m" name="hhitem.xml" path="/Components/" exported="true"/>
+    <component id="m0m2o" name="slider_yellow.xml" path="/Components/" exported="true"/>
+    <image id="m0m2p" name="progress_bg.png" path="/Components/" exported="true" scale="9grid" scale9grid="7,7,87,16"/>
+    <image id="m0m2q" name="progress_fill_yellow.png" path="/Components/" exported="true" scale="9grid" scale9grid="5,0,370,20"/>
+    <component id="m0m2r" name="slider_grip.xml" path="/Components/" exported="true"/>
+    <image id="m0m2s" name="progress_handler.png" path="/Components/" exported="true"/>
+    <component id="m0m2t" name="toRight.xml" path="/Components/" exported="true"/>
+    <component id="m0m2u" name="additembtn3.xml" path="/Components/" exported="true"/>
+    <image id="m0m2v" name="r.png" path="/Images/jinhua/" exported="true"/>
+    <image id="m0m2w" name="sr.png" path="/Images/jinhua/" exported="true"/>
+    <image id="m0m2x" name="ssr.png" path="/Images/jinhua/" exported="true"/>
+    <image id="m0m2y" name="di.png" path="/Images/jinhua/" exported="true" scale="9grid" scale9grid="65,108,130,216"/>
+    <image id="m0m2z" name="heidi.png" path="/Images/jinhua/" exported="true"/>
+    <image id="m0m210" name="兔子.png" path="/Images/jinhua/" exported="true"/>
+    <image id="m0m211" name="兔子2.png" path="/Images/jinhua/" exported="true"/>
+    <image id="m0m212" name="坐骑升星石.png" path="/Images/jinhua/" exported="true"/>
+    <image id="m0m213" name="宠物升星石.png" path="/Images/jinhua/" exported="true"/>
+    <image id="m0m214" name="龙.png" path="/Images/jinhua/" exported="true"/>
+    <image id="m0m215" name="龙2.png" path="/Images/jinhua/" exported="true"/>
+    <image id="m0m216" name="背景.png" path="/Images/jinhua/" exported="true"/>
+    <image id="m0m217" name="目录底.png" path="/Images/jinhua/" exported="true"/>
+    <image id="m0m218" name="图层22894.png" path="/Images/jinhua/" exported="true"/>
+    <image id="m0m219" name="sxbg.png" path="/Images/jinhua/" exported="true" scale="9grid" scale9grid="62,48,124,96"/>
+    <image id="m0m21a" name="jia1.png" path="/Images/jinhua/" exported="true"/>
+    <image id="m0m21b" name="sr.png" path="/Images/lingshou/" exported="true"/>
+    <image id="m0m21c" name="ssr.png" path="/Images/lingshou/" exported="true"/>
+    <image id="m0m21d" name="常态.png" path="/Images/lingshou/" exported="true" scale="9grid" scale9grid="15,15,66,60"/>
+    <image id="m0m21e" name="底.png" path="/Images/lingshou/" exported="true"/>
+    <image id="m0m21f" name="底2.png" path="/Images/lingshou/" exported="true"/>
+    <image id="m0m21g" name="技能底.png" path="/Images/lingshou/" exported="true"/>
+    <image id="m0m21h" name="进度条.png" path="/Images/lingshou/" exported="true"/>
+    <image id="m0m21i" name="进度条2.png" path="/Images/lingshou/" exported="true"/>
+    <image id="m0m21j" name="进化预览.png" path="/Images/lingshou/" exported="true"/>
+    <image id="m0m21k" name="选中.png" path="/Images/lingshou/" exported="true" scale="9grid" scale9grid="24,22,48,44"/>
+    <image id="m0m21l" name="r.png" path="/Images/lingshou/" exported="true"/>
+    <image id="m0m21m" name="背景.png" path="/Images/lingshou/" exported="true"/>
+    <image id="m0m21n" name="背景图.png" path="/Images/lingshou/" exported="true" scale="9grid" scale9grid="127,125,254,250"/>
+    <image id="m0m21o" name="放置物品框.png" path="/Images/lingshou/" exported="true"/>
+    <image id="m0m21p" name="目录底.png" path="/Images/lingshou/" exported="true"/>
+    <image id="m0m21q" name="背景图(1).png" path="/Images/lingshou/" exported="true"/>
+    <image id="m0m21r" name="非常开心.png" path="/Images/lingshou/" exported="true"/>
+    <image id="m0m21s" name="进度.png" path="/Images/lingshou/" exported="true"/>
+    <image id="m0m21t" name="进度条(1).png" path="/Images/lingshou/" exported="true" scale="9grid" scale9grid="57,8,114,16"/>
+    <image id="m0m21u" name="开心.png" path="/Images/lingshou/" exported="true"/>
+    <image id="m0m21v" name="目录底(1).png" path="/Images/lingshou/" exported="true"/>
+    <image id="m0m21w" name="箭头-绿.png" path="/Images/lingshou/" exported="true"/>
+    <image id="m0m21x" name="01.png" path="/Images/newattr/" exported="true"/>
+    <image id="m0m21y" name="016.png" path="/Images/newattr/" exported="true"/>
+    <image id="m0m21z" name="015.png" path="/Images/newattr/" exported="true"/>
+    <image id="m0m220" name="014.png" path="/Images/newattr/" exported="true"/>
+    <image id="m0m221" name="013.png" path="/Images/newattr/" exported="true" scale="9grid" scale9grid="31,4,62,8"/>
+    <image id="m0m222" name="012.png" path="/Images/newattr/" exported="true" scale="9grid" scale9grid="35,5,70,10"/>
+    <image id="m0m223" name="011.png" path="/Images/newattr/" exported="true"/>
+    <image id="m0m224" name="010.png" path="/Images/newattr/" exported="true"/>
+    <image id="m0m225" name="09.png" path="/Images/newattr/" exported="true"/>
+    <image id="m0m226" name="08.png" path="/Images/newattr/" exported="true" scale="9grid" scale9grid="46,7,92,14"/>
+    <image id="m0m227" name="07.png" path="/Images/newattr/" exported="true"/>
+    <image id="m0m228" name="pet_c.png" path="/Images/newattr/" exported="true"/>
+    <image id="m0m229" name="pet_a.png" path="/Images/newattr/" exported="true"/>
+    <image id="m0m22a" name="pet_s.png" path="/Images/newattr/" exported="true"/>
+    <image id="m0m22b" name="pet_b.png" path="/Images/newattr/" exported="true"/>
+    <image id="m0m22c" name="02.png" path="/Images/newattr/" exported="true"/>
+    <image id="m0m22d" name="017.png" path="/Images/newattr/" exported="true"/>
+    <image id="m0m22e" name="018.png" path="/Images/newattr/" exported="true"/>
+    <image id="m0m22f" name="03.png" path="/Images/newattr/" exported="true" scale="9grid" scale9grid="33,7,66,14"/>
+    <image id="m0m22g" name="01(1).png" path="/Images/newattr/" exported="true"/>
+    <image id="m0m22h" name="pzkuang_zi.png" path="/Images/newattr/" exported="true"/>
+    <image id="m0m22i" name="01(2).png" path="/Images/newattr/" exported="true"/>
+    <image id="m0m22j" name="zkd.png" path="/Images/newattr/" exported="true" scale="9grid" scale9grid="25,6,50,12"/>
+    <image id="m0m22k" name="01.png" path="/Images/newhc/" exported="true"/>
+    <image id="m0m22l" name="02.png" path="/Images/newhc/" exported="true"/>
+    <image id="m0m22m" name="03.png" path="/Images/newhc/" exported="true"/>
+    <image id="m0m22n" name="05.png" path="/Images/newhc/" exported="true"/>
+    <image id="m0m22o" name="newsuo.png" path="/Images/newhc/" exported="true"/>
+    <image id="m0m22p" name="07.png" path="/Images/newhc/" exported="true"/>
+    <image id="m0m22q" name="ct.png" path="/Images/newhc/" exported="true"/>
+    <image id="m0m22r" name="xz.png" path="/Images/newhc/" exported="true"/>
+    <image id="m0m22s" name="04.png" path="/Images/newhc/" exported="true"/>
+    <image id="m0m22t" name="gouxuan.png" path="/Images/newhc/" exported="true"/>
+    <image id="m0m22u" name="gouxuandi.png" path="/Images/newhc/" exported="true"/>
+    <image id="m0m22v" name="pzkuang_zi.png" path="/Images/newhc/" exported="true"/>
+    <image id="m0m22w" name="btm.png" path="/Images/newhc/" exported="true" scale="9grid" scale9grid="13,13,26,26"/>
+    <image id="m0m22x" name="01(1).png" path="/Images/newhc/" exported="true"/>
+    <image id="m0m22y" name="01(2).png" path="/Images/newhc/" exported="true"/>
+    <image id="m0m22z" name="cost1.png" path="/Images/newhc/" exported="true"/>
+    <image id="m0m230" name="cost2.png" path="/Images/newhc/" exported="true"/>
+    <image id="m0m231" name="jia1.png" path="/Images/newhc/" exported="true"/>
+    <image id="m0m232" name="jia2.png" path="/Images/newhc/" exported="true"/>
+    <image id="m0m233" name="kuangdi1.png" path="/Images/newhc/" exported="true"/>
+    <image id="m0m234" name="btn_zong.png" path="/Images/newhc/" exported="true"/>
+    <image id="m0m235" name="右箭头.png" path="/Images/shengxing/" exported="true"/>
+    <image id="m0m236" name="名字底.png" path="/Images/shengxing/" exported="true"/>
+    <image id="m0m237" name="星.png" path="/Images/shengxing/" exported="true"/>
+    <image id="m0m238" name="星2.png" path="/Images/shengxing/" exported="true"/>
+    <image id="m0m239" name="星3.png" path="/Images/shengxing/" exported="true"/>
+    <image id="m0m23a" name="点击空白处继续.png" path="/Images/shengxing/" exported="true"/>
+    <image id="m0m23b" name="箭头.png" path="/Images/shengxing/" exported="true"/>
+    <image id="m0m23c" name="背景.png" path="/Images/shengxing/" exported="true"/>
+    <image id="m0m23d" name="pet_hxhtyn.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23e" name="宠物主界面血条底.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23f" name="宠物主界面底.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23g" name="s.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23h" name="c.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23i" name="b.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23j" name="a.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23k" name="已修炼.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23l" name="血条.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23m" name="选择狂.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23n" name="星级亮.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23o" name="星级.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23p" name="心情底.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23q" name="天赋总览.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23r" name="天赋圈.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23s" name="天赋bg.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23t" name="天赋.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23u" name="属性文字底.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23v" name="品阶底.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23w" name="pet_ng.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23x" name="灵兽BG.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23y" name="蓝条.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m23z" name="快速获取.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m240" name="pet_kx.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m241" name="pet_fckx.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m242" name="pet_fcng.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m243" name="bg.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m244" name="bg2.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m245" name="bg3.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m246" name="bg4.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m247" name="背景.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m248" name="放入 宝珠.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m249" name="灵宠孵化.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m24a" name="灵宠中间道具框.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m24b" name="效果预览.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m24c" name="信息底.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m24d" name="右侧信息底.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m24e" name="已上阵.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m24f" name="pet_sr.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m24g" name="pet_ssr.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m24h" name="tuijian.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m24i" name="fckx.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m24j" name="fcng.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m24k" name="hxhtyn.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m24l" name="kx.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m24m" name="ng.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m24n" name="pet_a.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m24o" name="pet_b.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m24p" name="pet_c.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m24q" name="pet_s.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m24r" name="sxbg.png" path="/Images/shuxing/" exported="true"/>
+    <image id="m0m24s" name="限时角标.png" path="/Images/touxiang/" exported="true"/>
+    <image id="m0m24t" name="图层 14.png" path="/Images/touxiang/" exported="true"/>
+    <image id="m0m24u" name="头像框底.png" path="/Images/touxiang/" exported="true"/>
+    <image id="m0m24v" name="头像框.png" path="/Images/touxiang/" exported="true"/>
+    <image id="m0m24w" name="pet_000.png" path="/Images/touxiang/" exported="true"/>
+    <image id="m0m24x" name="pet_001.png" path="/Images/touxiang/" exported="true"/>
+    <image id="m0m24y" name="pet_002.png" path="/Images/touxiang/" exported="true"/>
+    <image id="m0m24z" name="pet_003.png" path="/Images/touxiang/" exported="true"/>
+    <image id="m0m250" name="pet_004.png" path="/Images/touxiang/" exported="true"/>
+    <image id="m0m251" name="pet_005.png" path="/Images/touxiang/" exported="true"/>
+    <image id="m0m252" name="pet_talent_001.png" path="/Images/touxiang/" exported="true"/>
+    <image id="m0m253" name="pet_008.png" path="/Images/touxiang/" exported="true"/>
+    <image id="m0m254" name="pet_006.png" path="/Images/touxiang/" exported="true"/>
+    <image id="m0m255" name="pet_007.png" path="/Images/touxiang/" exported="true"/>
+    <image id="m0m256" name="pet_009.png" path="/Images/touxiang/" exported="true"/>
+    <image id="m0m257" name="幻化.png" path="/Images/" exported="true"/>
+    <image id="m0m258" name="Royalty2.png" path="/Images/" exported="true"/>
+    <image id="m0m259" name="Royalty3.png" path="/Images/" exported="true"/>
+    <image id="m0m25a" name="Royalty4.png" path="/Images/" exported="true"/>
+    <image id="m0m25b" name="Royalty5.png" path="/Images/" exported="true"/>
+    <image id="m0m25c" name="Royalty6.png" path="/Images/" exported="true"/>
+    <image id="m0m25d" name="Royalty7.png" path="/Images/" exported="true"/>
+    <image id="m0m25e" name="Royalty1.png" path="/Images/" exported="true"/>
+    <image id="m0m25f" name="pzkuang_zi.png" path="/Images/" exported="true"/>
+    <image id="m0m25g" name="pagerilv1.png" path="/Images/" exported="true"/>
+    <image id="m0m25h" name="pagerilv2.png" path="/Images/" exported="true"/>
+    <image id="m0m25i" name="通用物品框.png" path="/Images/" exported="true"/>
+    <image id="m0m25j" name="半透内容底.png" path="/Images/" exported="true" scale="9grid" scale9grid="13,13,26,26"/>
+    <image id="m0m25k" name="bgliang.png" path="/Images/" exported="true" scale="9grid" scale9grid="52,54,66,66"/>
+    <image id="m0m25l" name="btn_hong.png" path="/Images/" exported="true" scale="9grid" scale9grid="16,13,32,26"/>
+    <image id="m0m25m" name="btn_zong.png" path="/Images/" exported="true"/>
+    <component id="m0m25n" name="MainUI.xml" path="/" exported="true"/>
+    <component id="m0m25o" name="Slider1_grip.xml" path="/"/>
+    <component id="m0m25p" name="additembtn3.xml" path="/" exported="true"/>
+    <component id="m0m25q" name="attrPanl.xml" path="/" exported="true"/>
+    <component id="m0m25r" name="equipPanl.xml" path="/" exported="true"/>
+    <component id="m0m25t" name="itemRoot.xml" path="/" exported="true"/>
+    <component id="m0m25u" name="page_rightlv.xml" path="/" exported="true"/>
+    <component id="m0m25x" name="wybtn.xml" path="/" exported="true"/>
+    <component id="w6h05y" name="PetSystemPayPC.xml" path="/" exported="true"/>
+    <image id="rdgb5z" name="011.png" path="/Images/" exported="true"/>
+    <image id="rdgb60" name="提升箭头.png" path="/Images/" exported="true"/>
+    <image id="uaxw61" name="xxdi2.png" path="/Images/"/>
+    <component id="arc79a" name="autoRecallCheck.xml" path="/Components/" exported="true"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="pu8vo6es">
+  <resources>
+    <image id="cybl0" name="0_0000.png" path="/img/"/>
+    <image id="cybl1" name="0_0019.png" path="/img/"/>
+    <image id="cybl2" name="0_0018.png" path="/img/"/>
+    <image id="cybl3" name="0_0017.png" path="/img/"/>
+    <image id="cybl4" name="0_0016.png" path="/img/"/>
+    <image id="cybl5" name="0_0015.png" path="/img/"/>
+    <image id="cybl6" name="0_0014.png" path="/img/"/>
+    <image id="cybl7" name="0_0013.png" path="/img/"/>
+    <image id="cybl8" name="0_0012.png" path="/img/"/>
+    <image id="cybl9" name="0_0011.png" path="/img/"/>
+    <image id="cybla" name="0_0010.png" path="/img/"/>
+    <image id="cyblb" name="0_0009.png" path="/img/"/>
+    <image id="cyblc" name="0_0008.png" path="/img/"/>
+    <image id="cybld" name="0_0007.png" path="/img/"/>
+    <image id="cyble" name="0_0006.png" path="/img/"/>
+    <image id="cyblf" name="0_0005.png" path="/img/"/>
+    <image id="cyblg" name="0_0004.png" path="/img/"/>
+    <image id="cyblh" name="0_0003.png" path="/img/"/>
+    <image id="cybli" name="0_0002.png" path="/img/"/>
+    <image id="cyblj" name="0_0001.png" path="/img/"/>
+    <image id="cyblk" name="0_0020.png" path="/img/"/>
+    <image id="cybll" name="0_0021.png" path="/img/"/>
+    <movieclip id="cyblm" name="100000002.jta" path="/" exported="true"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

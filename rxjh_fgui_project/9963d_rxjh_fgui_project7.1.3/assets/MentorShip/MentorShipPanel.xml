@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750" opaque="false">
+  <displayList>
+    <component id="n36_10pfo" name="bg" src="kra4vor" fileName="common/CommonBg.xml" pkg="st7dgeqq" xy="683,382" pivot="0.5,0.5" anchor="true" size="1020,650" group="n116_dos9">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n118_hk3n" name="panel_Mentor_main" src="uaxw2b" fileName="Components/panel_Mentor_main.xml" xy="181,110" size="1000,589" group="n116_dos9">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n37_10pfo" name="text_title" xy="680,85" pivot="0.5,0.5" anchor="true" size="52,34" group="n116_dos9" font="ui://st7dgeqq9kdgkvpj" fontSize="24" color="#9aafbb" text="师徒">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n38_10pfo" name="btn_close" src="uaxw1u" fileName="Components/btn_close.xml" xy="1160,83" pivot="0.5,0.5" anchor="true" size="45,45" group="n116_dos9">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <group id="n116_dos9" name="mastermain" xy="173,57" size="1020,650" advanced="true"/>
+  </displayList>
+</component>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="200,84" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n0_n22n" name="n0" src="o4l65c" fileName="Images/0tongyong/xxdi2.png" xy="5,3" size="191,78">
+      <gearDisplay controller="button" pages="0,2"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n1_n22n" name="n1" src="o4l65h" fileName="Images/0tongyong/xzkuang9.png" xy="0,0" size="200,84">
+      <gearDisplay controller="button" pages="1,3"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n4_n22n" name="n4" src="o4l65a" fileName="Images/0tongyong/pzkuang_zi.png" xy="15,8"/>
+    <component id="n5_n22n" name="itemRoot" src="ger553" fileName="Components/tongyong/itemRoot.xml" xy="12,6" size="68,68"/>
+    <text id="n6_98nd" name="num" xy="79,74" pivot="1,1" anchor="true" size="56,24" visible="false" fontSize="16" color="#ffff00" align="right" autoSize="none" text="1"/>
+    <component id="n8_jq78" name="name" src="jq787b" fileName="Components/zhizhao/ScrollText.xml" xy="89,25" size="95,29">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+  </displayList>
+  <Button mode="Check"/>
+</component>

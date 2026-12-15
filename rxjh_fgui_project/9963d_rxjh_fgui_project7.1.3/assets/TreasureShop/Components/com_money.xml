@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="86,89" scroll="horizontal">
+  <displayList>
+    <loader id="n260_qhgz" name="loader_costIcon" xy="0,4" size="32,32" group="n262_iqa5" url="ui://p8mjxubrvye1j" vAlign="middle" fill="scale">
+      <relation target="n262_iqa5" sidePair="middle-middle,left-left"/>
+    </loader>
+    <text id="n259_cym7" name="text_count" xy="2,38" size="82,31" group="n262_iqa5" fontSize="20" color="#fff7d1" align="center" vAlign="middle" autoSize="none" singleLine="true" autoClearText="true" text="99999"/>
+    <image id="n263_fykx" name="Image_lock" src="vye1t" fileName="Images/lock.png" xy="0,20" size="16,16" group="n262_iqa5" visible="false"/>
+    <group id="n262_iqa5" name="n262" xy="0,4" size="84,65" advanced="true"/>
+  </displayList>
+  <relation target="n262_iqa5" sidePair=""/>
+</component>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="635,39" extention="Slider">
+  <displayList>
+    <image id="n0_sasr" name="n0" src="kiqgvq9" fileName="Images/new/33.png" xy="20,0" size="615,39">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n1_sasr" name="bar" src="kiqgvq7" fileName="Images/new/11.png" xy="39,13" size="569,13"/>
+    <text id="n2_sasr" name="title" xy="-77,1" size="750,54" fontSize="24" color="#00ff00" autoSize="none" strokeColor="#000000" text="">
+      <relation target="" sidePair="width-width"/>
+    </text>
+    <component id="n3_sasr" name="grip" src="sasrvqh" fileName="Components/new/Regenerationgear_grip.xml" xy="588,4">
+      <relation target="n1_sasr" sidePair="right-right"/>
+    </component>
+  </displayList>
+  <Slider titleType="valueAndmax"/>
+</component>

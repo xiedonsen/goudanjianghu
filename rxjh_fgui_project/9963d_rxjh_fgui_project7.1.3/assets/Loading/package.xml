@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="kk5ws5kw">
+  <resources>
+    <component id="fmfy0" name="LoadingPanel.xml" path="/" exported="true"/>
+    <component id="fmfy4" name="Bar_loading.xml" path="/Components/" exported="true"/>
+    <component id="wi45v5x" name="CircleLoadingPanel.xml" path="/" exported="true"/>
+    <image id="m2wevl1" name="img_loading.png" path="/Images/" exported="true"/>
+    <component id="mmi3vl2" name="btn_arrow.xml" path="/Components/"/>
+    <component id="mmi3vl3" name="item_loading.xml" path="/Components/"/>
+    <image id="mmi3vl4" name="loading_arrow.png" path="/Images/"/>
+    <image id="mmi3vl5" name="loading_bar.png" path="/Images/"/>
+    <image id="mmi3vl6" name="loading_bar_bg.png" path="/Images/"/>
+    <image id="mmi3vl7" name="loading_bg1.png" path="/Images/"/>
+    <image id="mmi3vl8" name="loading_bg2.png" path="/Images/"/>
+    <image id="mmi3vl9" name="loading_dot_noraml.png" path="/Images/"/>
+    <image id="mmi3vla" name="loading_dot_select.png" path="/Images/"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

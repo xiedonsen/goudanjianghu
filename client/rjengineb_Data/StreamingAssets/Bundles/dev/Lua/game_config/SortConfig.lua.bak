@@ -1,0 +1,27 @@
+local config = { 
+	[1] = { 
+		nId=1,
+		Type=1,
+		NameType="个人",
+		Name="等级榜",
+		ValueName="等级",
+		PlayerName=1,
+		GuildNames=1,
+		State=1,
+		Camp=1,
+		AllJob=1,
+	},
+	[2] = { 
+		nId=2,
+		Type=1,
+		NameType="个人",
+		Name="武勋榜",
+		ValueName="武勋",
+		PlayerName=1,
+		GuildNames=0,
+		State=0,
+		Camp=1,
+		AllJob=1,
+	},
+}
+return config

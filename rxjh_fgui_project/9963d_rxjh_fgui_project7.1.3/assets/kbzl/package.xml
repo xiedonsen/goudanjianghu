@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="f7a62o6z">
+  <resources>
+    <component id="q1tq0" name="kbzlPanel.xml" path="/" exported="true"/>
+    <image id="q1tq1" name="bg2.png" path="/Images/" exported="true"/>
+    <image id="q1tq2" name="clos.png" path="/Images/" exported="true"/>
+    <image id="q1tq3" name="open.png" path="/Images/" exported="true"/>
+    <image id="q1tq4" name="txtshow1.png" path="/Images/" exported="true"/>
+    <image id="q1tq5" name="txtshow2.png" path="/Images/" exported="true"/>
+    <image id="q1tq6" name="txtshow3.png" path="/Images/" exported="true"/>
+    <image id="q1tq7" name="txtshow4.png" path="/Images/" exported="true"/>
+    <image id="q1tq8" name="txtsm.png" path="/Images/" exported="true"/>
+    <component id="q1tq9" name="open_kbzl.xml" path="/Components/" exported="true"/>
+    <component id="hx62a" name="kbzl.xml" path="/" exported="true"/>
+    <component id="hx62c" name="kbzl_fc.xml" path="/" exported="true"/>
+    <image id="n2voe" name="closefc.png" path="/Images/" exported="true"/>
+    <image id="n2vof" name="closekb.png" path="/Images/" exported="true"/>
+    <image id="n2vog" name="fcmd.png" path="/Images/" exported="true"/>
+    <image id="hx62e" name="kbmg.png" path="/Images/" exported="true"/>
+    <image id="n2voh" name="openfc.png" path="/Images/" exported="true"/>
+    <image id="n2vok" name="bgfc.png" path="/Images/" exported="true"/>
+    <component id="n2voi" name="open_fczl.xml" path="/"/>
+    <component id="n2voj" name="open_fc_revenge.xml" path="/Components/" exported="true"/>
+    <component id="n2vol" name="close_fc_revenge.xml" path="/Components/" exported="true"/>
+    <component id="n2von" name="close_kbzl.xml" path="/Components/" exported="true"/>
+    <image id="n2voo" name="kbmg.png" path="/Images/" exported="true"/>
+    <component id="in7kp" name="page_rightlv.xml" path="/Components/" exported="true"/>
+    <image id="in7ks" name="pagerilv1.png" path="/Images/" exported="true"/>
+    <image id="in7kt" name="pagerilv2.png" path="/Images/" exported="true"/>
+    <component id="oift1l" name="closebtn_yuan.xml" path="/NewFactionWar/Components/" exported="true"/>
+    <component id="oift1m" name="rightBtn.xml" path="/NewFactionWar/Components/" exported="true"/>
+    <component id="oift1n" name="activeBtn.xml" path="/NewFactionWar/Components/" exported="true"/>
+    <component id="oift1o" name="activeFaction.xml" path="/NewFactionWar/Components/" exported="true"/>
+    <component id="oift1p" name="bqbm.xml" path="/NewFactionWar/Components/" exported="true"/>
+    <component id="oift1q" name="pmtitle.xml" path="/NewFactionWar/Components/" exported="true"/>
+    <component id="oift1r" name="pmItem.xml" path="/NewFactionWar/Components/" exported="true"/>
+    <component id="oift1s" name="iconItem.xml" path="/NewFactionWar/Components/" exported="true"/>
+    <component id="oift1t" name="tybtn1.xml" path="/NewFactionWar/Components/" exported="true"/>
+    <component id="oift1u" name="ydfhBtn.xml" path="/NewFactionWar/Components/" exported="true"/>
+    <component id="oift1v" name="anqfBtn.xml" path="/NewFactionWar/Components/" exported="true"/>
+    <component id="oift1w" name="AssistButton1.xml" path="/NewFactionWar/Components/" exported="true"/>
+    <component id="oift1x" name="scoreItem.xml" path="/NewFactionWar/Components/" exported="true"/>
+    <component id="oift1y" name="myScore.xml" path="/NewFactionWar/Components/" exported="true"/>
+    <component id="oift1z" name="exit.xml" path="/NewFactionWar/Components/" exported="true"/>
+    <component id="oift20" name="model.xml" path="/NewFactionWar/Components/" exported="true"/>
+    <component id="oift21" name="bzBtn.xml" path="/NewFactionWar/Components/" exported="true"/>
+    <component id="oift22" name="btn_help.xml" path="/NewFactionWar/Components/" exported="true"/>
+    <component id="oift23" name="btn_ph.xml" path="/NewFactionWar/Components/" exported="true"/>
+    <image id="oift24" name="main_assist_arrow.png" path="/NewFactionWar/Images/Assist/" exported="true"/>
+    <image id="oift25" name="main_assist_unselect_btn_9.png" path="/NewFactionWar/Images/Assist/" exported="true" scale="9grid" scale9grid="8,9,4,5" duplicatePadding="true"/>
+    <image id="oift26" name="main_assist_select_btn_9.png" path="/NewFactionWar/Images/Assist/" exported="true" scale="9grid" scale9grid="8,9,4,6" duplicatePadding="true"/>
+    <image id="oift27" name="1.png" path="/NewFactionWar/Images/" exported="true"/>
+    <image id="oift28" name="2.png" path="/NewFactionWar/Images/" exported="true"/>
+    <image id="oift29" name="3.png" path="/NewFactionWar/Images/" exported="true"/>
+    <image id="oift2a" name="箭头.png" path="/NewFactionWar/Images/" exported="true"/>
+    <image id="oift2b" name="半透内容底.png" path="/NewFactionWar/Images/" exported="true" scale="9grid" scale9grid="13,13,26,26"/>
+    <image id="oift2c" name="繁忙.png" path="/NewFactionWar/Images/" exported="true" scale="9grid" scale9grid="8,3,16,6"/>
+    <image id="oift2d" name="close_yuan.png" path="/NewFactionWar/Images/" exported="true"/>
+    <image id="oift2e" name="pagerilv1.png" path="/NewFactionWar/Images/" exported="true" scale="9grid" scale9grid="11,22,22,44"/>
+    <image id="oift2f" name="pagerilv2.png" path="/NewFactionWar/Images/" exported="true" scale="9grid" scale9grid="11,22,22,44"/>
+    <image id="oift2g" name="btn_zong.png" path="/NewFactionWar/Images/" exported="true"/>
+    <image id="oift2h" name="btn_hong.png" path="/NewFactionWar/Images/" exported="true" scale="9grid" scale9grid="16,13,32,26"/>
+    <image id="oift2i" name="btn_lv.png" path="/NewFactionWar/Images/" exported="true" scale="9grid" scale9grid="39,13,78,26"/>
+    <image id="oift2j" name="main_assist_mission_bg_9.png" path="/NewFactionWar/Images/" exported="true" scale="9grid" scale9grid="3,3,1,0" duplicatePadding="true"/>
+    <image id="oift2k" name="剪影1.png" path="/NewFactionWar/Images/" exported="true"/>
+    <image id="oift2l" name="01.png" path="/NewFactionWar/Images/" exported="true"/>
+    <image id="oift2m" name="02.png" path="/NewFactionWar/Images/" exported="true"/>
+    <image id="oift2n" name="01(1).png" path="/NewFactionWar/Images/" exported="true"/>
+    <image id="oift2o" name="03.png" path="/NewFactionWar/Images/" exported="true"/>
+    <image id="oift2p" name="04.png" path="/NewFactionWar/Images/" exported="true"/>
+    <image id="oift2q" name="02(1).png" path="/NewFactionWar/Images/" exported="true"/>
+    <image id="oift2r" name="展开底2.png" path="/NewFactionWar/Images/" exported="true" scale="9grid" scale9grid="25,6,50,12"/>
+    <image id="oift2s" name="01(2).png" path="/NewFactionWar/Images/" exported="true"/>
+    <image id="oift2t" name="02(2).png" path="/NewFactionWar/Images/" exported="true"/>
+    <image id="oift2u" name="03(1).png" path="/NewFactionWar/Images/" exported="true"/>
+    <image id="oift2v" name="04(1).png" path="/NewFactionWar/Images/" exported="true"/>
+    <image id="oift2w" name="分割线.png" path="/NewFactionWar/Images/" exported="true"/>
+    <image id="oift2x" name="main_btn.png" path="/NewFactionWar/Images/" exported="true"/>
+    <component id="oift2y" name="CenterMsgPanel.xml" path="/NewFactionWar/" exported="true"/>
+    <component id="oift2z" name="FactionWarLeftPanl.xml" path="/NewFactionWar/" exported="true"/>
+    <component id="oift30" name="FactionWarPanel.xml" path="/NewFactionWar/" exported="true"/>
+    <component id="oift31" name="TipWarDiePanl.xml" path="/NewFactionWar/" exported="true"/>
+    <component id="do7t32" name="btn_back.xml" path="/Components/"/>
+    <component id="raaz33" name="gpdj.xml" path="/" exported="true"/>
+    <component id="raaz34" name="btn_1v1.xml" path="/gpdj/"/>
+    <component id="raaz35" name="btn_5V5.xml" path="/gpdj/"/>
+    <image id="o7ho36" name="djbg.png" path="/Images/" exported="true"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="451,286">
+  <displayList>
+    <graph id="n1_fykx" name="model_root" xy="225,278" pivot="0.5,0.5" anchor="true" size="120,120" blend="screen" lineColor="#00000000" fillColor="#00ffffff"/>
+    <component id="n2_fykx" name="panel_touch" src="mzzl21" fileName="Components/panel_Touch.xml" pkg="dak5wnw9" xy="0,0" size="451,286"/>
+  </displayList>
+</component>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="836,584">
+  <displayList>
+    <image id="n0_q03z" name="n0" src="y0mn14" fileName="Images/pcsc.png" xy="0,0">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n1_y0mn" name="n1" src="y0mn12" fileName="Images/02.png" xy="14,385">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n2_y0mn" name="n2" src="y0mn13" fileName="Images/03.png" xy="250,268" size="379,115">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+  </displayList>
+</component>

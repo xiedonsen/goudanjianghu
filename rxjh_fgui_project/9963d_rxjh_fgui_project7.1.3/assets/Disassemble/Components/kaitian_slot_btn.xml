@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="95,34" pivot="0.5,0.5" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <controller name="isSelected" exported="true" pages="0,未选,1,选中" selected="0"/>
+  <controller name="canUse" exported="true" pages="0,不可用,1,可用" selected="1"/>
+  <displayList>
+    <image id="n0_kt" name="bg_unselected" src="vf8c3m" fileName="Images/page_lv1.png" xy="0,0" size="95,34">
+      <gearDisplay controller="isSelected" pages="0"/>
+      <gearDisplay2 controller="canUse" pages="1" condition="0"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n1_kt" name="bg_selected" src="vf8c3n" fileName="Images/page_lv2.png" xy="0,0" size="95,34">
+      <gearDisplay controller="isSelected" pages="1"/>
+      <gearDisplay2 controller="canUse" pages="1" condition="0"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n3_kt" name="bg_disabled" src="vf8c3m" fileName="Images/page_lv1.png" xy="0,0" size="95,34" alpha="0.35" color="#666666">
+      <gearDisplay controller="canUse" pages="0"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <text id="n2_kt" name="title" xy="47,17" pivot="0.5,0.5" anchor="true" size="90,30" fontSize="14" color="#ffffff" align="center" vAlign="middle" autoSize="shrink" strokeColor="#000000" singleLine="true" text="孔1 100%">
+      <gearColor controller="isSelected" pages="0,1" values="#ffffff,#000000|#ffff00,#000000"/>
+      <gearColor controller="canUse" pages="0,1" values="#888888,#333333|#ffffff,#000000" default="#ffffff,#000000"/>
+    </text>
+  </displayList>
+  <Button/>
+</component>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="800,300" opaque="false">
+  <displayList>
+    <component id="n26_q03z" name="btn_BBG" src="q03zw" fileName="Components/righttop/btn_right.xml" xy="696,0">
+      <Button icon="ui://f6a30rh3izp35"/>
+    </component>
+    <component id="n24_q03z" name="btn_rank" src="q03zw" fileName="Components/righttop/btn_right.xml" xy="601,0">
+      <Button icon="ui://f6a30rh3izp3b"/>
+    </component>
+    <component id="n23_q03z" name="btn_shouchong" src="q03zw" fileName="Components/righttop/btn_right.xml" xy="696,89" touchable="false">
+      <Button icon="ui://f6a30rh3q03zv"/>
+    </component>
+  </displayList>
+</component>

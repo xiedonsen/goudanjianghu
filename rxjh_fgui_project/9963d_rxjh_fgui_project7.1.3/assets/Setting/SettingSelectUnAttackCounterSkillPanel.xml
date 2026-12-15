@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750">
+  <displayList>
+    <image id="n1_uzmj" name="bg" src="uzmjkvqk" fileName="Images/select_unattack_counter_skill_bg.png" xy="657,119" size="328,266" group="n3_uq55"/>
+    <list id="n2_uzmj" name="skill_list" xy="821,252" pivot="0.5,0.5" anchor="true" size="322,260" group="n3_uq55" layout="flow_hz" overflow="scroll" margin="10,0,16,0" lineGap="10" colGap="16" lineItemCount="4"/>
+    <group id="n3_uq55" name="root" xy="657,119" size="328,266" advanced="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </group>
+  </displayList>
+</component>

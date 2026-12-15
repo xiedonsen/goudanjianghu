@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="500,580">
+  <controller name="slotSel" exported="true" pages="0,孔1,1,孔2,2,孔3,3,孔4" selected="0"/>
+  <displayList>
+    <image id="n24_bv06" name="n24" src="vf8c4" fileName="Images/rightbg.png" xy="38,12"/>
+    <text id="n_tip" name="tip_text" xy="60,24" size="380,24" fontSize="16" color="#fcf1bf" align="center" autoSize="none" text="选择要替换的合成孔位"/>
+    <component id="n26_ouy5" name="xzequip" src="bv06klm" fileName="Components/item_select.xml" xy="215,202" visible="false"/>
+    <component id="n_slot1" name="btn_slot1" src="kt02" fileName="Components/kaitian_slot_btn.xml" xy="204,118">
+      <Button title="孔1 100%"/>
+    </component>
+    <component id="n_slot2" name="btn_slot2" src="kt02" fileName="Components/kaitian_slot_btn.xml" xy="104,218">
+      <Button title="孔2 70%"/>
+    </component>
+    <component id="n_slot3" name="btn_slot3" src="kt02" fileName="Components/kaitian_slot_btn.xml" xy="304,218">
+      <Button title="孔3 45%"/>
+    </component>
+    <component id="n_slot4" name="btn_slot4" src="kt02" fileName="Components/kaitian_slot_btn.xml" xy="204,318">
+      <Button title="孔4 45%"/>
+    </component>
+    <text id="n49_cost3" name="costfont3" xy="52,288" size="396,26" fontSize="18" color="#00ff00" align="center" autoSize="none" strokeColor="#000000" text="成功率：0%"/>
+    <text id="n46_cost2" name="costfont2" xy="52,318" size="260,26" fontSize="18" color="#fcf1bf" autoSize="none" text="消耗金币：0"/>
+    <component id="n47_costitem" name="costitem1" src="u13q2" fileName="Icons/CommonItem.xml" pkg="st7dgeqq" xy="310,315" size="27,27"/>
+    <text id="n53_cost1" name="costfont1" xy="80,352" size="340,26" fontSize="16" color="#fcf1bf" autoSize="none" text="使用50元宝提升10%成功率"/>
+    <component id="n54_ischeck" name="ischeck" src="izp3j" fileName="Components/tongyong/checkBox.xml" pkg="fhcrjsfd" xy="52,349"/>
+    <text id="n_lucky_lbl" name="lucky_lbl" xy="56,418" size="52,24" fontSize="16" color="#fcf1bf" text="幸运符"/>
+    <component id="n_xz_lucky" name="xz_lucky" src="bv06klm" fileName="Components/item_select.xml" xy="123,392"/>
+    <text id="n_stone_lbl" name="stone_lbl" xy="330,418" size="68,24" fontSize="16" color="#fcf1bf" text="新合成石"/>
+    <component id="n_xz_stone" name="xz_stone" src="bv06klm" fileName="Components/item_select.xml" xy="285,392"/>
+    <component id="n25_btn" name="qhbtn" src="bv06klk" fileName="Components/tybtn1.xml" xy="171,516">
+      <Button title="确定替换"/>
+    </component>
+  </displayList>
+</component>

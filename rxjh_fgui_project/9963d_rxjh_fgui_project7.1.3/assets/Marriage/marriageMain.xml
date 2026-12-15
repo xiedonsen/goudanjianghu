@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="968,600" pivot="1,1">
+  <controller name="tips" pages="0,,1," selected="0">
+    <remark page="0" value="关闭"/>
+    <remark page="1" value="打开"/>
+  </controller>
+  <displayList>
+    <loader id="n19_qk2l" name="bg" xy="484,300" pivot="0.5,0.5" anchor="true" size="968,600" url="ui://s7gyh5sveoqr1y" fill="scaleFree">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </loader>
+    <component id="n1_eoqr" name="icon_showPlayer1" src="eoqr1f" fileName="Components/common/show_head.xml" xy="307,90">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n2_eoqr" name="icon_showPlayer2" src="eoqr1f" fileName="Components/common/show_head.xml" xy="654,90">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n4_eoqr" name="textLabel_Player1" xy="268,170" size="150,34" font="SimHei" fontSize="24" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="牛爷爷1号">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n5_eoqr" name="textLabel_Player2" xy="615,170" size="150,34" font="SimHei" fontSize="24" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="牛爷爷2号">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n7_eoqr" name="n7" xy="435,227" size="174,29" font="SimHei" fontSize="20" color="#f4e3bc" align="center" vAlign="middle" text="结婚信息/技能信息">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n12_eoqr" name="btn_close" src="eoqr2g" fileName="Components/common/btn_pink.xml" xy="854,31" size="56,56">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n27_ndm4" name="btn_releaseYuan" src="eoqr31" fileName="Components/common/btn_releaseYuan.xml" xy="781,424">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n29_ndm4" name="n29" xy="473,286" size="104,29" font="SimHei" fontSize="20" align="center" vAlign="middle" text="状态：已婚">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n30_ndm4" name="n30" xy="413,365" size="224,29" font="SimHei" fontSize="20" align="center" vAlign="middle" text="结婚纪念日：1999-01-18">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <image id="n31_ndm4" name="n31" src="ndm44d" fileName="images/xin2.png" xy="491,106" scale="0.8,0.8">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n38_ndm4" name="n38" xy="312,412" size="528,29" font="SimHei" fontSize="20" color="#00ff00" vAlign="middle" autoSize="height" strokeColor="#000000" text="举案齐眉：侠侣同队同图，经验+10%、爆率+20%">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n39_ndm4" name="n39" xy="344,452" size="423,29" font="SimHei" fontSize="20" color="#00ff00" vAlign="middle" autoSize="none" strokeColor="#000000" text="双宿双飞：立刻传送到侠侣身边，cd180秒">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n32_ndm4" name="n32" xy="448,323" size="154,29" font="SimHei" fontSize="20" align="center" vAlign="middle" text="我的情缘：xxxxx">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n33_ndm4" name="btn_transmission" src="hrzv4j" fileName="Components/common/btn_transmission2.xml" xy="721,291">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n35_ndm4" name="jieyuan" src="gwga3h" fileName="Components/xialv/page_jieyuan.xml" xy="-183,-75" pivot="0.5,0.5" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n36_ndm4" name="jieyuan2" src="gwga3i" fileName="Components/xialv/page_jieyuan2.xml" xy="-183,-75" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n26_ndm4" name="skilltips" src="shks3j" fileName="Components/xialv/skillTips.xml" xy="-183,-75">
+      <gearDisplay controller="tips" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+  </displayList>
+</component>

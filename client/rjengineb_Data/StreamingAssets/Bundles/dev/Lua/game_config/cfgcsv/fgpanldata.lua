@@ -1,0 +1,61 @@
+local config = { 
+	[21020] = {
+        ["累计充值"]= {
+            idx=1,
+            panlname="累计充值",
+            btnname="btn_lszl",
+            hang=1,
+            bag="Recharge",
+            msgid="RechargePanel",
+        },
+        ["好友邀请"]= {
+            idx=1,
+            panlname="好友邀请",
+            btnname="btn_hyyq",
+            hang=1,
+            bag="hyyq",
+            msgid="hyyq_panl",
+        },
+        ["首爆"]= {
+            idx=1,
+            panlname="首爆",
+            btnname="btn_qfsb",
+            hang=1,
+            bag="qfsb",
+            msgid="QfsbPanel",
+        },
+        ["对决"]= {
+            idx=1,
+            panlname="狂暴之力",
+            btnname="btn_kbzl",
+            hang=1,
+            bag="kbzl",
+            msgid="kbzlPanel",
+        },
+        ["恭喜获得"]= {
+            idx=1,
+            panlname="恭喜获得",
+            btnname="btn_gxhd",
+            hang=1,
+            bag="Gxhd_new",
+            msgid="gxhd_new",
+        },
+        ["直播面板"]= {
+            idx=1,
+            panlname="直播面板",
+            btnname="btn_zb",
+            hang=1,
+            bag="zbPanel",
+            msgid="zbmb",
+        },
+        ["金符"]= {
+            idx=1,
+            panlname="金符",
+            btnname="Button_jingfu",
+            hang=1,
+            bag="GoldenTalisman",
+            msgid="GoldenTalismanPanel",
+        },
+	},
+}
+return config

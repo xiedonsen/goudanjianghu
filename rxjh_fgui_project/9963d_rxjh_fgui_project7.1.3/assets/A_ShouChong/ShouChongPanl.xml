@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1350,750">
+  <controller name="page" pages="0,,1,,2," selected="0">
+    <remark page="0" value="第一档"/>
+    <remark page="1" value="第二档"/>
+    <remark page="2" value="第三档"/>
+  </controller>
+  <displayList>
+    <component id="n0_q03z" name="n0" src="zadi11" fileName="Components/bg.xml" xy="257,83">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n1_q03z" name="btn_close" src="q03zs" fileName="Components/closebtn.xml" xy="1005,126">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <list id="n2_q03z" name="list_page" xy="1011,195" size="67,340" lineGap="-7" defaultItem="ui://nj8jej11q03zu" selectionController="page" autoClearItems="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item title="6元充值"/>
+      <item title="50元充值"/>
+      <item title="98元充值"/>
+    </list>
+    <image id="n3_q03z" name="n3" src="q03ze" fileName="Images/6.png" xy="520,237">
+      <gearDisplay controller="page" pages="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n4_q03z" name="n4" src="q03zf" fileName="Images/50.png" xy="513,238">
+      <gearDisplay controller="page" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n5_q03z" name="n5" src="q03zg" fileName="Images/98.png" xy="513,238">
+      <gearDisplay controller="page" pages="2"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <component id="n6_q03z" name="btn_buy" src="q03zv" fileName="Components/fangbtn.xml" xy="632,476" size="171,53">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="前往充值" titleColor="#fff7d1" titleFontSize="24"/>
+    </component>
+    <image id="n8_q03z" name="n8" src="q03zn" fileName="Images/xxd.png" xy="601,540">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n7_q03z" name="n7" xy="634,541" size="166,28" font="SimHei" fontSize="18" color="#30ff00" autoSize="none" text="仅在本界面充值有效">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <list id="n9_q03z" name="list_item" xy="563,376" size="296,64" layout="row" overflow="scroll" scroll="horizontal" colGap="10" defaultItem="ui://nj8jej11q03zx" align="center" vAlign="middle" autoClearItems="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <image id="n11_q03z" name="ylq" src="q03z10" fileName="Images/ylq.png" xy="672,477" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+  </displayList>
+</component>

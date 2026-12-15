@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="520,370">
+  <displayList>
+    <graph id="n5_slen" name="Mask" xy="-271,-125" size="1076,620" alpha="0.7" type="rect" fillColor="#ff000000">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <component id="n17_xpkf" name="n17" src="emvcm" fileName="common/CommonBg.xml" pkg="qa9a7rit" xy="0,-15" size="530,378" group="n14_slen"/>
+    <component id="n18_xpkf" name="btn_close" src="emvc8" fileName="common/btn_close.xml" pkg="qa9a7rit" xy="513,4" group="n14_slen"/>
+    <component id="n16_xpkf" name="n16" src="xpkf2x" fileName="Components/BreakTitle.xml" xy="3,33" group="n14_slen"/>
+    <list id="n15_slen" name="applyList" xy="5,89" size="510,265" group="n14_slen" overflow="scroll" lineGap="10" defaultItem="ui://kdqv1qrkxpkf1x" autoClearItems="true">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <group id="n14_slen" name="Panel" xy="0,-15" size="530,378" advanced="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </group>
+  </displayList>
+</component>

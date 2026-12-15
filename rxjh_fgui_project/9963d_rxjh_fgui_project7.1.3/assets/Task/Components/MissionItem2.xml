@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="365,72">
+  <controller name="img" pages="0,,1,,2,,3,,4," selected="0">
+    <remark page="0" value="主"/>
+    <remark page="1" value="转"/>
+    <remark page="2" value="支"/>
+    <remark page="3" value="悬"/>
+    <remark page="4" value="江"/>
+  </controller>
+  <controller name="isSelect" pages="0,未选择,1,选中" selected="0"/>
+  <displayList>
+    <image id="n25_fp1w" name="n25" src="fp1wi" fileName="Images/item_mail1_9.png" xy="0,0" size="365,72">
+      <gearDisplay controller="isSelect" pages="1"/>
+    </image>
+    <image id="n26_fp1w" name="n26" src="fp1wh" fileName="Images/item_mail2_9.png" xy="0,0" size="365,72">
+      <gearDisplay controller="isSelect" pages="0"/>
+    </image>
+    <image id="n28_qrbx" name="n28" src="qrbxj" fileName="Images/0+.png" xy="0,0" size="365,72">
+      <gearDisplay controller="isSelect" pages="1"/>
+    </image>
+    <richtext id="n13_o3hv" name="RichText_title" xy="5,20" size="355,29" font="SimHei" fontSize="20" color="#ffffff" vAlign="middle" leading="0" ubb="true" autoSize="ellipsis" autoClearText="true" text="[100]任务标题任务标题任务标题任务标题"/>
+    <image id="n18_qug1" name="n18" src="mnvyr" fileName="Images/icon_task.png" xy="4,7" scale="0.8,0.8" visible="false">
+      <gearDisplay controller="img" pages="4"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n19_qug1" name="n19" src="mnvyr" fileName="Images/icon_task.png" xy="4,7" scale="0.8,0.8" visible="false">
+      <gearDisplay controller="img" pages="5"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n20_qug1" name="n20" src="mnvyr" fileName="Images/icon_task.png" xy="4,7" scale="0.8,0.8" visible="false">
+      <gearDisplay controller="img" pages="3"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n21_qug1" name="ywc" src="vzjdfvfl" fileName="Images/newmain/ywc2.png" pkg="zj419n3d" xy="333,5" visible="false"/>
+    <image id="n22_qug1" name="n22" src="mnvyr" fileName="Images/icon_task.png" xy="4,7" scale="0.8,0.8" visible="false">
+      <gearDisplay controller="img" pages="2"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n23_qug1" name="n23" src="mnvyr" fileName="Images/icon_task.png" xy="4,7" scale="0.8,0.8" visible="false">
+      <gearDisplay controller="img" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n24_qug1" name="n24" src="mnvyr" fileName="Images/icon_task.png" xy="4,7" scale="0.8,0.8" visible="false">
+      <gearDisplay controller="img" pages="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+  </displayList>
+</component>

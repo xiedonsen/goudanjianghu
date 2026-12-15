@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="28,19" extention="Button">
+  <displayList>
+    <image id="n0_awm1" name="n0" src="lxrgv51" fileName="image/arrow.png" pkg="st7dgeqq" xy="0,0"/>
+  </displayList>
+  <Button/>
+</component>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750" designImage="ui://4op6gwol108rv1">
+  <displayList>
+    <image id="n16_xqb5" name="n16" src="xqb5vx" fileName="Images/Select/LoginRole_place_board.png" xy="243,587"/>
+    <list id="n6_108rv" name="list_role" xy="1145,25" size="393,530" overflow="scroll" scrollBarFlags="128" margin="5,0,0,0" lineGap="10" defaultItem="ui://4op6gwol108rvb" align="right" autoClearItems="true">
+      <relation target="" sidePair="right-right,top-top"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <text id="n7_mhkn" name="text_server_name" xy="667,7" pivot="0.5,0" anchor="true" size="624,70" fontSize="35" color="#fff1d8" align="center" vAlign="middle" autoSize="none" text="服务器名">
+      <relation target="" sidePair="center-center,top-top"/>
+    </text>
+    <component id="n8_mhkn" name="panel_touch" src="mhknvc" fileName="Components/panel_touch.xml" xy="382,84" size="534,631">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n13_gxjd" name="Node_lock" src="ilk5vnm" fileName="Node.xml" pkg="o8ixb2zy" xy="0,0" size="0,0" touchable="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n15_mrrv" name="btn_restore_role" src="xqb5w2" fileName="Components/Select/btn_retrieve_role.xml" xy="764,597" size="110,110">
+      <relation target="" sidePair="left-left,bottom-bottom"/>
+      <Button title="找回角色"/>
+    </component>
+    <component id="n0_108rv" name="btn_delete_role" src="xqb5vz" fileName="Components/Select/btn_delete_role.xml" xy="619,596" size="110,110">
+      <relation target="" sidePair="left-left,bottom-bottom"/>
+      <Button title="删除角色"/>
+    </component>
+    <component id="n1_108rv" name="btn_enter" src="108rv7" fileName="Components/Select/btn_enter_game.xml" xy="892,597">
+      <relation target="" sidePair="right-right,bottom-bottom"/>
+    </component>
+    <component id="n3_108rv" name="btn_back" src="xqb5w3" fileName="btn_goback.xml" xy="347,597">
+      <relation target="" sidePair="left-left,top-top"/>
+    </component>
+    <component id="n18_xqb5" name="btn_create_role" src="xqb5vy" fileName="Components/Select/btn_create_role.xml" xy="471,595"/>
+    <image id="n19_xqb5" name="role_tab" src="xqb5vt" fileName="Images/Select/LoginRole_atlas0_region_13.png" xy="497,73"/>
+    <text id="n26_xqb5" name="n26" xy="628,103" size="15,34" fontSize="24" color="#66e4f4" autoSize="none" bold="true" text="："/>
+    <text id="n27_xqb5" name="n27" xy="628,150" size="15,34" fontSize="24" color="#66e4f4" autoSize="none" bold="true" text="："/>
+    <text id="n28_xqb5" name="n28" xy="628,196" size="15,34" fontSize="24" color="#66e4f4" autoSize="none" bold="true" text="："/>
+    <text id="n21_xqb5" name="role_name" xy="650,108" size="130,26" fontSize="18" color="#ffffff" bold="true" text="游戏角色的名字"/>
+    <text id="n29_xqb5" name="role_job" xy="650,155" size="40,26" fontSize="18" color="#ffffff" bold="true" text="剑客"/>
+    <text id="n30_xqb5" name="role_level" xy="650,201" size="52,26" fontSize="18" color="#ffffff" bold="true" text="LV.99"/>
+  </displayList>
+  
+</component>

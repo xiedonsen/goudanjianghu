@@ -1,0 +1,776 @@
+local BaseFGUILayout = requireFGUI("BaseFGUILayout")
+local PCMentorShipPanel = class("PCMentorShipPanel", BaseFGUILayout)
+local Store = requireFGUILayout("MentorShip_pc/PCMentorShipData")
+local MasterApprenticeShip = require("game_config/cfgcsv/MasterApprenticeShip")
+
+function PCMentorShipPanel:Create()
+	self._ui = FGUI:ui_delegate(self.component)
+	self.panel_Mentor_main = FGUI:ui_delegate(self._ui.panel_Mentor_main)
+	FGUI:SetCloseUIWhenClickOutside(self)
+	FGUI:setOnClickEvent(self._ui.btn_close, function()
+        FGUI:Close("MentorShip_pc", "PCMentorShipPanel")
+    end)
+	self.rightController = FGUI:getController(self._ui.panel_Mentor_main, "who")
+	self.showController = FGUI:getController(self._ui.panel_Mentor_main,"RightState")
+	self:RegisterEvent()
+	self:InitData()
+	self:InitEvent()
+end
+
+function PCMentorShipPanel:InitEvent()
+	FGUI:GTextField_setText(self._ui.text_title, "师徒")
+	FGUI:GList_itemRenderer(self.panel_Mentor_main.list_mentor, handler(self, self.RenderMentorSlot))
+	FGUI:GList_itemRenderer(self.panel_Mentor_main.list_apprentice, handler(self, self.RenderApprenticeSlot))
+	FGUI:setOnClickEvent(self.panel_Mentor_main.btn_applylist,handler(self,self.Onbtn_applylist))
+	FGUI:setOnClickEvent(self.panel_Mentor_main.btn_break,handler(self,self.toBreak))
+	FGUI:setOnClickEvent(self.panel_Mentor_main.btn_cancel, handler(self, self.OnclickCancelBreak))
+
+	FGUI:setOnClickEvent(self.panel_Mentor_main.xzsf, handler(self, self.OnClickFindMentor))
+	FGUI:setOnClickEvent(self.panel_Mentor_main.xztd, handler(self, self.OnClickFindApprentice))
+end
+
+function PCMentorShipPanel:Enter()
+	self:RegisterEvent()
+	ssrMessage:sendmsgEx("MentorShip", "GetMyRelation")
+	FGUI:GTextField_setText(self.panel_Mentor_main.rule, MasterApprenticeShip["mentorDesc"].VALUE)
+end
+function PCMentorShipPanel:toBreak()
+	FGUI:setVisible(self.panel_Mentor_main.dialog,true)
+	local agree = FGUI:GetChild(self.panel_Mentor_main.dialog,"btn_green")
+	local btn_close = FGUI:GetChild(self.panel_Mentor_main.dialog,"btn_close")
+	local btn_red = FGUI:GetChild(self.panel_Mentor_main.dialog,"btn_red")
+	local Mask = FGUI:GetChild(self.panel_Mentor_main.dialog,"Mask")
+	FGUI:setOnClickEvent(agree, function()
+		--同意解除
+		FGUI:setVisible(self.panel_Mentor_main.dialog,false)
+		ssrMessage:sendmsgEx("MentorShip", "applyRemove", {type = self.rightInfoType,UserID = self.selectShowUserID})
+	end)
+	FGUI:setOnClickEvent(btn_close, function()
+		--同意解除
+		FGUI:setVisible(self.panel_Mentor_main.dialog,false)
+	end)
+	FGUI:setOnClickEvent(btn_red, function()
+		--关闭
+		FGUI:setVisible(self.panel_Mentor_main.dialog,false)
+	end)
+	FGUI:setOnClickEvent(Mask, function()
+		--关闭
+		FGUI:setVisible(self.panel_Mentor_main.dialog,false)
+	end)
+end
+
+function PCMentorShipPanel:OnclickCancelBreak()
+	ssrMessage:sendmsgEx("MentorShip", "cancelApplyBreak", {type = self.rightInfoType,UserID = self.selectShowUserID})
+end
+
+function PCMentorShipPanel:initBreakEvent(data)
+	FGUI:setVisible(self._ui.BreakRlationship,true)
+	local closeBtn = FGUI:GetChild(self._ui.BreakRlationship,"btn_close")
+	local breakApplyList = FGUI:GetChild(self._ui.BreakRlationship,"applyList")
+	FGUI:setOnClickEvent(closeBtn, function(index,item)
+		FGUI:setVisible(self._ui.BreakRlationship,false)
+	end)
+	FGUI:GList_itemRenderer(breakApplyList, function(idx,item)
+		local itemData = data[idx+1]
+		if itemData then
+			local name = FGUI:GetChild(item,"name")
+			FGUI:GTextField_setText(name,itemData.UserName)
+			local notAgree = FGUI:GetChild(item,"notAgree")
+			local agree = FGUI:GetChild(item,"agree")
+			local whoController = FGUI:getController(item,"who")
+			local targetUserId = itemData.UserID
+			-- who  1 我的徒弟申请  2 我的师傅申请
+			-- whoController 0 我的徒弟 1 我的师傅
+			local status = 0
+			if tonumber(itemData.who) == 1 then
+				status = 1
+			end
+			FGUI:Controller_setSelectedIndex(whoController, status )
+			FGUI:setOnClickEvent(agree, function(index,item)
+				FGUI:setVisible(self._ui.BreakRlationship,false)
+				ssrMessage:sendmsgEx("MentorShip", "agreeBreak",{targetId = targetUserId,mode = itemData.who})
+			end)
+			FGUI:setOnClickEvent(notAgree, function(index,item)
+				FGUI:setVisible(self._ui.BreakRlationship,false)
+				ssrMessage:sendmsgEx("MentorShip", "notAgreeBreak",targetUserId)
+			end)
+		end
+	end)
+	FGUI:GList_setNumItems(breakApplyList, #data)
+end
+
+function PCMentorShipPanel:InitData()
+	self._hasRelation = false
+	self._relationId = 0
+	--我的师傅
+	self._mentorInfo = nil
+	--我的师徒
+	self._apprenticeList = {}
+	--选择哪个徒弟 userId
+	--点击了哪个
+	self.selectWhich = 0
+	-- 1我的师傅，2我的徒弟
+	self.rightInfoType = nil
+	--右边显示数据
+	self.rightData = {}
+	self.skillList = {}
+	--给第几个技能设置
+	self.setSkillIndex = 0
+	--贡献度任务进度
+	self.gxdTask = {}
+end
+
+function PCMentorShipPanel:Exit()
+	self:showTimeOut()
+	self:RemoveEvent()
+end
+
+function PCMentorShipPanel:Destroy() 
+end
+
+local function SetSlotFilled(item, filled)
+	local frame = FGUI:GetChild(item, "frame")
+	local btn_add = FGUI:GetChild(item, "btn_add")
+	FGUI:setVisible(frame, filled)
+	FGUI:setVisible(btn_add, not filled)
+end
+
+function PCMentorShipPanel:Onbtn_applylist()
+	FGUI:Open("MentorShip_pc", "PCMyShipApplyLists","PCMentorShipPanel")
+end
+function PCMentorShipPanel:setData(data)
+	if self._ui then
+		--我的师傅
+		self._mentorInfo = data.myMaster or nil
+		--我的师徒
+		self._apprenticeList = data.apprentice or {}
+		self.myUserId = data.myUserId
+		--我和我的徒弟的解除关系
+		self.applyRemoveMyAppliction = data.applyRemoveMyAppliction
+		--我和师傅的解除关系发起人
+		self.applyRemoveMyMasterById = data.applyRemoveMyMasterById
+		--我和师傅的解除关系时间
+		self.applyRemoveMyMaster = data.applyRemoveMyMaster
+		self:ClearRightInfo()
+		FGUI:GList_setNumItems(self.panel_Mentor_main.list_mentor, 1)
+		FGUI:GList_setNumItems(self.panel_Mentor_main.list_apprentice, 3)
+	end
+end
+
+function PCMentorShipPanel:resetData(data)
+	self.rightInfo = data.taskProgressList or {}
+	if self.selectShowUserID and tonumber(self.selectShowUserID) == tonumber(data.targetUserID) and data.targetUserID then
+		self.applyRemoveMyMaster = data.applyRemoveMyMaster
+		self.applyRemoveMyMasterById = data.applyRemoveMyMasterById
+		self.applyRemoveMyAppliction = data.applyRemoveMyAppliction or {}
+		SL:RequestLookPlayer(tonumber(self.selectShowUserID),nil,666)
+		self:setRightInfo()
+	end
+end
+
+function PCMentorShipPanel:RenderMentorSlot(idx, item)
+	local data = self._mentorInfo
+	local vatar = FGUI:GetChild(item, "avator")
+	local icon_job = FGUI:GetChild(item, "icon_job")
+	local text_name = FGUI:GetChild(item, "text_name")
+	local text_lv = FGUI:GetChild(item, "text_level")
+	local text_st = FGUI:GetChild(item, "text_state")
+	local btn_add = FGUI:GetChild(item, "btn_add")
+	local btn_info = FGUI:GetChild(item, "btn_info")
+	if data then
+		FGUI:GTextField_setText(text_name, data.UserName or "--")
+		FGUI:GTextField_setText(text_lv, "Lv." .. tostring(data.Level or 1))
+		local online = (data.IsOnline ~= nil) and data.IsOnline or data.online
+		FGUI:GTextField_setText(text_st, online and "在线" or "离线")
+		local targetID = data.UserID
+		if icon_job then
+			FGUI:GLoader_setUrl(icon_job, FGUIFunction:GetJobUrl(data.Job))
+		end
+		if vatar then
+			local AVATOR_DATA = {}
+			if FGUIFunction.ClearCommonPlayerFrame then
+				FGUIFunction:ClearCommonPlayerFrame(vatar)
+			end
+			AVATOR_DATA.AvatarID = data.AvatarID
+			AVATOR_DATA.Job = data.Job
+			AVATOR_DATA.Sex = data.Sex
+			AVATOR_DATA.FrameID = data.PhotoframeID
+			FGUIFunction:SetCommonPlayerFrame(vatar, AVATOR_DATA)
+		end
+		SetSlotFilled(item, true)
+		if btn_info then
+			FGUI:setOnClickEvent(btn_info, function()
+				local dockEnum = (SL and SL.GetValue and SL:GetValue("DOCKTYPE_NENUM")) or {}
+				FGUIFunction:OpenFuncDockTips({
+					targetId = tonumber(targetID),
+					AvatarID = data.AvatarID,
+					Job = data.Job,
+					Sex = data.Sex,
+					targetName = data.UserName,
+					Level = data.Level,
+					GuildName = data.GuildName,
+					TipsType = isTeamMember and SL:GetValue("DOCKTYPE_NENUM").Func_Team or SL:GetValue("DOCKTYPE_NENUM").Func_Near_Player,
+					FrameID = data.PhotoframeID
+				})
+			end)
+		end
+		FGUI:setOnClickEvent(item, function()
+			if data then
+				self.selectWhich  = idx
+				self.rightInfoType =  1
+				self:selectedItem(item)
+				self.selectShowUserID = tonumber(targetID)
+				ssrMessage:sendmsgEx("MentorShip", "getApprenticeInfo",{UserID = targetID ,fromPanel = 'PCMentorShipPanel'})
+			end
+		end)
+	else
+		FGUI:GTextField_setText(text_name, "")
+		FGUI:GTextField_setText(text_lv, "")
+		FGUI:GTextField_setText(text_st, "")
+		if icon_job then
+			FGUI:GLoader_setUrl(icon_job, "")
+		end
+		if vatar and FGUIFunction.ClearCommonPlayerFrame then
+			FGUIFunction:ClearCommonPlayerFrame(vatar)
+		end
+		SetSlotFilled(item, false)
+		if btn_add then
+			FGUI:setOnClickEvent(btn_add, handler(self, self.OnClickFindMentor))
+		end
+	end
+end
+function PCMentorShipPanel:OnClickFindMentor()
+	--判断当前是否满足
+	local nowzs = SL:GetValue("RELEVEL")
+	local nowlv = SL:GetValue("LEVEL")
+	if tonumber(MasterApprenticeShip["min_apply_master_zs"].VALUE) <= nowzs and tonumber(MasterApprenticeShip["min_apply_master_lv"].VALUE) <= nowlv then
+		FGUI:Open("MentorShip_pc", "PCFindMentorPanel")
+	else
+		SL:ShowSystemTips("拜师条件不满足，无法拜师")
+	end
+end
+function PCMentorShipPanel:OnClickFindApprentice()
+	--判断当前是否满足
+	local nowzs = SL:GetValue("RELEVEL")
+	local nowlv = SL:GetValue("LEVEL")
+	if tonumber(MasterApprenticeShip["min_apply_apparenice_zs"].VALUE) <= nowzs and tonumber(MasterApprenticeShip["min_apply_apparenice_lv"].VALUE) <= nowlv then
+		FGUI:Open("MentorShip_pc", "PCFindApprenticePanel")
+	else
+		SL:ShowSystemTips("收徒条件不满足，无法收徒")
+	end
+end
+
+function PCMentorShipPanel:ClearRightInfo()
+	self.rightInfo = nil
+	self.rightInfoType = 0
+	self.selectWhich = nil
+	self.selectShowUserID = nil
+	FGUI:RemoveChildren(self.panel_Mentor_main.list_mentor, 0, -1, true)
+	FGUI:RemoveChildren(self.panel_Mentor_main.list_apprentice, 0, -1, true)
+	FGUI:Controller_setSelectedIndex(self.showController,0)
+end
+
+function PCMentorShipPanel:selectedItem(item)
+	 local itemList = FGUI:GetChildren(self.panel_Mentor_main.list_mentor)
+	 if #itemList > 0 then
+		for i = 1, #itemList do
+			local controller = FGUI:getController(itemList[i], "isSelect")
+			FGUI:Controller_setSelectedIndex(controller, 0)
+		end
+	end
+	local itemList2 = FGUI:GetChildren(self.panel_Mentor_main.list_apprentice)
+	if #itemList2 > 0 then
+		for i = 1, #itemList2 do
+			local controller = FGUI:getController(itemList2[i], "isSelect")
+			FGUI:Controller_setSelectedIndex(controller, 0)
+		end
+	end
+	local selectcontroller = FGUI:getController(item, "isSelect")
+	FGUI:Controller_setSelectedIndex(selectcontroller, 1)
+end
+
+function PCMentorShipPanel:baseSelectedItem()
+	 local itemList = FGUI:GetChildren(self.panel_Mentor_main.list_mentor)
+	 if #itemList > 0 then
+		for i = 1, #itemList do
+			local controller = FGUI:getController(itemList[i], "isSelect")
+			FGUI:Controller_setSelectedIndex(controller, 0)
+		end
+	end
+	local itemList2 = FGUI:GetChildren(self.panel_Mentor_main.list_apprentice)
+	if #itemList2 > 0 then
+		for i = 1, #itemList2 do
+			local controller = FGUI:getController(itemList2[i], "isSelect")
+			FGUI:Controller_setSelectedIndex(controller, 0)
+		end
+	end
+	if self._mentorInfo then
+		local selectcontroller = FGUI:getController(itemList[1], "isSelect")
+		FGUI:Controller_setSelectedIndex(selectcontroller, 1)
+	elseif #self._apprenticeList > 0 then
+		local selectcontroller = FGUI:getController(itemList2[1], "isSelect")
+		FGUI:Controller_setSelectedIndex(selectcontroller, 1)
+	end
+end
+
+function PCMentorShipPanel:RenderApprenticeSlot(idx, item)
+	local data = self._apprenticeList[idx + 1]
+	local vatar = FGUI:GetChild(item, "avator")
+	local icon_job = FGUI:GetChild(item, "icon_job")
+	local text_name = FGUI:GetChild(item, "text_name")
+	local text_lv = FGUI:GetChild(item, "text_level")
+	local text_st = FGUI:GetChild(item, "text_state")
+	local btn_add = FGUI:GetChild(item, "btn_add")
+	local btn_info = FGUI:GetChild(item, "btn_info")
+	if data then
+		FGUI:GTextField_setText(text_name, data.UserName or "--")
+		FGUI:GTextField_setText(text_lv, "Lv." .. tostring(data.Level or 1))
+		local online = (data.IsOnline ~= nil) and data.IsOnline or data.online
+		FGUI:GTextField_setText(text_st, online and "在线" or "离线")
+		local targetID = data.UserID
+		if icon_job then
+			FGUI:GLoader_setUrl(icon_job, FGUIFunction:GetJobUrl(data.Job))
+		end
+		if vatar then
+			local AVATOR_DATA = {}
+			if FGUIFunction.ClearCommonPlayerFrame then
+				FGUIFunction:ClearCommonPlayerFrame(vatar)
+			end
+			AVATOR_DATA.AvatarID = data.AvatarID
+			AVATOR_DATA.Job = data.Job
+			AVATOR_DATA.Sex = data.Sex
+			AVATOR_DATA.FrameID = data.PhotoframeID
+			FGUIFunction:SetCommonPlayerFrame(vatar, AVATOR_DATA)
+		end
+		SetSlotFilled(item, true)
+		if btn_info then
+			FGUI:setOnClickEvent(btn_info, function()
+				local dockEnum = (SL and SL.GetValue and SL:GetValue("DOCKTYPE_NENUM")) or {}
+				FGUIFunction:OpenFuncDockTips({
+					targetId = tonumber(targetID),
+					AvatarID = data.AvatarID,
+					Job = data.Job,
+					Sex = data.Sex,
+					targetName = data.UserName,
+					Level = data.Level,
+					GuildName = data.GuildName,
+					TipsType = isTeamMember and SL:GetValue("DOCKTYPE_NENUM").Func_Team or SL:GetValue("DOCKTYPE_NENUM").Func_Near_Player,
+					FrameID = data.PhotoframeID
+				})
+			end)
+		end
+		FGUI:setOnClickEvent(item, function()
+			if data then
+				self.selectWhich  = idx+1
+				self.rightInfoType =  2
+				self:selectedItem(item)
+				self.selectShowUserID = tonumber(targetID)
+				ssrMessage:sendmsgEx("MentorShip", "getApprenticeInfo",{UserID = targetID ,fromPanel = 'PCMentorShipPanel'})
+			end
+		end)
+	else
+		FGUI:GTextField_setText(text_name, "")
+		FGUI:GTextField_setText(text_lv, "")
+		FGUI:GTextField_setText(text_st, "")
+		if icon_job then
+			FGUI:GLoader_setUrl(icon_job, "")
+		end
+		if vatar and FGUIFunction.ClearCommonPlayerFrame then
+			FGUIFunction:ClearCommonPlayerFrame(vatar)
+		end
+		SetSlotFilled(item, false)
+		if btn_add then
+			FGUI:setOnClickEvent(btn_add, handler(self, self.OnClickFindApprentice))
+		end
+	end
+end
+
+function PCMentorShipPanel:setRightInfo()
+	--是否有师傅或者徒弟
+	FGUI:Controller_setSelectedIndex(self.showController,1)
+	FGUI:Controller_setSelectedIndex(self.rightController, self.rightInfoType == 1  and 0 or 1)
+	SL:RequestLookPlayer(tonumber(self.selectShowUserID),true,666)
+	if self.rightInfoType == 1 then
+			--有师傅 我是徒弟
+			-- self.rightInfo = self._mentorInfo
+			if self.applyRemoveMyMaster and self.applyRemoveMyMasterById then
+				--解除关系倒计时
+				local breakData = {
+					masterUserId = self.selectShowUserID,
+					applictionUserId = self.myUserId,
+					byUserId = self.applyRemoveMyMasterById,
+					date = self.applyRemoveMyMaster
+				}
+				self:showTimeOut(breakData)
+			else
+				self:showTimeOut()
+			end
+			local giveSkillList = self.rightInfo.skillList	
+			FGUI:GList_itemRenderer(self.panel_Mentor_main.getSkill, function(idx,item)
+				local thisSkillInfo = nil
+				for i,v in pairs(giveSkillList) do
+					if idx+1 == tonumber(i) then
+						thisSkillInfo = v
+					end
+				end
+				if thisSkillInfo then
+					--配了技能
+					local icon = FGUI:GetChild(item,"icon")
+					local name = FGUI:GetChild(item,"title")
+					local skillName = SL:GetValue("SKILL_NAME_BY_ID", thisSkillInfo.skillId)
+					FGUI:GTextField_setText(name, skillName)
+					local path = SL:GetValue("SKILL_SQUARE_ICON_PATH_BY_ID", thisSkillInfo.skillId)
+					FGUI:GLoader_setUrl(icon, path, nil, true)
+				end
+			end)
+			local skillNum = 1
+			if self.rightInfo.progressLv == 1 then
+				skillNum = 3 
+			elseif self.rightInfo.progressLv <= 3 then
+				skillNum = 2 
+			end
+			FGUI:GList_setNumItems(self.panel_Mentor_main.getSkill, skillNum)
+			FGUI:GTextField_setText(self.panel_Mentor_main.gxdlv, self.rightInfo.progressLv)
+			FGUI:GProgressBar_setValue(self.panel_Mentor_main.gxdjdt, self.rightInfo.progressPer)
+			local text = FGUI:GetChild(self.panel_Mentor_main.gxdjdt,"text")
+			FGUI:GTextField_setText(text, self.rightInfo.progressPer)
+	else
+		if self.selectWhich then
+			--有徒弟 我是师傅
+			-- self.rightInfo = self._apprenticeList[self.selectWhich]
+			if self.applyRemoveMyAppliction[""..self.selectShowUserID] then
+				--解除关系倒计时
+				local breakData = {
+					masterUserId = self.myUserId,
+					applictionUserId = self.selectShowUserID,
+					byUserId = self.applyRemoveMyAppliction[""..self.selectShowUserID].byUserId,
+					date = self.applyRemoveMyAppliction[""..self.selectShowUserID].date
+				}
+				self:showTimeOut(breakData)
+			else
+				self:showTimeOut()
+			end
+			self:setMySkillList()
+			local giveSkillList = self.rightInfo.skillList	
+			FGUI:GList_itemRenderer(self.panel_Mentor_main.giveSkillList, function(idx,item)
+				local thisSkillInfo = nil
+				local icon = FGUI:GetChild(item,"icon")
+				local name = FGUI:GetChild(item,"title")
+				FGUI:GLoader_setUrl(icon, "", nil, true)
+				FGUI:GTextField_setText(name, "")
+				for i,v in pairs(giveSkillList) do
+					if idx+1 == tonumber(i) then
+						thisSkillInfo = v
+					end
+				end
+				--已经传过的技能不能重新传
+				if thisSkillInfo then
+					--配了技能
+					local skillName = SL:GetValue("SKILL_NAME_BY_ID", thisSkillInfo.skillId)
+					FGUI:GTextField_setText(name, skillName)
+					local path = SL:GetValue("SKILL_SQUARE_ICON_PATH_BY_ID", thisSkillInfo.skillId)
+					FGUI:GLoader_setUrl(icon, path, nil, true)
+				else
+					FGUI:setOnClickEvent(item, function()
+						self.setSkillIndex = idx + 1
+						if self.rightInfo.skillList[""..self.setSkillIndex] then
+						else
+							FGUI:setVisible(self.panel_Mentor_main.setSkillView,true)
+						end
+					end)
+				end
+			end)
+			local skillNum = 1
+			if self.rightInfo.progressLv == 1 then
+				skillNum = 3 
+			elseif self.rightInfo.progressLv <= 3 then
+				skillNum = 2 
+			end
+			FGUI:GList_setNumItems(self.panel_Mentor_main.giveSkillList, skillNum)
+			FGUI:GTextField_setText(self.panel_Mentor_main.gxdlv, self.rightInfo.progressLv)
+			FGUI:GProgressBar_setValue(self.panel_Mentor_main.gxdjdt, self.rightInfo.progressPer)
+			local text = FGUI:GetChild(self.panel_Mentor_main.gxdjdt,"text")
+			FGUI:GTextField_setText(text, self.rightInfo.progressPer)
+		end
+	end
+end
+
+function PCMentorShipPanel:showTimeOut(data)
+		--师徒操作解除的
+	if data and data.date then
+		--解除关系中
+		--加个倒计时
+		if self.dsqjc then
+			SL:UnSchedule(self.dsqjc)
+		end
+		self.time = data.date
+		local function realivedjs()
+			local times =  SL:GetValue("SERVER_TIME")*1000 - self.time
+			local Second = 86400 - math.floor(times/1000)
+			local hour = math.floor(Second/3600)
+			local minutes = math.floor((Second - hour * 3600)/60)
+			if Second > 0  then
+				FGUI:GTextField_setText(self.panel_Mentor_main.timeout, "将于"..hour.."小时"..minutes.."分后解除")
+				FGUI:setVisible(self.panel_Mentor_main.timeout,true)
+				if data.byUserId == self.myUserId then
+					FGUI:setVisible(self.panel_Mentor_main.btn_cancel,true)
+					FGUI:setVisible(self.panel_Mentor_main.btn_break,false)
+				else
+					FGUI:setVisible(self.panel_Mentor_main.btn_break,true)
+					FGUI:setVisible(self.panel_Mentor_main.btn_cancel,false)
+				end
+			else
+				SL:UnSchedule(self.dsqjc)
+				FGUI:setVisible(self.panel_Mentor_main.btn_break,true)
+				FGUI:setVisible(self.panel_Mentor_main.btn_cancel,false)
+				FGUI:setVisible(self.panel_Mentor_main.timeout,false)
+			end
+		end
+		self.dsqjc = SL:Schedule(realivedjs,1)
+	else
+		if self.dsqjc then
+			SL:UnSchedule(self.dsqjc)
+			self.dsqjc = nil
+		end
+		FGUI:setVisible(self.panel_Mentor_main.btn_break,true)
+		FGUI:setVisible(self.panel_Mentor_main.btn_cancel,false)
+		FGUI:setVisible(self.panel_Mentor_main.timeout,false)
+	end
+end
+
+function PCMentorShipPanel:setMySkillList()
+	local myjob = SL:GetValue("JOB")
+	local myGoodEvil = SL:GetValue("GOODEVILID")
+	local myAllSkillList = SL:GetValue("SKILL_WUGONG_TYPE_BY_GOODEVIL", myjob, 1, myGoodEvil)
+	local zsLevel = self._apprenticeList[self.selectWhich].zsLevel
+	local skillList = myAllSkillList[zsLevel+1]
+	self.skillList = {}
+	for i,v in pairs(skillList) do
+		local isLearned = SL:GetValue("SKILL_IS_LEARNED", v.SkillID)
+		if isLearned then
+			local skill = SL:GetValue("SKILL_DATA_BY_ID", v.SkillID)
+			local isGive = true
+			for e,r in pairs(self.rightInfo.skillList) do
+				if r.skillId == v.SkillID then
+					isGive = false
+				end
+			end
+			if isGive then
+				table.insert(self.skillList,skill)
+			end
+		end
+	end	
+	self.list_skill= FGUI:GetChild(self.panel_Mentor_main.setSkillView,"list_skill")
+	local closeSkill = FGUI:GetChild(self.panel_Mentor_main.setSkillView,"close_skill")
+	FGUI:setOnClickEvent(closeSkill, function()
+		FGUI:setVisible(self.panel_Mentor_main.setSkillView,false)
+	end)
+	FGUI:GList_itemRenderer(self.list_skill, function (idx,item)
+		local skillInfo = self.skillList[idx+1]
+		if skillInfo then
+			local icon = FGUI:GetChild(item,"skill_icon")
+			local name = FGUI:GetChild(item,"text_name")
+			local skillName = SL:GetValue("SKILL_NAME_BY_ID", skillInfo.SkillId)
+			FGUI:GTextField_setText(name, skillName)
+			local path = SL:GetValue("SKILL_SQUARE_ICON_PATH_BY_ID", skillInfo.SkillId)
+			FGUI:GLoader_setUrl(icon, path, nil, true)
+			FGUI:setOnClickEvent(item, function()
+				self:setTip(skillInfo)
+			end)
+		end
+	end)
+	FGUI:GList_setNumItems(self.list_skill, #self.skillList)
+end
+function PCMentorShipPanel:setTip(skillInfo)
+	local tips = FGUI:GetChild(self.panel_Mentor_main.setSkillView,"skillTip")
+	local SkillID = skillInfo.SkillId
+	local SkillLevel = skillInfo.Level
+	if not SkillID and SkillLevel then 
+        return
+    end 
+    local skillConfig = SL:GetValue("SKILL_UPGRADE_CONFIG_BY_ID_LEVEL", SkillID, SkillLevel)
+    -- icon 
+    local path = SL:GetValue("SKILL_SQUARE_ICON_PATH_BY_ID", SkillID)
+	local skillIcon = FGUI:GetChild(tips,"skill_icon")
+    FGUI:GLoader_setUrl(skillIcon, path, nil, true) 
+    -- name
+	local textName = FGUI:GetChild(tips,"text_name")
+    local name = SL:GetValue("SKILL_UP_NAME_BY_ID", SkillID, SkillLevel)
+    FGUI:GTextField_setText(textName, name)
+    -- condition 
+	local condition = FGUI:GetChild(tips,"text_condition")
+    local sTips = SL:GetValue("CONDITION_TIPS", skillConfig.ConditionId)
+    FGUI:GRichTextField_setText(condition, sTips)
+	local list_cost = FGUI:GetChild(tips,"list_cost")
+    -- cost
+    if skillConfig.Cost then 
+		local _costList = {}
+        local sp = string.split(skillConfig.Cost, "|")
+        for i = 1, #sp do 
+            local data = {}
+            local sp2 = string.split(sp[i], "#")
+            data.id = tonumber(sp2[1])
+            data.count = tonumber(sp2[2])
+            table.insert(_costList, data)
+        end 
+        FGUI:GList_itemRenderer(list_cost, function(idx, item)
+            local index = idx + 1
+            local data = _costList[index]
+            if not data then 
+                return 
+            end  
+
+            local text_cost = FGUI:GetChild(item, "text_cost")
+            local itemName = SL:GetValue("ITEM_NAME", data.id)
+            local myCount = SL:GetValue("ITEM_COUNT", data.id)
+            local needCount = data.count   
+            local color = myCount >= needCount and "#00FF00" or "#FF0000"
+            FGUI:GTextField_setText(text_cost, string.format(GET_STRING(60012007), itemName, color, needCount))
+        end)
+        FGUI:GList_setNumItems(list_cost, #_costList)
+    end
+    -- weili
+	local text_weili = FGUI:GetChild(tips,"text_weili") 
+    FGUI:GTextField_setText(text_weili, string.format(GET_STRING(60012004), skillConfig.Power or 0))
+    -- att   
+    local skillcost = skillConfig.SkillCost
+    if skillcost then 
+        if tonumber(skillcost[1]) == 0 then 
+            local attData = SL:GetValue("ATTR_CONFIG", tonumber(skillcost[2]))
+            if attData then 
+				local text_neili = FGUI:GetChild(tips,"text_neili")
+                FGUI:GTextField_setText(text_neili, string.format(GET_STRING(60012005), attData.Name, tonumber(skillcost[3])))
+            end 
+        end 
+    end
+    -- cd
+    local skillCfg = SL:GetValue("SKILL_CONFIG_BY_SKILL_ID", SkillID)
+    if skillCfg then 
+		local text_cd = FGUI:GetChild(tips,"text_cd") 
+        FGUI:GTextField_setText(text_cd, string.format(GET_STRING(60012006), skillCfg.CD * 0.001 or 0))
+    end
+	FGUI:setVisible(tips,true)
+	local mask = FGUI:GetChild(tips,"mask")
+	FGUI:setOnClickEvent(mask, function()
+		FGUI:setVisible(tips,false)
+	end)
+	local pzbtn = FGUI:GetChild(tips,"btn_pz")
+	FGUI:setOnClickEvent(pzbtn, function()
+		--选择了技能，给徒弟加技能
+		skillInfo.UserId = self.selectShowUserID
+		skillInfo.setSkillIndex = self.setSkillIndex
+		ssrMessage:sendmsgEx("MentorShip", "addSkillToApplication",skillInfo)
+		FGUI:setVisible(tips,false)
+		FGUI:setVisible(self.panel_Mentor_main.setSkillView,false)
+	end)
+end
+
+function PCMentorShipPanel:RefreshView()
+	self.showAttrList = {}
+	local data = SL:GetValue("L.M.PLAYER_DATA")
+    if not data or not next(data) then
+        return
+    end
+	for k,v in pairs(data.Abil) do
+        local cfg = SL:GetValue("ATTR_CONFIG",v.id)
+        if cfg then
+            if v.id ~= SLDefine.ATTRIBUTE.HP and v.id ~= SLDefine.ATTRIBUTE.MP
+                and v.id ~= SLDefine.ATTRIBUTE.LEVEL and v.id ~= SLDefine.ATTRIBUTE.EXP
+                and v.id ~= SLDefine.ATTRIBUTE.ANGER and cfg.Isshow == 1 and cfg.Attribute == 0 then
+				local data = v
+				if not cfg.Name then
+					SL:PrintEx("[ERROR] attscore["..v.id.."]没有属性名字")
+				end
+				data.Name = cfg.Name or GET_STRING(30000054)
+				data.Sort = cfg.Sort
+				data.Desc = cfg.Desc
+				data.ShowValue = data.maxValue
+				if cfg.Type == 1 then
+					data.ShowValue = data.maxValue * 0.01 .. "%"
+				elseif cfg.Type == 0 then
+				else
+					SL:PrintEx("未知属性ID = "..v.id.."属性Type" .. cfg.Type)
+				end
+				table.insert(self.showAttrList,data)
+			end
+        end
+    end
+	table.sort(self.showAttrList,function(a,b)
+        if a.Sort and b.Sort then
+            return a.Sort < b.Sort
+        end
+    end)
+    local itemHeight = 32
+    local lines = math.ceil(#self.showAttrList/1)
+    FGUI:GList_setLineCount(self.panel_Mentor_main.attrList, lines)
+    FGUI:GList_itemRenderer(self.panel_Mentor_main.attrList,handler(self,self.AttrItemRender))
+    FGUI:GList_setNumItems(self.panel_Mentor_main.attrList, #self.showAttrList)
+	--徒弟模型
+	self:ClearModel()
+	self._model = FGUI:UIModel_Bind(self.panel_Mentor_main.model)
+	FGUI:UIModel_setObjectEulerAngles(self._model, nil, 0, 0, 0)
+
+    local bodyId = nil
+    local weaponId = nil
+    local helmetId = nil
+	local faceId = nil
+    local lookSex = SL:GetValue("L.M.SEX")
+    local lookJob = SL:GetValue("L.M.JOB")
+    local classConfig = SL:GetValue("ROLE_CLASS_CONFIG", lookJob)
+    if classConfig then 
+		faceId = FGUIFunction:GetFaceIDBySex(lookSex,classConfig)
+    end 
+    
+    local modelData = SL:GetValue("L.M.PLAYER_MODEL")
+    if modelData then 
+		local extData = {}
+		extData.sex = lookSex
+		extData.job = lookJob
+		extData.bodyId = modelData.bodyId == 0 and bodyId or modelData.bodyId
+		extData.helmetId = modelData.headId == 0 and helmetId or modelData.headId
+        extData.weaponId = modelData.rWeapon == 0 and weaponId or modelData.rWeapon
+        extData.wingId = modelData.wingId or 0
+		extData.faceId = faceId
+        self._modelIndex = FGUI:UIModel_addCharacterModel(self._model, extData, Vector3.New(0,0,0))
+    end
+    FGUI:UIModel_setModelCallback(self._model, function(index)
+        FGUI:UIModel_playAnimation(self._model, index, "Idle", nil, 0)
+    end)
+end
+function PCMentorShipPanel:ClearModel()
+    if self._model then
+        FGUI:UIModel_Unbind(self._model)
+    end
+end
+function PCMentorShipPanel:AttrItemRender(idx, item)
+    local attrData = self.showAttrList[idx+1]
+    self:SetValueInText(item,attrData.Name,attrData.ShowValue,attrData.Desc)
+end
+
+function PCMentorShipPanel:SetValueInText(component,attrName,attValue,showStr)
+    local mask = FGUI:GetChild(component,"mask")
+    local attrNameComp = FGUI:GetChild(component,"text_name_attr")
+    local textScroll = FGUI:GetChild(component,"text_value_attr")
+    FGUI:GTextField_setText(attrNameComp,attrName)
+    FGUI:GTextField_setText(textScroll,attValue)
+    if not string.isNullOrEmpty(showStr) and mask then
+        FGUI:setOnClickEvent(mask,function(eventData)
+            FGUIFunction:OpenAttrTips(showStr,mask)
+        end)
+    end
+end
+
+function PCMentorShipPanel:postResuilt(data)
+    self[data.method](self,data.eventData)
+end
+
+function PCMentorShipPanel:RegisterEvent()
+	SL:RegisterLUAEvent('PCMentorShipPanel', "PCMentorShipPanel", handler(self, self.postResuilt))
+    SL:RegisterLUAEvent(LUA_EVENT_RESPONSE_LOOK_PLAYER_INFO, "PCMentorShipPanel", handler(self, self.RefreshView))   
+end
+
+function PCMentorShipPanel:RemoveEvent()
+	SL:UnRegisterLUAEvent('PCMentorShipPanel', "PCMentorShipPanel")
+    SL:UnRegisterLUAEvent(LUA_EVENT_RESPONSE_LOOK_PLAYER_INFO, "PCMentorShipPanel")
+end
+return PCMentorShipPanel

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="gbna73ea">
+  <resources>
+    <component id="k6fw0" name="TaskPanel.xml" path="/" exported="true"/>
+    <component id="k6fw3" name="MissionItem.xml" path="/Components/" exported="true"/>
+    <image id="k6fw4" name="main_assist_mission_bg_9.png" path="/Images/" scale="9grid" scale9grid="3,3,1,0" duplicatePadding="true"/>
+    <component id="n0cs5" name="itemRoot.xml" path="/Components/"/>
+    <component id="fp1w6" name="greenBtn.xml" path="/Components/"/>
+    <image id="fp1w7" name="mail_frame3.png" path="/Images/" scale="9grid" scale9grid="140,17,280,34"/>
+    <image id="fp1w8" name="mail_line.png" path="/Images/"/>
+    <component id="fp1w9" name="btn_first_green.xml" path="/Components/"/>
+    <image id="fp1wb" name="main_assist_unselect_btn_9.png" path="/Images/" scale="9grid" scale9grid="8,9,4,5" duplicatePadding="true"/>
+    <image id="fp1wc" name="main_assist_select_btn_9.png" path="/Images/" scale="9grid" scale9grid="8,9,4,6" duplicatePadding="true"/>
+    <image id="fp1we" name="展开底2.png" path="/Images/"/>
+    <image id="fp1wf" name="一级按钮常态.png" path="/Images/"/>
+    <image id="fp1wg" name="一级按钮选中.png" path="/Images/"/>
+    <image id="fp1wh" name="item_mail2_9.png" path="/Images/"/>
+    <image id="fp1wi" name="item_mail1_9.png" path="/Images/"/>
+    <image id="qrbxj" name="0+.png" path="/Images/"/>
+    <image id="qrbxk" name="01.png" path="/Images/"/>
+    <image id="qrbxl" name="02.png" path="/Images/"/>
+    <image id="qrbxm" name="03.png" path="/Images/"/>
+    <image id="qrbxn" name="04.png" path="/Images/"/>
+    <image id="qrbxo" name="05.png" path="/Images/"/>
+    <image id="qrbxp" name="06.png" path="/Images/"/>
+    <image id="qrbxq" name="07.png" path="/Images/"/>
+    <image id="mnvyr" name="icon_task.png" path="/Images/"/>
+    <component id="mnvyt" name="MissionItem2.xml" path="/Components/" exported="true"/>
+    <component id="qz6qv" name="closebtn_yuan.xml" path="/Components/"/>
+    <component id="qz6qx" name="infoScro.xml" path="/Components/"/>
+    <image id="jyoby" name="RW.png" path="/Images/" exported="true"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

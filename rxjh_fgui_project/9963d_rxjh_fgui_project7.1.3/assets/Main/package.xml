@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="zj419n3d" hasFavorites="true">
+  <resources>
+    <image id="kxj1v3l" name="main_auto_cancel.png" path="/Images/Right/"/>
+    <image id="kxj1v3m" name="main_img_wifi.png" path="/Images/Bottom/"/>
+    <image id="kxj1v3o" name="main_img_battery.png" path="/Images/Bottom/"/>
+    <image id="kxj1v3q" name="main_exp_Bg.png" path="/Images/Bottom/" scale="9grid" scale9grid="7,0,3,17"/>
+    <image id="kxj1v3v" name="main_btn_stall.png" path="/Images/Func/"/>
+    <image id="kxj1v3x" name="main_btn_mail.png" path="/Images/Func/"/>
+    <image id="kxj1v3y" name="main_btn_horse.png" path="/Images/Bottom/"/>
+    <image id="kxj1v3z" name="main_btn_friend.png" path="/Images/Func/"/>
+    <image id="kxj1v40" name="main_btn_forge.png" path="/Images/Func/"/>
+    <image id="kxj1v42" name="main_btn_bag.png" path="/Images/Func/"/>
+    <image id="kxj1v43" name="main_btn_auto.png" path="/Images/Right/"/>
+    <component id="u6gnv4g" name="MainJoystick.xml" path="/" exported="true"/>
+    <component id="u6gnv4h" name="Main预览.xml" path="/"/>
+    <image id="u6gnv4i" name="main_roker.png" path="/Images/Joystick/"/>
+    <image id="u6gnv4j" name="main_roker_bg.png" path="/Images/Joystick/"/>
+    <component id="mxa7v4k" name="MainPlayer.xml" path="/" exported="true"/>
+    <component id="mxa7v4l" name="MainBottom.xml" path="/" exported="true"/>
+    <image id="mxa7v4n" name="main_player_lv_bg.png" path="/Images/Player/"/>
+    <component id="mxa7v55" name="LabChat.xml" path="/Components/Bottom/"/>
+    <image id="mxa7v5l" name="main_player_mode_arrow.png" path="/Images/Player/"/>
+    <component id="o6ikv5u" name="MainAssist.xml" path="/" exported="true"/>
+    <image id="o6ikv5v" name="main_assist_arrow.png" path="/Images/Assist/"/>
+    <component id="o3hvv5y" name="AssistButton1.xml" path="/Components/Assist/"/>
+    <component id="o3hvv5z" name="MissionItem.xml" path="/Components/Assist/"/>
+    <image id="o3hvv62" name="main_team_member_bg.png" path="/Images/Assist/" scale="9grid" scale9grid="100,13,92,28" duplicatePadding="true"/>
+    <image id="o3hvv63" name="main_team_member_hp.png" path="/Images/Assist/" scale="9grid" scale9grid="1,2,1,4" duplicatePadding="true"/>
+    <image id="o3hvv64" name="main_team_member_hp_bg.png" path="/Images/Assist/" scale="9grid" scale9grid="3,3,1,6" duplicatePadding="true"/>
+    <image id="o3hvv65" name="main_team_member_mp.png" path="/Images/Assist/" scale="9grid" scale9grid="1,1,1,2" duplicatePadding="true"/>
+    <component id="o3hvv67" name="MemberItem.xml" path="/Components/Assist/"/>
+    <component id="ke93v6b" name="MainRight.xml" path="/" exported="true"/>
+    <component id="ke93v6c" name="MainMiniMap.xml" path="/" exported="true"/>
+    <image id="ke93v6d" name="main_minimap_bg.png" path="/Images/MiniMap/" scale9grid="20,47,40,13"/>
+    <image id="ke93v6e" name="main_minimap_branch.png" path="/Images/MiniMap/"/>
+    <image id="ke93v6g" name="main_minimap_rank.png" path="/Images/MiniMap/"/>
+    <image id="ke93v6h" name="main_minimap_setting.png" path="/Images/MiniMap/"/>
+    <component id="ke93v6l" name="MiniMapButton.xml" path="/Components/MiniMap/"/>
+    <component id="ke93v6m" name="MiniMapMap.xml" path="/Components/MiniMap/"/>
+    <image id="ke93v6p" name="point_link.png" path="/Images/MiniMap/"/>
+    <image id="ke93v6q" name="point_monster.png" path="/Images/MiniMap/"/>
+    <image id="ke93v6r" name="point_green.png" path="/Images/MiniMap/" exported="true"/>
+    <image id="wuexv6x" name="main_func_change.png" path="/Images/Func/"/>
+    <image id="wuexv6y" name="main_btn_fashion.png" path="/Images/Func/"/>
+    <image id="wuexv6z" name="main_btn_FuBen.png" path="/Images/Func/"/>
+    <image id="wuexv70" name="main_btn_guild.png" path="/Images/Func/"/>
+    <image id="wuexv71" name="main_btn_HuTi.png" path="/Images/Func/"/>
+    <image id="wuexv72" name="main_btn_pet.png" path="/Images/Func/"/>
+    <image id="wuexv73" name="main_btn_QiangHua.png" path="/Images/Func/"/>
+    <image id="wuexv74" name="main_btn_WuGong.png" path="/Images/Func/"/>
+    <image id="wuexv75" name="main_btn_WuXun.png" path="/Images/Func/"/>
+    <image id="wuexv76" name="main_btn_transfer.png" path="/Images/Func/"/>
+    <image id="wuexv77" name="main_btn_ZhuanZhi.png" path="/Images/Func/"/>
+    <component id="wuexv78" name="ButtonFunc.xml" path="/Components/"/>
+    <component id="wuexv79" name="MiniMapPoint.xml" path="/Components/MiniMap/" exported="true"/>
+    <component id="yd58v7c" name="ButtonSkill.xml" path="/Components/Skill/"/>
+    <image id="yd58v7k" name="main_target_close.png" path="/Images/Target/"/>
+    <component id="brvzv7o" name="ButtonAuto.xml" path="/Components/Bottom/"/>
+    <image id="brvzv7p" name="main_auto_start.png" path="/Images/Right/"/>
+    <image id="brvzv7s" name="main_state_auto_move.png" path="/Images/Bottom/"/>
+    <image id="brvzv7u" name="bubble_bag.png" path="/Images/Bottom/Bubble/"/>
+    <image id="brvzv7v" name="bubble_chat.png" path="/Images/Bottom/Bubble/"/>
+    <image id="brvzv7w" name="bubble_mail.png" path="/Images/Bottom/Bubble/"/>
+    <component id="brvzv7x" name="ButtonBubbleTip.xml" path="/Components/Bottom/"/>
+    <image id="k5e7v8m" name="main_assist_mission_bg_9.png" path="/Images/Assist/" scale="9grid" scale9grid="3,3,1,0" duplicatePadding="true"/>
+    <image id="k5e7v8r" name="main_assist_select_btn_9.png" path="/Images/Assist/" scale="9grid" scale9grid="8,9,4,6" duplicatePadding="true"/>
+    <image id="k5e7v8s" name="main_assist_team_btn_9.png" path="/Images/Assist/" scale="9grid" scale9grid="7,8,2,37"/>
+    <image id="k5e7v8t" name="main_assist_unselect_btn_9.png" path="/Images/Assist/" scale="9grid" scale9grid="8,9,4,5" duplicatePadding="true"/>
+    <image id="k5e7v8u" name="main_black_bg_9.png" path="/Images/Assist/" scale="9grid" scale9grid="2,2,2,2" duplicatePadding="true"/>
+    <image id="k5e7v8w" name="main_chat_bg_9.png" path="/Images/Bottom/" scale="9grid" scale9grid="40,50,302,-2"/>
+    <image id="k5e7v8x" name="main_img_exp_9.png" path="/Images/Bottom/" scale="9grid" scale9grid="5,0,710,8" duplicatePadding="true"/>
+    <image id="k5e7v9b" name="main_find_target_select_frame.png" path="/Images/FindTarget/" scale="9grid" scale9grid="18,19,3,4" duplicatePadding="true"/>
+    <image id="k5e7v9c" name="main_find_target_bg_9.png" path="/Images/FindTarget/" scale="9grid" scale9grid="12,12,8,8"/>
+    <image id="k5e7v9d" name="main_find_target_item_bg.png" path="/Images/FindTarget/" scale="9grid" scale9grid="6,6,4,4" duplicatePadding="true"/>
+    <image id="k5e7v9e" name="main_target_bg1_9.png" path="/Images/Target/" scale="9grid" scale9grid="10,10,334,40" duplicatePadding="true"/>
+    <image id="k5e7v9h" name="main_target_hp_9.png" path="/Images/Target/" scale="9grid" scale9grid="5,0,334,20" duplicatePadding="true"/>
+    <image id="k5e7v9i" name="main_target_hp_bg_9.png" path="/Images/Target/" scale="9grid" scale9grid="5,0,334,20" duplicatePadding="true"/>
+    <image id="rv4nv9j" name="bubble_applyTeam.png" path="/Images/Bottom/Bubble/"/>
+    <image id="rv4nv9k" name="bubble_team.png" path="/Images/Bottom/Bubble/"/>
+    <image id="rv4nv9l" name="bubble_redCity.png" path="/Images/Bottom/Bubble/"/>
+    <image id="rv4nv9m" name="bubble_libao.png" path="/Images/Bottom/Bubble/"/>
+    <image id="rv4nv9n" name="bubble_InviteTeam.png" path="/Images/Bottom/Bubble/"/>
+    <image id="rv4nv9o" name="bubble_guard.png" path="/Images/Bottom/Bubble/"/>
+    <image id="rv4nv9p" name="bubble_guaji.png" path="/Images/Bottom/Bubble/"/>
+    <image id="rv4nv9q" name="bubble_vip.png" path="/Images/Bottom/Bubble/"/>
+    <image id="rv4nv9r" name="bubble_goWarAlliance.png" path="/Images/Bottom/Bubble/"/>
+    <image id="rv4nv9t" name="bubble_friends.png" path="/Images/Bottom/Bubble/"/>
+    <image id="rv4nv9u" name="bubble_expPotion.png" path="/Images/Bottom/Bubble/"/>
+    <image id="rv4nv9v" name="bubble_equipRedem.png" path="/Images/Bottom/Bubble/"/>
+    <image id="rv4nv9w" name="bubble_auto.png" path="/Images/Bottom/Bubble/"/>
+    <image id="rv4nv9x" name="bubble_auction.png" path="/Images/Bottom/Bubble/"/>
+    <image id="rv4nv9y" name="bubble_goCompose.png" path="/Images/Bottom/Bubble/"/>
+    <image id="rv4nv9z" name="bubble_wolf.png" path="/Images/Bottom/Bubble/"/>
+    <image id="w2v6va4" name="main_btn_BBG.png" path="/Images/Func/"/>
+    <component id="rd0bva5" name="MainFindTarget.xml" path="/" exported="true"/>
+    <component id="8by8va8" name="RadioButton.xml" path="/Components/FindTarget/"/>
+    <component id="8by8va9" name="ButtonTargetItem.xml" path="/Components/FindTarget/"/>
+    <component id="d1ewvaa" name="MainMission.xml" path="/" exported="true"/>
+    <component id="d1ewvab" name="MainTeam.xml" path="/" exported="true"/>
+    <image id="7zuvvac" name="actor_red.png" path="/Images/MiniMap/"/>
+    <image id="7zuvvad" name="actor_green.png" path="/Images/MiniMap/"/>
+    <image id="7zuvvae" name="actor_blue.png" path="/Images/MiniMap/"/>
+    <image id="7zuvvaf" name="point_player.png" path="/Images/MiniMap/"/>
+    <image id="7zuvvag" name="point_team.png" path="/Images/MiniMap/"/>
+    <component id="8s5ivah" name="buffIcon.xml" path="/Components/Player/" exported="true"/>
+    <component id="8s5ivai" name="item_buff_list.xml" path="/Components/Player/" exported="true"/>
+    <image id="z7bgvam" name="main_quick_add.png" path="/Images/Right/"/>
+    <image id="z7bgvan" name="main_quick_bg.png" path="/Images/Right/"/>
+    <image id="z7bgvaq" name="main_quick_tip.png" path="/Images/Right/"/>
+    <component id="r52evat" name="QuickItemCDMask.xml" path="/Components/Right/"/>
+    <component id="voypvaw" name="CheckBoxChatChannel.xml" path="/Components/Bottom/"/>
+    <image id="celmvax" name="main_npc_talk.png" path="/Images/Right/"/>
+    <component id="mfvxvb6" name="ButtonCameraMode.xml" path="/Components/Bottom/"/>
+    <image id="hybdvb8" name="main_tips.png" path="/Images/Bottom/"/>
+    <component id="n1l2vb9" name="QuickUseBox.xml" path="/Components/Right/"/>
+    <component id="n1l2vba" name="QuickUseSelect.xml" path="/Components/Right/" exported="true"/>
+    <component id="uoygvbb" name="ChatNotice.xml" path="/Components/Bottom/"/>
+    <component id="10iafvbc" name="PreLoadProgressBar.xml" path="/Components/Bottom/"/>
+    <image id="a4z7fvbd" name="actor_yellow.png" path="/Images/MiniMap/"/>
+    <image id="n0difvbe" name="main_chat_setting.png" path="/Images/Bottom/"/>
+    <component id="n0difvbf" name="MainQuickUse.xml" path="/Components/Right/"/>
+    <image id="ke93v6j" name="main_btn_target.png" path="/Images/Skill/"/>
+    <font id="ik1cfvbg" name="TimeFont.fnt" path="/Components/Bottom/" exported="true"/>
+    <image id="ik1cfvbh" name="main_time_0.png" path="/Images/Bottom/TimeFont/"/>
+    <image id="ik1cfvbi" name="main_time_1.png" path="/Images/Bottom/TimeFont/"/>
+    <image id="ik1cfvbj" name="main_time_2.png" path="/Images/Bottom/TimeFont/"/>
+    <image id="ik1cfvbs" name="main_time_3.png" path="/Images/Bottom/TimeFont/"/>
+    <image id="ik1cfvbt" name="main_time_4.png" path="/Images/Bottom/TimeFont/"/>
+    <image id="ik1cfvbu" name="main_time_5.png" path="/Images/Bottom/TimeFont/"/>
+    <image id="ik1cfvbv" name="main_time_6.png" path="/Images/Bottom/TimeFont/"/>
+    <image id="ik1cfvbw" name="main_time_7.png" path="/Images/Bottom/TimeFont/"/>
+    <image id="ik1cfvbx" name="main_time_8.png" path="/Images/Bottom/TimeFont/"/>
+    <image id="ik1cfvby" name="main_time_9.png" path="/Images/Bottom/TimeFont/"/>
+    <image id="ik1cfvbz" name="main_time_m.png" path="/Images/Bottom/TimeFont/"/>
+    <component id="ik1cfvc4" name="TouchAreaMonster.xml" path="/Components/Skill/"/>
+    <component id="ik1cfvc5" name="TouchAreaPlayer.xml" path="/Components/Skill/"/>
+    <component id="fxh2fvc6" name="ChatSetting.xml" path="/" exported="true"/>
+    <image id="fxh2fvc7" name="img_title.png" path="/Images/ChatSetting/"/>
+    <image id="fxh2fvc8" name="img_di.png" path="/Images/ChatSetting/" scale="9grid" scale9grid="8,7,2,2"/>
+    <image id="gcudfvc9" name="main_player_bg.png" path="/Images/Player/"/>
+    <image id="gcudfvca" name="main_player_combo.png" path="/Images/Player/" exported="true"/>
+    <image id="gcudfvcb" name="main_player_exp.png" path="/Images/Player/"/>
+    <image id="gcudfvcc" name="main_player_hp.png" path="/Images/Player/"/>
+    <image id="gcudfvcd" name="main_player_mp.png" path="/Images/Player/"/>
+    <image id="gcudfvck" name="main_player_mode0.png" path="/Images/Player/" exported="true"/>
+    <image id="gcudfvcl" name="main_player_mode1.png" path="/Images/Player/" exported="true"/>
+    <image id="gcudfvcm" name="main_player_mode2.png" path="/Images/Player/" exported="true"/>
+    <image id="gcudfvcn" name="main_player_mode3.png" path="/Images/Player/" exported="true"/>
+    <image id="gcudfvco" name="main_player_mode4.png" path="/Images/Player/" exported="true"/>
+    <image id="gcudfvcp" name="main_player_mode5.png" path="/Images/Player/" exported="true"/>
+    <image id="gcudfvcq" name="main_assist_mission_select.png" path="/Images/Assist/"/>
+    <image id="gcudfvcr" name="main_assist_mission_unselect.png" path="/Images/Assist/"/>
+    <image id="gcudfvcs" name="main_assist_switch.png" path="/Images/Assist/" scale="9grid" scale9grid="15,14,6,7"/>
+    <image id="gcudfvct" name="main_assist_team_select.png" path="/Images/Assist/"/>
+    <image id="gcudfvcu" name="main_assist_team_unselect.png" path="/Images/Assist/"/>
+    <image id="gcudfvcv" name="main_black_bg.png" path="/Images/Assist/"/>
+    <image id="r075fvcw" name="main_minimap_di1.png" path="/Images/MiniMap/"/>
+    <image id="r075fvcx" name="main_minimap_di2.png" path="/Images/MiniMap/"/>
+    <image id="r075fvcy" name="main_player_combo_bg.png" path="/Images/Player/"/>
+    <component id="r075fvcz" name="ModeSetting.xml" path="/" exported="true"/>
+    <component id="r075fvd0" name="ModeItem.xml" path="/Components/ModeSetting/"/>
+    <component id="r075fvd1" name="ModeButton.xml" path="/Components/ModeSetting/"/>
+    <component id="r075fvd2" name="ModeButton2.xml" path="/Components/ModeSetting/"/>
+    <image id="r075fvd3" name="main_chat_arrow.png" path="/Images/Bottom/"/>
+    <component id="r075o" name="ButtonClose.xml" path="/Components/BigTarget/"/>
+    <component id="s2wafvc6" name="MainNode.xml" path="/" exported="true"/>
+    <component id="s2wafvc9" name="MainTradingButton.xml" path="/Components/Assist/"/>
+    <image id="grq38" name="button_close1.png" path="/Images/BigTarget/"/>
+    <image id="grq3a" name="image_bg.png" path="/Images/BigTarget/"/>
+    <image id="grq3b" name="image_bigHp_1.png" path="/Images/BigTarget/" exported="true"/>
+    <image id="grq3c" name="image_bigHp_2.png" path="/Images/BigTarget/" exported="true"/>
+    <image id="grq3d" name="image_bigHp_3.png" path="/Images/BigTarget/" exported="true"/>
+    <image id="grq3e" name="image_bigHp_4.png" path="/Images/BigTarget/" exported="true"/>
+    <image id="grq3f" name="image_bigHp_5.png" path="/Images/BigTarget/" exported="true"/>
+    <image id="grq3g" name="image_bigHp_6.png" path="/Images/BigTarget/" exported="true"/>
+    <image id="grq3h" name="image_bigHp_7.png" path="/Images/BigTarget/" exported="true"/>
+    <image id="grq3i" name="image_bigHp_8.png" path="/Images/BigTarget/" exported="true"/>
+    <image id="grq3j" name="image_bigHp_9.png" path="/Images/BigTarget/" exported="true"/>
+    <image id="grq3k" name="image_bigHp_10.png" path="/Images/BigTarget/" exported="true"/>
+    <image id="grq3l" name="image_bigHp_bg.png" path="/Images/BigTarget/"/>
+    <component id="nxjv0" name="MainBigTarget.xml" path="/" exported="true"/>
+    <image id="9c3pfvd6" name="main_target_player_bg_9.png" path="/Images/Target/" scale="9grid" scale9grid="105,17,210,34"/>
+    <image id="9c3pfvd7" name="main_btn.png" path="/Images/Assist/" scale="9grid" scale9grid="11,11,9,8"/>
+    <image id="cr66fvd8" name="img_icon_25d.png" path="/Images/Bottom/"/>
+    <image id="cr66fvd9" name="img_icon_3d.png" path="/Images/Bottom/"/>
+    <image id="cr66fvda" name="img_icon_zn.png" path="/Images/Bottom/"/>
+    <image id="tj4vfvdk" name="bubble_effect.png" path="/Images/Bottom/Bubble/"/>
+    <component id="kvftfvdm" name="Target.xml" path="/Components/Target/" exported="true"/>
+    <component id="kvftfvdn" name="MainTarget.xml" path="/" exported="true"/>
+    <component id="km1vfvdo" name="MainMiniMapComp.xml" path="/Components/MiniMap/"/>
+    <image id="s9fqfvdq" name="split.png" path="/Images/Player/"/>
+    <component id="rrqifvds" name="TargetClose.xml" path="/Components/Target/" exported="true"/>
+    <image id="my96fvdt" name="main_team_leader.png" path="/Images/Assist/"/>
+    <image id="fyl5fvdu" name="main_auto_mode_arrow.png" path="/Images/Bottom/"/>
+    <image id="fyl5fvdw" name="main_auto_mode_bg2.png" path="/Images/Bottom/"/>
+    <image id="fyl5fvdz" name="main_auto_mode_item_bg.png" path="/Images/Bottom/" scale="9grid" scale9grid="4,4,8,8"/>
+    <image id="fyl5fve0" name="main_auto_mode_button.png" path="/Images/Bottom/"/>
+    <image id="fyl5fve2" name="main_find_target_close.png" path="/Images/FindTarget/"/>
+    <image id="hpqdfve3" name="main_find_target_choose.png" path="/Images/FindTarget/"/>
+    <image id="hpqdfve4" name="main_find_target_page.png" path="/Images/FindTarget/"/>
+    <image id="hpqdfve5" name="main_find_target_img.png" path="/Images/FindTarget/"/>
+    <image id="hpqdfve6" name="main_find_target_check.png" path="/Images/FindTarget/"/>
+    <image id="hpqdfve7" name="main_find_target_check_bg.png" path="/Images/FindTarget/"/>
+    <component id="hpqdfve8" name="CheckButton.xml" path="/Components/FindTarget/"/>
+    <component id="pzjgfve9" name="MiniMapTracePointItem.xml" path="/Components/MiniMap/" exported="true"/>
+    <image id="pzjgfvea" name="minimap_traceArrow.png" path="/Images/MiniMap/"/>
+    <image id="pzjgfveb" name="minimap_tracePoint.png" path="/Images/MiniMap/"/>
+    <image id="7ug3fvec" name="main_bottom_bg.png" path="/Images/Bottom/" scale="9grid" scale9grid="3,17,2,4"/>
+    <component id="7ug3fved" name="AutoModeComboBox_item.xml" path="/Components/Bottom/"/>
+    <component id="7ug3fvee" name="AutoModeComboBox_popup.xml" path="/Components/Bottom/"/>
+    <component id="7ug3fvef" name="AutoModeComboBox.xml" path="/Components/Bottom/"/>
+    <component id="kiycfveg" name="RouteScaleButton.xml" path="/Components/MiniMap/"/>
+    <image id="izrxfvel" name="main_func_change_word.png" path="/Components/img/"/>
+    <image id="izrxfveq" name="main_btn_role.png" path="/Components/img/"/>
+    <image id="izrxfvfi" name="06.png" path="/Images/newmain/"/>
+    <image id="izrxfvfj" name="zhuxian.png" path="/Images/newmain/"/>
+    <image id="izrxfvfl" name="icon_fb.png" path="/Images/newmain/"/>
+    <image id="izrxfvfn" name="icon_hy.png" path="/Images/newmain/"/>
+    <image id="izrxfvfq" name="icon_ht.png" path="/Images/newmain/"/>
+    <image id="izrxfvfr" name="icon_bt.png" path="/Images/newmain/"/>
+    <image id="izrxfvfs" name="icon-st.png" path="/Images/newmain/"/>
+    <image id="izrxfvft" name="icon_gd.png" path="/Images/newmain/"/>
+    <image id="izrxfvfu" name="zhuanzhi.png" path="/Images/newmain/"/>
+    <image id="izrxfvfv" name="icon_gdtb.png" path="/Images/newmain/"/>
+    <image id="izrxfvfx" name="icon_yy.png" path="/Images/newmain/"/>
+    <image id="izrxfvfy" name="icon_bg.png" path="/Images/newmain/"/>
+    <image id="izrxfvfz" name="icon_bbtb.png" path="/Images/newmain/"/>
+    <image id="izrxfvg0" name="icon_bbwz.png" path="/Images/newmain/"/>
+    <image id="izrxfvg1" name="icon_zdzd.png" path="/Images/newmain/"/>
+    <image id="izrxfvg2" name="icon_js.png" path="/Images/newmain/"/>
+    <image id="izrxfvg3" name="icon_zy.png" path="/Images/newmain/"/>
+    <image id="izrxfvg4" name="icon_zz.png" path="/Images/newmain/"/>
+    <image id="izrxfvg6" name="icon_yj.png" path="/Images/newmain/"/>
+    <image id="izrxfvg7" name="icon_wx.png" path="/Images/newmain/"/>
+    <image id="izrxfvg8" name="zhixian.png" path="/Images/newmain/"/>
+    <image id="izrxfvg9" name="ywc2.png" path="/Images/newmain/"/>
+    <image id="izrxfvga" name="ywc.png" path="/Images/newmain/"/>
+    <image id="izrxfvgb" name="A.png" path="/Images/newmain/"/>
+    <image id="izrxfvgc" name="B.png" path="/Images/newmain/"/>
+    <image id="izrxfvgd" name="bg_lv2.png" path="/Images/newmain/"/>
+    <image id="izrxfvgg" name="C.png" path="/Images/newmain/"/>
+    <image id="izrxfvgh" name="close_yuan.png" path="/Images/newmain/"/>
+    <image id="izrxfvgi" name="D.png" path="/Images/newmain/"/>
+    <image id="izrxfvgj" name="E.png" path="/Images/newmain/"/>
+    <image id="izrxfvgk" name="main_player_pets_bg.png" path="/Images/newmain/"/>
+    <image id="izrxfvgl" name="main_player_pets_bg2.png" path="/Images/newmain/"/>
+    <image id="izrxfvgm" name="main_player_pets_bg_red.png" path="/Images/newmain/"/>
+    <image id="izrxfvgn" name="pet_000.png" path="/Images/newmain/" exported="true"/>
+    <image id="izrxfvgo" name="pet_001.png" path="/Images/newmain/" exported="true"/>
+    <image id="izrxfvgp" name="pet_002.png" path="/Images/newmain/" exported="true"/>
+    <image id="izrxfvgq" name="pet_003.png" path="/Images/newmain/" exported="true"/>
+    <image id="izrxfvgr" name="pet_004.png" path="/Images/newmain/" exported="true"/>
+    <image id="izrxfvgs" name="pet_005.png" path="/Images/newmain/" exported="true"/>
+    <image id="izrxfvgt" name="pet_006.png" path="/Images/newmain/" exported="true"/>
+    <image id="izrxfvgu" name="pet_007.png" path="/Images/newmain/" exported="true"/>
+    <image id="izrxfvgv" name="pet_008.png" path="/Images/newmain/" exported="true"/>
+    <image id="izrxfvgw" name="richang.png" path="/Images/newmain/"/>
+    <image id="izrxfvgx" name="S.png" path="/Images/newmain/"/>
+    <image id="izrxfvgz" name="xuanshang.png" path="/Images/newmain/"/>
+    <image id="izrxfvh0" name="icon_dz.png" path="/Images/newmain/"/>
+    <image id="izrxfvh2" name="icon_task.png" path="/Images/newmain/"/>
+    <image id="izrxfvh7" name="icon_rww.png" path="/Images/newmain/"/>
+    <image id="izrxfvh8" name="pet_009.png" path="/Images/newmain/" exported="true"/>
+    <image id="izrxfvh9" name="point_playerNew.png" path="/Images/newmain/"/>
+    <component id="izrxfvha" name="Bbtnlv.xml" path="/Components/newmain/"/>
+    <image id="izrxfvhb" name="btn_lv.png" path="/Images/newmain/"/>
+    <component id="izrxfvhc" name="Component1.xml" path="/Components/newmain/"/>
+    <component id="izrxfvhd" name="Component2.xml" path="/Components/newmain/"/>
+    <component id="izrxfvhe" name="Group_func.xml" path="/Components/newmain/"/>
+    <image id="izrxfvhf" name="icon_qh.png" path="/Images/newmain/"/>
+    <image id="izrxfvhg" name="icon_gf.png" path="/Images/newmain/"/>
+    <image id="izrxfvhh" name="icon_mp.png" path="/Images/newmain/"/>
+    <image id="izrxfvhi" name="icon_ls.png" path="/Images/newmain/"/>
+    <image id="izrxfvhj" name="icon_st.png" path="/Images/newmain/"/>
+    <image id="izrxfvhk" name="icon_hyf.png" path="/Images/newmain/"/>
+    <image id="izrxfvhl" name="icon_yjj.png" path="/Images/newmain/"/>
+    <image id="izrxfvhm" name="icon_btt.png" path="/Images/newmain/"/>
+    <image id="izrxfvhn" name="icon_szz.png" path="/Images/newmain/"/>
+    <image id="izrxfvho" name="icon_xl.png" path="/Images/newmain/"/>
+    <component id="izrxfvhp" name="btn_close.xml" path="/Components/newmain/"/>
+    <component id="izrxfvhq" name="btn_fanhui.xml" path="/Components/newmain/"/>
+    <image id="izrxfvhr" name="icon_fh.png" path="/Images/newmain/"/>
+    <component id="izrxfvhs" name="btn_lv.xml" path="/Components/newmain/"/>
+    <component id="izrxfvht" name="btn_red.xml" path="/Components/newmain/"/>
+    <image id="izrxfvhu" name="btn_hong.png" path="/Images/newmain/"/>
+    <component id="izrxfvhv" name="fangbtn.xml" path="/Components/newmain/"/>
+    <component id="izrxfvhw" name="fqlq.xml" path="/Components/newmain/"/>
+    <component id="izrxfvhx" name="iconItem.xml" path="/Components/newmain/"/>
+    <component id="izrxfvhy" name="img_play.xml" path="/Components/newmain/"/>
+    <component id="izrxfvi0" name="itemkuang2.xml" path="/Components/newmain/"/>
+    <image id="izrxfvi1" name="Skill_bg.png" path="/Images/newmain/"/>
+    <component id="izrxfvi2" name="lqbtc.xml" path="/Components/newmain/"/>
+    <component id="izrxfvi3" name="mentorshipBtn.xml" path="/Components/newmain/"/>
+    <component id="izrxfvi5" name="petProgress.xml" path="/Components/newmain/"/>
+    <image id="izrxfvkd" name="main_func_change_word.png" path="/Images/Func/"/>
+    <image id="izrxfvki" name="main_btn_role.png" path="/Images/Func/"/>
+    <component id="izrxfvla" name="recalcabilitysDialog.xml" path="/Components/newmain/"/>
+    <image id="izrxfvlc" name="main_btn_horse.png" path="/Images/newmain/"/>
+    <component id="rqi0fvld" name="ScaleButton.xml" path="/Components/newmain/" exported="true" favorite="true"/>
+    <misc id="h19vfvle" name="Group_func.xml.bak" path="/Components/newmain/"/>
+    <component id="rlcqfvlf" name="Button_jingfu.xml" path="/Components/newmain/" exported="true"/>
+    <image id="c6rkfvlg" name="btn_dj.png" path="/Images/newmain/"/>
+    <image id="c6rkfvlh" name="btn_dj2.png" path="/Images/newmain/"/>
+    <image id="c6rkfvli" name="icon-st2.png" path="/Images/newmain/"/>
+    <image id="c6rkfvlj" name="icon_dz2.png" path="/Images/newmain/"/>
+    <image id="c6rkfvlk" name="icon_fb2.png" path="/Images/newmain/"/>
+    <image id="c6rkfvll" name="icon_gf2.png" path="/Images/newmain/"/>
+    <image id="c6rkfvlm" name="icon_jf.png" path="/Images/newmain/"/>
+    <image id="c6rkfvln" name="icon_jf2.png" path="/Images/newmain/"/>
+    <image id="c6rkfvlo" name="icon_js2.png" path="/Images/newmain/"/>
+    <image id="c6rkfvlp" name="icon_ls2.png" path="/Images/newmain/"/>
+    <image id="c6rkfvlq" name="icon_mp2.png" path="/Images/newmain/"/>
+    <image id="c6rkfvlr" name="icon_qh2.png" path="/Images/newmain/"/>
+    <image id="c6rkfvls" name="icon_st2.png" path="/Images/newmain/"/>
+    <image id="c6rkfvlt" name="icon_xl2.png" path="/Images/newmain/"/>
+    <image id="c6rkfvlu" name="icon_yy2.png" path="/Images/newmain/"/>
+    <image id="c6rkfvlv" name="icon_zz2.png" path="/Images/newmain/"/>
+    <component id="c6rkfvlw" name="Button_guild.xml" path="/Components/newbtn/"/>
+    <component id="c6rkfvlx" name="Button_role.xml" path="/Components/newbtn/"/>
+    <component id="c6rkfvly" name="Button_WuGong.xml" path="/Components/newbtn/"/>
+    <component id="c6rkfvlz" name="Button_ZuoQi.xml" path="/Components/newbtn/"/>
+    <image id="c6rkfvm0" name="icon_bbg.png" path="/Images/newmain/"/>
+    <image id="c6rkfvm1" name="icon_bbg2.png" path="/Images/newmain/"/>
+    <component id="c6rkfvm2" name="Button_BBG.xml" path="/Components/newbtn/"/>
+    <component id="c6rkfvm3" name="Button_jingfu.xml" path="/Components/newbtn/"/>
+    <component id="c6rkfvm4" name="btn_dj.xml" path="/Components/newbtn/"/>
+    <image id="do7tfvm6" name="icon_bb.png" path="/Images/newmain/"/>
+    <image id="do7tfvm7" name="icon_bb2.png" path="/Images/newmain/"/>
+    <image id="do7tfvm8" name="icon_gd2.png" path="/Images/newmain/"/>
+    <component id="do7tfvm9" name="Button_bag.xml" path="/Components/newmain/"/>
+    <image id="do7tfvma" name="icon_gd (2).png" path="/Images/newmain/"/>
+    <component id="do7tfvmb" name="Button_change.xml" path="/Components/newmain/"/>
+    <component id="qt54fvmc" name="QhShowPanel.xml" path="/Components/qhshow/"/>
+    <image id="qt54fvmd" name="asfas.png" path="/Images/qhshow/"/>
+    <image id="qt54fvme" name="rw.png" path="/Images/qhshow/"/>
+    <component id="p1f6fvmf" name="btn_LoginSelect.xml" path="/Components/newbtn/"/>
+    <misc id="lzlzfvmg" name="newmain.zip" path="/Images/"/>
+    <image id="i37ifvmh" name="icon_zdzd.png" path="/Images/Right/"/>
+    <image id="dn9zfvmi" name="btn_blue.png" path="/Images/Bottom/AboveChat/" exported="true"/>
+    <image id="dn9zfvmj" name="btn_grey.png" path="/Images/Bottom/AboveChat/" exported="true"/>
+    <image id="dn9zfvmk" name="btn_red.png" path="/Images/Bottom/AboveChat/" exported="true"/>
+    <component id="dn9zfvml" name="AboveChat_red.xml" path="/Components/Bottom/"/>
+    <component id="dn9zfvmm" name="AboveChat_blue.xml" path="/Components/Bottom/"/>
+    <component id="kwu7fvmn" name="btn_blue.xml" path="/Components/Bottom/" exported="true"/>
+    <component id="kwu7fvmo" name="btn_red.xml" path="/Components/Bottom/" exported="true"/>
+    <component id="kwu7fvmp" name="ChannelSelectItem.xml" path="/Components/Bottom/" exported="true"/>
+    <component id="kwu7fvmq" name="ChannelSelectPop.xml" path="/" exported="true"/>
+    <image id="kwu7fvmr" name="popbg.png" path="/Images/Bottom/AboveChat/" exported="true" scale="9grid" scale9grid="91,23,182,46"/>
+    <component id="az5qfvms" name="Button_fuben.xml" path="/Components/newbtn/"/>
+    <component id="mmi3fvmt" name="MainTargetPlayer.xml" path="/"/>
+    <component id="mmi3fvmu" name="MemberItem2.xml" path="/Components/Assist/"/>
+    <component id="mmi3fvmv" name="TeamBuff.xml" path="/Components/Assist/"/>
+    <component id="mmi3fvmw" name="ModeCheck.xml" path="/Components/ModeSetting/"/>
+    <component id="mmi3fvmx" name="MainAutoUse.xml" path="/Components/Right/"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

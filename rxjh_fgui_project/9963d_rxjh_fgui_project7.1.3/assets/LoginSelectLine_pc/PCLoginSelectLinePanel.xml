@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1024,768" designImage="ui://vgzhk5fday02h" designImageAlpha="100">
+  <displayList>
+    <graph id="n4_ay02" name="n4" xy="367,194" size="292,355" group="n27_ay02" type="rect" lineSize="0" fillColor="#ff224a45"/>
+    <image id="n19_ay02" name="n19" src="ay023" fileName="Images/013.png" xy="368,516" group="n24_ay02"/>
+    <image id="n7_ay02" name="n7" src="ay027" fileName="Images/09.png" xy="377,524" group="n9_ay02"/>
+    <text id="n8_ay02" name="n8" xy="391,519" size="32,22" group="n9_ay02" fontSize="14" color="#0b0a03" text="流畅"/>
+    <group id="n9_ay02" name="n9" xy="377,519" size="46,22" group="n24_ay02"/>
+    <image id="n10_ay02" name="n10" src="ay026" fileName="Images/010.png" xy="428,524" group="n12_ay02"/>
+    <text id="n11_ay02" name="n11" xy="442,519" size="32,22" group="n12_ay02" fontSize="14" color="#0b0a03" text="繁忙"/>
+    <group id="n12_ay02" name="n12" xy="428,519" size="46,22" group="n24_ay02"/>
+    <image id="n13_ay02" name="n13" src="ay025" fileName="Images/011.png" xy="478,524" group="n15_ay02"/>
+    <text id="n14_ay02" name="n14" xy="492,519" size="32,22" group="n15_ay02" fontSize="14" color="#0b0a03" text="爆满"/>
+    <group id="n15_ay02" name="n15" xy="478,519" size="46,22" group="n24_ay02"/>
+    <image id="n16_ay02" name="n16" src="ay024" fileName="Images/012.png" xy="528,524" group="n18_ay02"/>
+    <text id="n17_ay02" name="n17" xy="542,519" size="32,22" group="n18_ay02" fontSize="14" color="#0b0a03" text="维护"/>
+    <group id="n18_ay02" name="n18" xy="528,519" size="46,22" group="n24_ay02"/>
+    <component id="n20_ay02" name="btn_srv_workload" src="ay02s" fileName="Components/btn_refresh_lines.xml" xy="583,516" group="n24_ay02"/>
+    <group id="n24_ay02" name="n24" xy="368,516" size="294,30" group="n27_ay02"/>
+    <list id="n6_ay02" name="list_line" xy="370,207" pivot="0.5,0" size="287,309" group="n27_ay02" layout="flow_hz" overflow="scroll" lineGap="3" defaultItem="ui://vgzhk5fday02k" align="center">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <image id="n1_ay02" name="n1" src="ay02e" fileName="Images/02.png" xy="294,164" group="n27_ay02"/>
+    <text id="n2_ay02" name="title" xy="469,175" size="86,24" group="n27_ay02" fontSize="16" color="#f8f0c2" letterSpacing="6" bold="true" strokeColor="#2b0200" strokeSize="2" text="选择路线"/>
+    <group id="n27_ay02" name="root" xy="294,164" size="420,393" advanced="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </group>
+    <component id="n25_ay02" name="btn_back" src="ay02t" fileName="Components/btn_back.xml" xy="10,9">
+      <relation target="" sidePair="left-left,top-top"/>
+    </component>
+    <component id="n26_ay02" name="btn_enter" src="ay02v" fileName="Components/btn_enter.xml" xy="460,569" size="107,36">
+      <relation target="n27_ay02" sidePair="center-center,top-bottom"/>
+      <Button title="进 入"/>
+    </component>
+  </displayList>
+</component>

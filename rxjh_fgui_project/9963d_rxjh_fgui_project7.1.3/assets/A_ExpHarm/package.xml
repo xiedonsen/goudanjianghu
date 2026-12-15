@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="x85570vy">
+  <resources>
+    <component id="mxsa0" name="ExpHarmStats.xml" path="/" exported="true"/>
+    <image id="mxsa1" name="tishidi.png" path="/Images/0tongyong/" scale="9grid" scale9grid="55,9,110,18"/>
+    <component id="mxsa2" name="btn_xiangqing.xml" path="/Components/tongyong/"/>
+    <image id="mxsa3" name="liebiao.png" path="/Images/0tongyong/"/>
+    <component id="mxsa4" name="btn_sousuo.xml" path="/Components/tongyong/"/>
+    <image id="mxsa5" name="chakan.png" path="/Images/0tongyong/"/>
+    <component id="mxsa6" name="kongbg.xml" path="/Components/tongyong/"/>
+    <image id="mxsa7" name="xxdi2.png" path="/Images/0tongyong/" scale="9grid" scale9grid="59,22,118,44" duplicatePadding="true"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

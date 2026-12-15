@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="776,587">
+  <controller name="lucky" pages="0,,1,,2," selected="0">
+    <remark page="0" value="小吉"/>
+    <remark page="1" value="中吉"/>
+    <remark page="2" value="大吉"/>
+  </controller>
+  <displayList>
+    <image id="n152_amoq" name="n152" src="amoq3" fileName="Images/bg.png" xy="40,10" size="706,571">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <component id="n153_amoq" name="hyyq_item1" src="amoq6" fileName="Components/itemRoot.xml" xy="292,118" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n154_amoq" name="hyyq_item2" src="amoq6" fileName="Components/itemRoot.xml" xy="348,117" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n155_amoq" name="hyyq_item3" src="amoq6" fileName="Components/itemRoot.xml" xy="403,118" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n156_amoq" name="hyyq_item4" src="amoq6" fileName="Components/itemRoot.xml" xy="292,175" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n158_amoq" name="hyyq_item5" src="amoq6" fileName="Components/itemRoot.xml" xy="348,175" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n159_amoq" name="hyyq_item6" src="amoq6" fileName="Components/itemRoot.xml" xy="405,175" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n160_amoq" name="hyyq_item7" src="amoq6" fileName="Components/itemRoot.xml" xy="292,232" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n161_amoq" name="hyyq_item8" src="amoq6" fileName="Components/itemRoot.xml" xy="347,232" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n162_amoq" name="hyyq_item9" src="amoq6" fileName="Components/itemRoot.xml" xy="404,231" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n163_amoq" name="hyyq_item10" src="amoq6" fileName="Components/itemRoot.xml" xy="292,288" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n164_amoq" name="hyyq_item11" src="amoq6" fileName="Components/itemRoot.xml" xy="348,288" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n165_amoq" name="hyyq_item12" src="amoq6" fileName="Components/itemRoot.xml" xy="404,288" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n166_amoq" name="hyyq_item13" src="amoq6" fileName="Components/itemRoot.xml" xy="291,345" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n167_amoq" name="hyyq_item14" src="amoq6" fileName="Components/itemRoot.xml" xy="348,346" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n168_amoq" name="hyyq_item15" src="amoq6" fileName="Components/itemRoot.xml" xy="404,345" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n169_amoq" name="hyyq_item16" src="amoq6" fileName="Components/itemRoot.xml" xy="292,402" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n170_amoq" name="hyyq_item17" src="amoq6" fileName="Components/itemRoot.xml" xy="348,402" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n171_amoq" name="hyyq_item18" src="amoq6" fileName="Components/itemRoot.xml" xy="405,402" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n172_amoq" name="hyyq_item19" src="amoq6" fileName="Components/itemRoot.xml" xy="511,220" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n173_amoq" name="hyyq_item20" src="amoq6" fileName="Components/itemRoot.xml" xy="579,220" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n174_amoq" name="hyyq_item21" src="amoq6" fileName="Components/itemRoot.xml" xy="646,220" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n175_amoq" name="hyyq_item22" src="amoq6" fileName="Components/itemRoot.xml" xy="511,396" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n176_amoq" name="hyyq_item23" src="amoq6" fileName="Components/itemRoot.xml" xy="579,396" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n177_amoq" name="hyyq_item24" src="amoq6" fileName="Components/itemRoot.xml" xy="646,396" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n130_giki" name="n130" xy="217,529" size="263,33" fontSize="23" color="#ffffff" vAlign="middle" autoSize="none" strokeColor="#000000" strokeSize="2" text="拥有无极金符生成邀请码">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n131_giki" name="n131" xy="668,533" size="31,25" fontSize="17" color="#ffffff" align="center" strokeColor="#000000" text="000">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n178_amoq" name="hyyq_btn_1" src="amoq7" fileName="Components/hyyq_btn_1.xml" xy="291,117" size="161,49">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n179_amoq" name="hyyq_btn_2" src="amoq8" fileName="Components/hyyq_btn_2.xml" xy="292,175" size="162,49">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n180_amoq" name="hyyq_btn_3" src="amoq9" fileName="Components/hyyq_btn_3.xml" xy="291,232" size="161,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n181_amoq" name="hyyq_btn_4" src="amoqa" fileName="Components/hyyq_btn_4.xml" xy="291,287" size="163,52">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n182_amoq" name="hyyq_btn_5" src="amoqb" fileName="Components/hyyq_btn_5.xml" xy="292,346" size="161,49">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n183_amoq" name="hyyq_btn_6" src="amoqc" fileName="Components/hyyq_btn_6.xml" xy="289,401" size="165,51">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n184_amoq" name="hyyq_btn_7" src="amoqd" fileName="Components/hyyq_btn_7.xml" xy="511,219" size="185,50">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n185_amoq" name="hyyq_btn_8" src="amoqe" fileName="Components/hyyq_btn_8.xml" xy="510,394" size="186,52">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <image id="n186_amoq" name="n186" src="amoqf" fileName="Images/htiao.png" xy="90,470" size="267,43">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n140_ma2j" name="n140" xy="98,477" size="252,29" fontSize="18" align="center" autoSize="none" text="" input="true" prompt="输入好友邀请码">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n187_amoq" name="hyyq_btn_yq" src="amoqi" fileName="Components/hyyq_btn_yq.xml" xy="375,476">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <image id="n188_amoq" name="hyyq_btn_ok_1" src="amoq5" fileName="Images/ok.png" xy="292,116" size="161,52" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n189_amoq" name="hyyq_btn_ok_2" src="amoq5" fileName="Images/ok.png" xy="290,173" size="163,53" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n190_amoq" name="hyyq_btn_ok_3" src="amoq5" fileName="Images/ok.png" xy="291,231" size="163,51" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n191_amoq" name="hyyq_btn_ok_4" src="amoq5" fileName="Images/ok.png" xy="290,288" size="164,50" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n192_amoq" name="hyyq_btn_ok_5" src="amoq5" fileName="Images/ok.png" xy="290,343" size="165,52" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n193_amoq" name="hyyq_btn_ok_6" src="amoq5" fileName="Images/ok.png" xy="291,401" size="165,53" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n194_amoq" name="hyyq_btn_ok_7" src="amoq5" fileName="Images/ok.png" xy="511,219" size="183,52" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n195_amoq" name="hyyq_btn_ok_8" src="amoq5" fileName="Images/ok.png" xy="510,394" size="186,52" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <component id="n197_p09w" name="btn_close" src="p09wl" fileName="Components/btn_close.xml" xy="699,47">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+  </displayList>
+</component>

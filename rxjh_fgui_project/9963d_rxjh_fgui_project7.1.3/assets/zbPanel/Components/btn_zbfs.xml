@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="136,42" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n3_9sl9" name="n3" src="9sl92" fileName="Images/btn_second_green.png" xy="0,0" size="136,42"/>
+    <text id="n4_9sl9" name="n4" xy="46,6" size="42,28" fontSize="19" color="#ffff00" align="center" vAlign="middle" strokeColor="#000000" text="发送"/>
+  </displayList>
+  <Button/>
+</component>

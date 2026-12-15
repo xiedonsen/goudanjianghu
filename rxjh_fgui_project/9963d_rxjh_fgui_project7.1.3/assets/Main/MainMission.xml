@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="244,194">
+  <displayList>
+    <graph id="n2_izrx" name="mask" xy="0,0" size="245,195" visible="false" type="rect" lineColor="#00000000">
+      <relation target="" sidePair="left-left,top-top"/>
+      <relation target="n0_d1ew" sidePair="width-width,height-height"/>
+    </graph>
+    <list id="n0_d1ew" name="List_mission" xy="0,0" size="244,194" overflow="scroll" lineGap="2" defaultItem="ui://zj419n3do3hvv5z" autoClearItems="true">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <component id="n1_p70y" name="Node_attach" src="ilk5vnm" fileName="Node.xml" pkg="o8ixb2zy" xy="0,194" size="0,0">
+      <relation target="" sidePair="left-left,bottom-bottom"/>
+    </component>
+  </displayList>
+</component>

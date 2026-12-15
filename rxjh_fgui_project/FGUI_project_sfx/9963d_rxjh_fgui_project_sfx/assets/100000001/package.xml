@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="5rgdgur8">
+  <resources>
+    <movieclip id="105p40" name="100000001.jta" path="/" exported="true"/>
+    <image id="105p41" name="0_0000.png" path="/img/"/>
+    <image id="105p42" name="0_0015.png" path="/img/"/>
+    <image id="105p43" name="0_0014.png" path="/img/"/>
+    <image id="105p44" name="0_0013.png" path="/img/"/>
+    <image id="105p45" name="0_0012.png" path="/img/"/>
+    <image id="105p46" name="0_0011.png" path="/img/"/>
+    <image id="105p47" name="0_0010.png" path="/img/"/>
+    <image id="105p48" name="0_0009.png" path="/img/"/>
+    <image id="105p49" name="0_0008.png" path="/img/"/>
+    <image id="105p4a" name="0_0007.png" path="/img/"/>
+    <image id="105p4b" name="0_0006.png" path="/img/"/>
+    <image id="105p4c" name="0_0005.png" path="/img/"/>
+    <image id="105p4d" name="0_0004.png" path="/img/"/>
+    <image id="105p4e" name="0_0003.png" path="/img/"/>
+    <image id="105p4f" name="0_0002.png" path="/img/"/>
+    <image id="105p4g" name="0_0001.png" path="/img/"/>
+    <image id="105p4h" name="0_0016.png" path="/img/"/>
+    <image id="105p4i" name="0_0017.png" path="/img/"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

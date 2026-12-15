@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="760,400" overflow="scroll" scrollBarFlags="16">
+  <displayList>
+    <richtext id="n1_content" name="content" xy="0,0" size="740,10" fontSize="16" color="#ffffff" leading="4" ubb="true" autoSize="height" text=""/>
+  </displayList>
+</component>

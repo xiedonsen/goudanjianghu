@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1024,768" opaque="false">
+  <displayList>
+    <image id="n30_gnrf" name="n30" src="gnrfkvr2" fileName="Images/select_unattack_counter_skill_bg.png" xy="502,221" size="178,150" group="n37_gnrf"/>
+    <list id="n36_gnrf" name="skill_list" xy="508,227" size="167,136" group="n37_gnrf" layout="flow_hz" overflow="scroll" lineGap="1" colGap="7" lineItemCount="4" align="center" autoClearItems="true"/>
+    <group id="n37_gnrf" name="root" xy="502,221" size="178,150" advanced="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </group>
+  </displayList>
+</component>

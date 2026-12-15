@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="960,44" extention="Button">
+  <controller name="isSelect" pages="0,unSelect,1,Select" selected="0"/>
+  <displayList>
+    <component id="n7_icon" name="ItemIcon" src="u13q2" fileName="Icons/CommonItem.xml" pkg="st7dgeqq" xy="6,2" size="40,40"/>
+    <text id="n5_hgpp" name="title" xy="54,6" size="780,32" fontSize="22" color="#ffffff" vAlign="middle" ubb="true" autoSize="none" autoClearText="true" text=""/>
+    <image id="n3_hgpp" name="icon_select" src="lxrgv57" fileName="image/checkbox_icon.png" pkg="st7dgeqq" xy="902,4" size="37,35" group="n6_hgpp">
+      <gearDisplay controller="isSelect" pages="1"/>
+    </image>
+    <image id="n4_hgpp" name="n4" src="uaxw6f" fileName="Images/checkbox_bg2.png" xy="900,2" size="40,40" group="n6_hgpp"/>
+    <group id="n6_hgpp" name="n6" xy="900,2" size="40,40" advanced="true"/>
+  </displayList>
+  <Button mode="Check"/>
+</component>

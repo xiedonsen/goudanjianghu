@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="985,591">
+  <displayList>
+    <image id="n0_hx62" name="n0" src="q1tq1" fileName="Images/bg2.png" xy="0,0" size="985,591">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n1_hx62" name="n1" src="q1tq5" fileName="Images/txtshow2.png" xy="166,28">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <graph id="n2_hx62" name="model_root" xy="288,438" pivot="0.5,0.5" anchor="true" size="120,120" blend="screen">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </graph>
+    <image id="n3_hx62" name="n3" src="q1tq6" fileName="Images/txtshow3.png" xy="652,28">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n4_hx62" name="n4" src="q1tq8" fileName="Images/txtsm.png" xy="648,82">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n5_hx62" name="n5" src="q1tq4" fileName="Images/txtshow1.png" xy="652,221">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n6_hx62" name="n6" xy="735,287" size="72,26" fontSize="18" color="#ffff00" letterSpacing="4" strokeColor="#000000" text="10元宝">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n7_hx62" name="checkbox_kbzl" src="yj7kvo1" fileName="common/checkbox_multi.xml" pkg="st7dgeqq" xy="682,342">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n8_hx62" name="n8" xy="735,344" size="132,26" fontSize="18" color="#ffff00" letterSpacing="4" strokeColor="#000000" text="自动开启狂暴">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n9_hx62" name="n9" xy="54,417" size="131,26" fontSize="18" color="#ffff00" letterSpacing="4" strokeColor="#000000" text="人物攻击+15">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n10_hx62" name="n10" xy="44,467" size="151,26" fontSize="18" color="#ffff00" letterSpacing="4" strokeColor="#000000" text="打怪爆率+10%">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n13_hx62" name="n13" xy="44,519" size="151,26" fontSize="18" color="#ffff00" letterSpacing="4" strokeColor="#000000" text="经验加成+10%">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n14_hx62" name="n14" xy="410,417" size="131,26" fontSize="18" color="#ffff00" letterSpacing="4" strokeColor="#000000" text="人物防御+15">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n15_hx62" name="n15" xy="418,467" size="117,26" fontSize="18" color="#ffff00" letterSpacing="4" strokeColor="#000000" text="武器强化+2">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n18_hx62" name="n18" xy="400,519" size="161,26" fontSize="18" color="#ffff00" letterSpacing="4" strokeColor="#000000" text="全部气功等级+1">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n19_hx62" name="open_kbzl" src="q1tq9" fileName="Components/open_kbzl.xml" xy="700,400">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n28_hx62" name="close_kbzl" src="n2von" fileName="Components/close_kbzl.xml" xy="700,400" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n20_hx62" name="panel_touch" src="mzzl21" fileName="Components/panel_Touch.xml" pkg="dak5wnw9" xy="178,182" size="285,301">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n21_hx62" name="n21" xy="644,181" size="275,26" fontSize="18" color="#ffff00" letterSpacing="5" strokeColor="#000000" strokeSize="2" text="狂暴状态失去所有武勋保护">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+  </displayList>
+</component>

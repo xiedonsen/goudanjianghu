@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="np2le5vg">
+  <resources>
+    <image id="udpo0" name="workload_gray.png" path="/Images/" exported="true"/>
+    <image id="udpo1" name="04.png" path="/Images/"/>
+    <image id="udpo2" name="03.png" path="/Images/"/>
+    <image id="udpo3" name="02.png" path="/Images/"/>
+    <image id="udpo4" name="01.png" path="/Images/"/>
+    <image id="udpo5" name="登录界面移动端01.jpg" path="/Images/"/>
+    <image id="udpo6" name="登录界面移动端.jpg" path="/Images/"/>
+    <image id="udpo7" name="workload_empt.png" path="/Images/" exported="true"/>
+    <image id="udpo8" name="015.png" path="/Images/"/>
+    <image id="udpo9" name="013.png" path="/Images/"/>
+    <image id="udpoa" name="012.png" path="/Images/"/>
+    <image id="udpob" name="011.png" path="/Images/"/>
+    <image id="udpoc" name="010.png" path="/Images/"/>
+    <image id="udpod" name="workload_red.png" path="/Images/" exported="true"/>
+    <image id="udpoe" name="workload_yellow.png" path="/Images/" exported="true"/>
+    <image id="udpof" name="014.png" path="/Images/"/>
+    <image id="udpog" name="workload_green.png" path="/Images/" exported="true"/>
+    <component id="udpoh" name="LoginSelectLinePanel.xml" path="/" exported="true"/>
+    <component id="udpoo" name="lable_srv_workload.xml" path="/Components/"/>
+    <component id="udpop" name="srv_line_item.xml" path="/Components/"/>
+    <component id="udpoq" name="btn_refresh_lines.xml" path="/Components/"/>
+    <component id="udpokvqn" name="btn_back.xml" path="/Components/"/>
+    <image id="udpokvqo" name="btn_back.png" path="/Images/"/>
+    <component id="udpokvq2" name="btn_enter.xml" path="/Components/"/>
+    <image id="q2lzkvqq" name="03_selected.png" path="/Images/"/>
+    <image id="q2lzkvqr" name="item_selected.png" path="/Images/" scale="9grid" scale9grid="30,30,4,1"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

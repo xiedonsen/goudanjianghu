@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="240,415">
+  <controller name="qrtc" pages="0,,1," selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <displayList>
+    <image id="n14_8v8x" name="n14" src="8v8x17" fileName="Images/01duanzao/01.png" xy="0,0"/>
+    <component id="n2_ix5u" name="xzequip" src="s04x2a" fileName="Components/01duanzao/item_select2.xml" xy="100,106" size="45,45" controller="c1,0,c3,5"/>
+    <component id="n3_ix5u" name="xzxyf" src="ix5u2" fileName="Components/01duanzao/item_select.xml" xy="101,205" size="45,45" controller="c1,0,c3,9"/>
+    <component id="n4_ix5u" name="xzqhitem1" src="ix5u2" fileName="Components/01duanzao/item_select.xml" xy="99,26" size="45,45" controller="c1,8,c3,1"/>
+    <image id="n10_tl4m" name="n10" src="cspu29" fileName="Images/icon_hei_bg.png" xy="0,330" size="240,85">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <text id="n11_tl4m" name="n11" xy="68,347" pivot="0.5,0.5" size="102,22" fontSize="14" color="#ffffff" align="center" vAlign="middle" text="要强化装备吗？"/>
+    <component id="n12_tl4m" name="startbtn" src="ix5ud" fileName="Components/01duanzao/btn_text.xml" xy="17,383">
+      <Button title="确认" titleFontSize="14"/>
+    </component>
+    <component id="n13_tl4m" name="stopBtn" src="ix5ud" fileName="Components/01duanzao/btn_text.xml" xy="127,383">
+      <Button title="取消" titleFontSize="14"/>
+    </component>
+    <text id="n15_cspu" name="costfont2" xy="53,301" pivot="0,1" size="169,22" fontSize="14" color="#fcf1bf" autoSize="none" text="消耗：             1000"/>
+    <component id="n16_cspu" name="costitem1" src="u13q2" fileName="Icons/CommonItem.xml" pkg="st7dgeqq" xy="108,297" size="27,27" visible="false"/>
+    <component id="n42_qhre" name="chk_reinsert" src="pcqh01" fileName="Components/01duanzao/checkBox.xml" xy="11,250" size="22,22"/>
+    <text id="n43_qhre" name="font_reinsert" xy="37,251" size="72,18" fontSize="12" color="#ffffff" autoSize="none" text="重新放入"/>
+  </displayList>
+</component>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="1t7pkp84">
+  <resources>
+    <component id="wch10" name="QfsbPanel.xml" path="/" exported="true"/>
+    <component id="wch11" name="shoubao_show.xml" path="/Components/"/>
+    <image id="wch12" name="1.png" path="/Images/"/>
+    <image id="wch14" name="11.png" path="/Images/"/>
+    <image id="wch15" name="2.png" path="/Images/"/>
+    <image id="wch16" name="3.png" path="/Images/"/>
+    <image id="wch17" name="4.png" path="/Images/"/>
+    <image id="wch18" name="5.png" path="/Images/"/>
+    <image id="wch19" name="6.png" path="/Images/"/>
+    <image id="wch1a" name="7.png" path="/Images/"/>
+    <image id="wch1b" name="8.png" path="/Images/"/>
+    <component id="wch1d" name="btn_close.xml" path="/Components/"/>
+    <component id="wch1g" name="itemRoot.xml" path="/Components/"/>
+    <component id="wch1h" name="Previouspage.xml" path="/Components/"/>
+    <component id="wch1i" name="Nextpage.xml" path="/Components/"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

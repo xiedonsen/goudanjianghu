@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="f6a30rh3">
+  <resources>
+    <component id="izp30" name="righttoppanl.xml" path="/" exported="true"/>
+    <component id="izp31" name="rightshounabtn.xml" path="/Components/righttop/"/>
+    <image id="izp32" name="main_funcDock_arrow.png" path="/Images/0righttop/"/>
+    <component id="izp33" name="righttop.xml" path="/Components/righttop/"/>
+    <component id="izp34" name="btn_BBG.xml" path="/Components/righttop/"/>
+    <image id="izp35" name="main_btn_BBG.png" path="/Images/0righttop/"/>
+    <component id="izp3a" name="btn_rank.xml" path="/Components/righttop/"/>
+    <image id="izp3b" name="icon_rank.png" path="/Images/0righttop/"/>
+    <image id="izp3c" name="dian_hui.png" path="/Images/00item/"/>
+    <image id="izp3d" name="dian_liang.png" path="/Images/00item/"/>
+    <component id="izp3e" name="jiantoubtn.xml" path="/Components/tongyong/"/>
+    <component id="izp3f" name="additempanl.xml" path="/Components/tongyong/"/>
+    <image id="izp3g" name="tipsdi.png" path="/Images/0tongyong/" scale="9grid" scale9grid="13,13,26,26" duplicatePadding="true"/>
+    <component id="izp3h" name="additembtn.xml" path="/Components/tongyong/"/>
+    <image id="izp3i" name="xxdi2.png" path="/Images/0tongyong/" scale="9grid" scale9grid="59,22,118,44" duplicatePadding="true"/>
+    <image id="izp3j" name="xzkuang9.png" path="/Images/0tongyong/" scale="9grid" scale9grid="16,16,32,32" duplicatePadding="true"/>
+    <image id="izp3k" name="pzkuang_zi.png" path="/Images/0tongyong/"/>
+    <component id="izp3l" name="itemRoot.xml" path="/Components/tongyong/"/>
+    <image id="izp3m" name="tip_kuang1.png" path="/Images/0tongyong/"/>
+    <component id="izp3n" name="btn_move.xml" path="/Components/00item/"/>
+    <image id="izp3o" name="item_chuansong.png" path="/Images/00item/"/>
+    <component id="izp3p" name="btn_gm.xml" path="/Components/righttop/"/>
+    <image id="izp3q" name="btn_hong.png" path="/Images/0tongyong/" scale="9grid" scale9grid="16,13,32,26"/>
+    <component id="izp3r" name="dian_hui.xml" path="/Components/00Creat/" exported="true"/>
+    <image id="izp3s" name="dian_hui.png" path="/Images/00Creat/" exported="true"/>
+    <component id="izp3t" name="dian_liang.xml" path="/Components/00Creat/" exported="true"/>
+    <image id="izp3u" name="dian_liang.png" path="/Images/00Creat/" exported="true"/>
+    <image id="q03zv" name="_0008_SC.png" path="/Images/0righttop/"/>
+    <component id="q03zw" name="btn_right.xml" path="/Components/righttop/"/>
+    <component id="s04xx" name="effectpanl.xml" path="/" exported="true"/>
+    <component id="p3yhz" name="RedPoint.xml" path="/Components/00Creat/" exported="true"/>
+    <image id="p3yh10" name="dian_red2.png" path="/Images/00Creat/" exported="true"/>
+    <image id="kuzv11" name="dian_red.png" path="/Images/00Creat/" exported="true"/>
+    <component id="qt5412" name="btn_zb.xml" path="/Components/righttop/"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

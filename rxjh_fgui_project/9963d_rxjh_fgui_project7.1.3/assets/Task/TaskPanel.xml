@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1344,750">
+  <controller name="status" pages="0,当前任务,1,可接任务" selected="0"/>
+  <controller name="isFinishTask" pages="1,未达成,0,已达成" selected="0"/>
+  <controller name="isNone" pages="0,,1," selected="0"/>
+  <controller name="isSelectTask" pages="0,未选中任务,1,选中任务" selected="0"/>
+  <displayList>
+    <component id="n0_k6fw" name="n0" src="kra4vor" fileName="common/CommonBg.xml" pkg="st7dgeqq" xy="675,375" pivot="0.5,0.5" anchor="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n1_k6fw" name="closeBtn" src="fbc0v4o" fileName="common/btn_close.xml" pkg="st7dgeqq" xy="1153,76">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <image id="n16_fp1w" name="n16" src="g2qekvp1" fileName="image/black_bg.png" pkg="st7dgeqq" xy="188,115" size="380,510">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <component id="n22_fp1w" name="nowBtn" src="fp1w9" fileName="Components/btn_first_green.xml" xy="210,130">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="已接任务"/>
+    </component>
+    <component id="n23_fp1w" name="canPickBtn" src="fp1w9" fileName="Components/btn_first_green.xml" xy="380,130">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="任务列表"/>
+    </component>
+    <list id="n4_k6fw" name="taskList" xy="195,188" size="365,427" overflow="scroll" defaultItem="ui://gbna73eak6fw3">
+      <gearDisplay controller="isNone" pages="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <image id="n15_fp1w" name="n15" src="jyoby" fileName="Images/RW.png" xy="667,75" pivot="0.5,0.5" anchor="true" size="138,42">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n24_fp1w" name="n24" xy="315,381" size="92,32" fontSize="22" color="#fff9da" text="暂无任务">
+      <gearDisplay controller="isNone" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n10_k6fw" name="gonowBtn" src="ighbkvp6" fileName="common/btn_first_green.xml" pkg="st7dgeqq" xy="900,640">
+      <gearDisplay controller="status" pages="0"/>
+      <gearDisplay2 controller="isFinishTask" pages="1" condition="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="前往"/>
+    </component>
+    <component id="n11_k6fw" name="submitBtn" src="ighbkvp6" fileName="common/btn_first_green.xml" pkg="st7dgeqq" xy="900,640">
+      <gearDisplay controller="isFinishTask" pages="0"/>
+      <gearDisplay2 controller="status" pages="0" condition="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="提交任务"/>
+    </component>
+    <component id="n12_k6fw" name="pickBtn" src="ighbkvp6" fileName="common/btn_first_green.xml" pkg="st7dgeqq" xy="900,640">
+      <gearDisplay controller="status" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="接取任务"/>
+    </component>
+    <component id="n17_fp1w" name="cancelBtn" src="fp1w6" fileName="Components/greenBtn.xml" xy="640,640" visible="false">
+      <gearDisplay controller="status" pages="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="放弃任务"/>
+    </component>
+    <image id="n14_fp1w" name="n14" src="g2qekvp1" fileName="image/black_bg.png" pkg="st7dgeqq" xy="580,115" size="580,510">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n5_k6fw" name="taskName" xy="582,118" size="574,39" font="SimHei" fontSize="28" color="#ddfdd9" autoSize="none" text="任务名称">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <richtext id="n13_k6fw" name="desc" xy="582,230" size="575,244" font="SimHei" fontSize="22" color="#fcf1bf" ubb="true" autoSize="none" autoClearText="true" text="任务内容任务内容任务内容任务内容任务内容任务内容任务内容">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </richtext>
+    <list id="n8_k6fw" name="rewardList" xy="580,544" size="580,64" layout="row" overflow="scroll" scroll="horizontal" margin="0,0,10,10" colGap="5" defaultItem="ui://gbna73ean0cs5">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <image id="n27_qrbx" name="n27" src="qrbxl" fileName="Images/02.png" xy="583,171" size="571,1">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n28_qrbx" name="n28" src="qrbxl" fileName="Images/02.png" xy="583,473" size="571,1">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n29_qrbx" name="n29" src="qrbxp" fileName="Images/06.png" xy="582,188">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n30_qrbx" name="n30" src="qrbxp" fileName="Images/06.png" xy="582,492">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n31_qrbx" name="n31" src="qrbxq" fileName="Images/07.png" xy="591,193">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n32_qrbx" name="n32" src="qrbxq" fileName="Images/07.png" xy="593,497">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n19_fp1w" name="n19" xy="620,187" size="84,29" font="SimHei" fontSize="20" color="#ffff00" text="任务内容">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n34_qrbx" name="n34" xy="620,491" size="84,29" font="SimHei" fontSize="20" color="#ffff00" text="任务奖励">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n37_qz6q" name="infoScro" src="qz6qx" fileName="Components/infoScro.xml" xy="582,231" size="578,242">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+  </displayList>
+</component>

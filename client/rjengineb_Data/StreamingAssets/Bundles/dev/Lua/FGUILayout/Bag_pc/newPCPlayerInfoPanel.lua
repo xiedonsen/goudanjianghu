@@ -1,0 +1,183 @@
+local BaseFGUILayout = requireFGUI("BaseFGUILayout")
+local newPCPlayerInfoPanel = class("newPCPlayerInfoPanel", BaseFGUILayout)
+
+local IDX_NULL = 0
+local IDX_STATEMENT = 1
+local IDX_TITLE = 2 -- 称号
+
+function newPCPlayerInfoPanel:Create()
+    self._ui = FGUI:ui_delegate(self.component)
+    FGUIFunction:setWindowDrag(self.component, self._ui.bg)
+    self._tradingData = {}
+    self._index = IDX_NULL
+    self._pageDatas = {
+        [IDX_STATEMENT] = {
+            objName = "PCComponentPropertyPanel",
+            obj = nil,
+            tabName = 30000046 --状态栏
+        },
+        [IDX_TITLE] = {
+            objName = "PCComponentTitlePanel",
+            obj = nil,
+            tabName = 30000110,--称号栏
+        }
+    }
+    self:GetAllFGuiData()
+    self:InitOnClickEvent()
+    self:InitData()
+    self:InitUI()
+end
+
+function newPCPlayerInfoPanel:GetAllFGuiData()
+    self.node_right = self._ui.node_right
+    self.btn_close = self._ui.btn_close
+    self.btn_tab_1 = self._ui.btn_tab_1
+    self.btn_tab_2 = self._ui.btn_tab_2
+    self.graph_drag = self._ui.graph_drag
+    self.controller = FGUI:getController(self.component,"PageKind")
+end
+
+function newPCPlayerInfoPanel:PageClose()
+    local pageData = self._pageDatas[self._index]
+    if not pageData then return true end
+    local pageObj = pageData.obj
+    if pageObj and pageObj.Exit then
+        pageObj:Exit()
+        FGUI:setVisible(pageObj.component, false)
+    else
+        SL:PrintEx("[ERROR] pageObj or pageObj.Exit 不存在 没有Exit方法")
+    end
+    self._index = IDX_NULL
+    return true
+end
+
+function newPCPlayerInfoPanel:PageTo(index)
+    if not index then return end
+    self.controller.selectedIndex = index
+    if self._index  == index then return end
+    self:SwitchTab(index)
+    self:PageClose()
+    self:PageOpen(index)
+end
+
+function newPCPlayerInfoPanel:PageOpen(index)
+    if self._index == index then return end
+    self._index = index
+    local pageData = self._pageDatas[self._index]
+    if not pageData then return end
+    local pageObj = pageData.obj
+    if not pageObj then
+        if not pageData.objName then
+            return
+        end
+        pageObj = FGUI:CreateObject(self.node_right,"Bag_pc",pageData.objName,true)
+        pageData.obj = pageObj
+    end
+
+    if pageObj.component then
+        FGUI:setVisible(pageObj.component,true)
+    end
+
+    if pageObj.Enter then
+        pageObj:Enter(self._tradingData.tradingIndex)
+    else
+        SL:PrintEx("[ERROR] 脚本["..pageData.objName.."]没有Enter方法")
+    end
+end
+
+function newPCPlayerInfoPanel:InitOnClickEvent()
+    FGUI:setOnClickEvent(self.btn_close,handler(self,self.OnClose))
+    FGUI:setOnClickEvent(self.btn_tab_1,handler(self,self.BtnTab1Clicked))
+    FGUI:setOnClickEvent(self.btn_tab_2,handler(self,self.BtnTab2Clicked))
+end
+
+function newPCPlayerInfoPanel:BtnTab1Clicked()
+    self:PageTo(IDX_STATEMENT)
+end
+
+function newPCPlayerInfoPanel:BtnTab2Clicked()
+    self:PageTo(IDX_TITLE)
+end
+
+function newPCPlayerInfoPanel:InitData()
+end
+
+function newPCPlayerInfoPanel:InitUI()
+    -- 页签名字设置
+    for index = 1,table.nums(self._pageDatas) do
+        local tabComp = self._ui["btn_tab_" .. index]
+        if tabComp then
+            local textComp = FGUI:GetChild(tabComp,"text_content")
+            FGUI:GTextField_setText(textComp,GET_STRING(self._pageDatas[index].tabName))
+        end
+    end
+end
+
+-- 切换页签显示
+function newPCPlayerInfoPanel:SwitchTab(tabIndex)
+    if not tabIndex then
+        return
+    end
+    -- 设置页签选中显示状态
+    for index = 1,table.nums(self._pageDatas) do
+        local tabComp = self._ui["btn_tab_" .. index]
+        local controller = FGUI:getController(tabComp,"isSelected")
+        FGUI:Controller_setSelectedIndex(controller,index == tabIndex and 0 or 1)
+    end
+end
+
+function newPCPlayerInfoPanel:OnClose()
+    self.super.Close(self)
+end
+
+function newPCPlayerInfoPanel:RefreshBag()
+    if self._index == IDX_EQUIP then
+       local pageData = self._pageDatas[IDX_EQUIP]
+        if pageData then
+            local pageObj = pageData.obj
+            if pageObj then
+                pageObj:Enter()
+            end
+        end
+    end
+end
+
+function newPCPlayerInfoPanel:Enter(pageIndex)
+    -- 默认靠左，与强化面板 PcEquipDuanZao 的 -150 一致
+    FGUI:setPositionX(self.component, -280)
+
+    local index = IDX_STATEMENT
+    self._tradingData = {}
+    if type(pageIndex) == "table" then
+        index = pageIndex.index
+        self._tradingData  = pageIndex
+    else
+        index = pageIndex
+        if not pageIndex then
+            index = IDX_STATEMENT
+        end
+    end
+    self:RegisterEvent()
+    self:PageTo(index)
+end
+
+
+function newPCPlayerInfoPanel:Destroy()
+    self._ui = nil
+    self._pageDatas = nil
+end
+
+function newPCPlayerInfoPanel:Exit()
+    self:RemoveEvent()
+    self:PageClose()
+end
+
+
+function newPCPlayerInfoPanel:RegisterEvent()
+end
+
+--移除事件
+function newPCPlayerInfoPanel:RemoveEvent()
+end
+
+return newPCPlayerInfoPanel

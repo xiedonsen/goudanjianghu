@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="510,370" opaque="false">
+  <displayList>
+    <component id="n1_nxdg" name="bg" src="kra4vor" fileName="common/CommonBg.xml" pkg="st7dgeqq" xy="256,185" pivot="0.5,0.5" anchor="true" size="520,370" group="n13_xpkf">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n2_nxdg" name="btn_close" src="xpkf0" fileName="Components/btn_close.xml" xy="468,6" group="n13_xpkf">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <list id="n8_h138" name="list" xy="0,107" size="510,241" group="n13_xpkf" overflow="scroll" lineGap="10" defaultItem="ui://kdqv1qrkxpkf1s" autoClearItems="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <component id="n12_x44m" name="n12" src="xpkf1t" fileName="Components/personTitle2.xml" xy="1,53" group="n13_xpkf">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <group id="n13_xpkf" name="n13" xy="-4,0" size="520,370"/>
+  </displayList>
+</component>

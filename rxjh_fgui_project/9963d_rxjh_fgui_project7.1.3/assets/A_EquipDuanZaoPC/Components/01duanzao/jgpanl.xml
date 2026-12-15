@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="240,415">
+  <controller name="qrtc" pages="0,,1," selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="显示"/>
+  </controller>
+  <displayList>
+    <image id="n25_8v8x" name="n25" src="8v8x17" fileName="Components/01duanzao/01.png" xy="0,0"/>
+    <component id="n26_8v8x" name="xzequip" src="ix5u2" fileName="Components/01duanzao/item_select.xml" xy="101,108" size="45,45" controller="c3,5"/>
+    <component id="n27_8v8x" name="xzxyf" src="ix5u2" fileName="Components/01duanzao/item_select.xml" xy="64,205" size="45,45" controller="c1,3,c3,9"/>
+    <component id="n28_8v8x" name="xztsitem" src="ix5u2" fileName="Components/01duanzao/item_select.xml" xy="136,205" size="45,45" controller="c1,5,c3,10"/>
+    <component id="n29_8v8x" name="xzqhitem1" src="ix5u2" fileName="Components/01duanzao/item_select.xml" xy="101,22" size="45,45" controller="c1,8,c3,6"/>
+    <component id="n30_8v8x" name="xzqhitem2" src="ix5u2" fileName="Components/01duanzao/item_select.xml" xy="22,109" size="45,45" controller="c1,6,c3,6"/>
+    <component id="n31_8v8x" name="xzqhitem3" src="ix5u2" fileName="Components/01duanzao/item_select.xml" xy="184,108" size="45,45" controller="c1,7,c3,6"/>
+    <image id="n32_8v8x" name="n32" src="ler34d" fileName="Images/0tongyong/icon_hei_bg.png" pkg="fgihxfye" xy="0,330" size="240,85">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <text id="n33_8v8x" name="n33" xy="68,347" pivot="0.5,0.5" size="102,22" fontSize="14" color="#ffffff" align="center" vAlign="middle" text="要强化装备吗？"/>
+    <component id="n34_8v8x" name="startbtn" src="ix5ud" fileName="Components/01duanzao/btn_text.xml" xy="17,383">
+      <Button title="确认" titleFontSize="14"/>
+    </component>
+    <component id="n35_8v8x" name="stopBtn" src="ix5ud" fileName="Components/01duanzao/btn_text.xml" xy="127,383">
+      <Button title="取消" titleFontSize="14"/>
+    </component>
+  </displayList>
+</component>

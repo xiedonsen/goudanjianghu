@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750">
+  <displayList>
+    <component id="n8_hh4i" name="bg" src="tpm345" fileName="Components/xialv/kongbg.xml" xy="0,0"/>
+    <image id="n0_hh4i" name="n0" src="m7gi3x" fileName="images/tipsdi.png" xy="297,155" size="400,180"/>
+    <component id="n6_hh4i" name="n2" src="tpm347" fileName="Components/xialv/itemkuang.xml" xy="321,170"/>
+    <text id="n3_hh4i" name="n3" xy="408,171" size="70,32" fontSize="22" color="#ffffff" vAlign="middle" autoClearText="true" text="物品名"/>
+    <richtext id="n4_hh4i" name="n4" xy="321,251" size="360,26" fontSize="18" color="#ffffff" ubb="true" autoSize="height" autoClearText="true" text="物品内容"/>
+  </displayList>
+</component>

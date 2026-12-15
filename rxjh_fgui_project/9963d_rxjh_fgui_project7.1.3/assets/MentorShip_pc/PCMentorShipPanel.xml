@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="678,436" opaque="false">
+  <displayList>
+    <component id="n119_xpkf" name="n119" src="emvcm" fileName="common/CommonBg.xml" pkg="qa9a7rit" xy="337,217" pivot="0.5,0.5" anchor="true" size="690,436" group="n116_dos9">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n118_hk3n" name="panel_Mentor_main" src="xpkfv" fileName="Components/panel_Mentor_main.xml" xy="0,36" size="678,390" group="n116_dos9">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n37_10pfo" name="text_title" xy="326,16" pivot="0.5,0.5" anchor="true" size="36,24" group="n116_dos9" font="ui://st7dgeqq9kdgkvpj" fontSize="16" color="#9aafbb" text="师徒">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n120_xpkf" name="btn_close" src="emvc8" fileName="common/btn_close.xml" pkg="qa9a7rit" xy="664,19" group="n116_dos9">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <group id="n116_dos9" name="mastermain" xy="-8,-1" size="690,436" advanced="true"/>
+  </displayList>
+</component>

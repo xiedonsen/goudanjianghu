@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="800,600">
+  <controller name="page" pages="0,,1,,3,,4," selected="0">
+    <remark page="0" value="合成"/>
+    <remark page="1" value="强化"/>
+    <remark page="2" value="赋予"/>
+    <remark page="3" value="组合"/>
+  </controller>
+  <displayList>
+    <component id="n0_ix5u" name="bg" src="emvcm" fileName="common/CommonBg.xml" pkg="qa9a7rit" xy="276,75" size="261,467">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n1_ix5u" name="btn_close" src="emvc8" fileName="common/btn_close.xml" pkg="qa9a7rit" xy="516,95">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n3_ix5u" name="n3" xy="390,83" size="34,23" font="ui://st7dgeqq9kdgkvpj" fontSize="15" color="#9aafbb" text="合成">
+      <gearText controller="page" pages="0,3" values="合成|赋予" default="强化"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n2_ix5u" name="qhpanl" src="ix5ub" fileName="Components/01duanzao/qhpanl.xml" xy="285,112" size="240,423">
+      <gearDisplay controller="page" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n5_ix5u" name="hcpanl" src="ix5uf" fileName="Components/01duanzao/hcpanl.xml" xy="286,112" size="240,423">
+      <gearDisplay controller="page" pages="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n6_ix5u" name="fypanl" src="ix5ug" fileName="Components/01duanzao/fypanl.xml" xy="285,112" size="240,423">
+      <gearDisplay controller="page" pages="3"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n8_iyhl" name="zhpanl" src="iyhl1e" fileName="Components/01duanzao/zhpanl.xml" xy="285,112">
+      <gearDisplay controller="page" pages="4"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <list id="n7_ix5u" name="List_Page" xy="534,110" size="33,409" overflow="scroll" defaultItem="ui://wbxsy8rrix5uh" selectionController="page">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item title="合成"/>
+      <item title="强化"/>
+      <item title="赋予"/>
+      <item title="组合"/>
+    </list>
+  </displayList>
+</component>

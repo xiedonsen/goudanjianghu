@@ -1,0 +1,228 @@
+local BaseFGUILayout = requireFGUI("BaseFGUILayout")
+local BossFuBenPanl = class("BossFuBenPanl", BaseFGUILayout)
+local ItemUtil = SL:RequireFile("FGUILayout/Item/ItemUtil")
+local ItemShow = SL:RequireFile("FGUILayout/Item/ItemShow")
+local ItemFrom = SL:GetValue("ITEMFROMUI_ENUM")
+
+local FUBEN_TICKET_ID = 2425
+local Boss_FuBen_data = require("game_config/cfgcsv/Boss_FuBen_data")
+
+local BossFuBenData = SL:RequireFile("FGUILayout/Apanl/BossFuBenData") -- 引入数据层
+local FGUIFunction = SL:RequireFile("FGUILayout/FGUIFunction")
+
+--- 界面打开时调用
+function BossFuBenPanl:Create()
+    self._ui = FGUI:ui_delegate(self.component)
+    self._dataSubscriptions = {} -- 数据订阅
+    BossFuBenData:RequestFuBenData()
+
+    --- 关闭按钮
+    FGUI:setOnClickEvent(self._ui.closebtn, function()
+        FGUI:Close("Apanl", "BossFuBenPanl")
+    end)
+
+    --- 左侧怪物列表
+    FGUI:GList_itemRenderer(self._ui.monlist,handler(self,self.ListViewMonBossRenderer))
+    FGUI:GList_setDefaultItem(self._ui.monlist,"ui://fgihxfyep6qfb6")
+    FGUI:GList_setVirtual(self._ui.monlist)
+    FGUI:GList_addOnClickItemEvent(self._ui.monlist, function(context)
+        local index = FGUI:GetIntData(context.data)
+        self.LeftIndex = index                                      -- 更新选中
+        if self.tzindexlist[index] then
+            self:GetItemShow()                                      -- 当前BOSS掉落展示
+            self:UpdateCenterInfo()                                 -- 更新中间显示
+            self:UpdateTZCount()                                    -- 更新挑战次数显示
+        end
+    end)
+
+    --- 右侧掉落展示
+    FGUI:GList_itemRenderer(self._ui.itemlist,handler(self,self.ListViewItemRenderer))
+    FGUI:GList_setDefaultItem(self._ui.itemlist,"ui://fgihxfyeger552")
+    FGUI:GList_setVirtual(self._ui.itemlist)  
+
+    --- 弹窗显示控制器
+    self.tanchuangSelected = FGUI:getController(self.component,"tanchuang")
+    self.tanchuangPanl = FGUI:ui_delegate(self._ui.panl_tanchuang)                              -- 弹窗面板组件
+
+    --- 关闭弹窗
+    FGUI:setOnClickEvent(self.tanchuangPanl.n2, function()
+        FGUI:Controller_setSelectedIndex(self.tanchuangSelected, 0)
+    end)
+    FGUI:setOnClickEvent(self.tanchuangPanl.btn_cancel, function()  -- 关闭弹窗
+        FGUI:Controller_setSelectedIndex(self.tanchuangSelected, 0)
+    end)
+    
+
+    --- 购买/获取挑战券（百宝阁）
+    FGUI:setOnClickEvent(self._ui.btn_jia, function()
+        BossFuBenData:Get():SetBBGSelectItemid(FUBEN_TICKET_ID)
+        SL:RequestGroupData(0)
+    end)
+end
+
+--- 界面打开时调用
+---@param data table
+function BossFuBenPanl:Enter(data)
+    -- 订阅数据层事件
+    self._dataSubscriptions["update_data"] = BossFuBenData:Get():Subscribe("update_data", handler(self, self.OnUpdateData))
+    
+    -- 从数据层获取数据
+    self.tzindexlist = {}                                           -- 表内可挑战BOSS下标
+    self.itemshowlist = {}                                          -- 获取当前BOSS掉落展示
+    self.LeftIndex = 1                                              -- 左侧选中列表下标
+    self:GetBossInfo()                                              -- 获取目前可挑战BOSS信息
+    local obj = FGUI:GetChildAt(self._ui.monlist,0)                 -- 左侧列表第一个item对象
+    FGUI:GButton_FireClick(obj, true, true)                         -- 默认点击列表第一个
+    self:UpdateTZCount()                                            -- 更新挑战次数显示
+end
+
+--- 界面刷新时调用
+---@param data table
+function BossFuBenPanl:Refresh(data)
+    
+end
+
+--- 界面关闭时调用
+function BossFuBenPanl:Exit()
+    
+end
+
+--- 界面销毁时调用
+function BossFuBenPanl:Destroy()
+    -- 取消数据订阅
+    for _, token in pairs(self._dataSubscriptions) do
+        BossFuBenData:Get():Unsubscribe(token)
+    end
+    self._dataSubscriptions = {}
+    BossFuBenData:Get():SetBBGSelectItemid(0)
+    -- 清理模型
+    if self._BossModel then
+        self:UIModel_Unbind(self._ui.graph_model_boss)
+        self._BossModel = nil
+    end
+end
+
+
+-------------------------------↓↓↓ 本地方法 ↓↓↓---------------------------------------
+
+--- 获取目前可挑战BOSS信息
+function BossFuBenPanl:GetBossInfo()
+    self.tzindexlist = {}                                           -- 表内可挑战BOSS下标
+    local playerLevel = SL:GetValue("LEVEL")
+    for i = 1, #Boss_FuBen_data do
+        local minlv, maxlv = Boss_FuBen_data[i]['needLv'][1], Boss_FuBen_data[i]['needLv'][2]
+        if playerLevel >= minlv and playerLevel <= maxlv then       --
+            table.insert(self.tzindexlist, i)
+        end
+    end
+    FGUI:GList_setNumItems(self._ui.monlist, #self.tzindexlist)
+    FGUI:GList_refreshVirtualList(self._ui.monlist)                -- 刷新虚拟列表
+end
+
+--- 获取当前BOSS掉落展示
+function BossFuBenPanl:GetItemShow()
+    self.itemshowlist = {}                                          -- 当前BOSS掉落展示
+    local playerJOB = SL:GetValue("JOB")
+    local index = self.tzindexlist[self.LeftIndex]
+    for i = 1, #Boss_FuBen_data[index]['showItemJob'] do
+        local needJob, itemid = Boss_FuBen_data[index]['showItemJob'][i][1], Boss_FuBen_data[index]['showItemJob'][i][2]
+        if needJob == 9 or needJob == playerJOB then                -- 当前职业掉落展示
+            table.insert(self.itemshowlist, itemid)
+        end
+    end
+    FGUI:GList_setNumItems(self._ui.itemlist, #self.itemshowlist)
+    FGUI:GList_refreshVirtualList(self._ui.itemlist)                -- 刷新虚拟列表
+end
+
+--- 左侧BOSS展示列表
+---@param idx number
+---@param item fairygui.GObject
+function BossFuBenPanl:ListViewMonBossRenderer(idx, item)
+    if self.tzindexlist[idx + 1] then
+        local index = self.tzindexlist[idx + 1]
+        FGUI:SetIntData(item, idx + 1)
+        local head = FGUI:GetChild(item,"head")
+        local headIcon = FGUI:GetChild(head,"Image_head")
+        local icon = SL:GetValue("MONSTER_ICON", Boss_FuBen_data[index]['monidx']) or ""           -- 获取怪物头像
+
+        
+        FGUI:GLoader_setUrl(headIcon, icon, nil, true)
+        local congig = SL:GetValue("MONSTER_CONFIG", Boss_FuBen_data[index]['monidx']) or {}
+        local name = FGUI:GetChild(item,"name")
+        local level = FGUI:GetChild(item,"level")
+        FGUIFunction:ScrollText_setString(name, congig.Name or "", 1, 0)
+        FGUI:GTextField_setText(level, tostring(congig.LevelStr or ""))
+    end
+end
+
+--- 右侧掉落展示列表
+---@param idx number
+---@param item fairygui.GObject
+function BossFuBenPanl:ListViewItemRenderer(idx, item)
+    if self.itemshowlist[idx + 1] then
+        FGUI:SetIntData(item, idx + 1)
+        local itemData = SL:GetValue("ITEM_DATA", self.itemshowlist[idx + 1])
+        local extData = {}
+        extData.hideTip = false                                    -- 是否隐藏默认的Tip
+        extData.itemTipData = itemData                             -- table类型，对应ItemTips.ShowTip传入的参数
+        extData.clickCallback = false                              -- 单击事件回调
+        extData.doubleClickCallback = true                           -- 双击事件回调
+        extData.bgVisible = true                                   -- 背景隐藏
+        local itemobj = ItemUtil:ItemShow_Create(itemData, item, extData)
+        if itemobj.hideArrow then
+            itemobj:hideArrow()
+        end
+    end
+end
+
+--- 更新挑战券与进入条件显示
+function BossFuBenPanl:UpdateTZCount()
+    local index = self.tzindexlist[self.LeftIndex]
+    local itemnum = SL:GetValue("ITEMCOUNT", FUBEN_TICKET_ID)
+    local itemData = SL:GetValue("ITEM_DATA", FUBEN_TICKET_ID)
+    local itemName = itemData and itemData.Name or "桃木枝"
+    local str = "进入消耗：<font color='#ff0000'>" .. itemName .. " x1</font><br>"
+    str = str .. "背包数量：<font color='#00FF36'>" .. itemnum .. "</font><br>"
+    str = str .. "推荐防御力：<font color='#ff0000'>" .. Boss_FuBen_data[index]['needfy'] .. "</font>"
+    FGUI:GRichTextField_setText(self._ui.tzinfo, str)
+    FGUI:Controller_setSelectedIndex(self.tanchuangSelected, 0)
+    FGUI:setOnClickEvent(self._ui.entermap, function()
+        local curItemNum = SL:GetValue("ITEMCOUNT", FUBEN_TICKET_ID)
+        if curItemNum > 0 then
+            if FGUIFunction and FGUIFunction.CloseQuickSellRelatedPanels then
+                FGUIFunction:CloseQuickSellRelatedPanels()
+            end
+            BossFuBenData:Get():RequestCreatFuBenMap(self.tzindexlist[self.LeftIndex])
+            FGUI:Close("Apanl", "BossFuBenPanl")
+        else
+            FGUI:Controller_setSelectedIndex(self.tanchuangSelected, 1)
+            FGUI:setOnClickEvent(self.tanchuangPanl.btn_ok, function()
+                BossFuBenData:Get():SetBBGSelectItemid(FUBEN_TICKET_ID)
+                SL:RequestGroupData(0)
+                FGUI:Close("Apanl", "BossFuBenPanl")
+            end)
+            FGUI:GTextField_setText(self.tanchuangPanl.text, "缺少" .. itemName .. "，是否前往购买？")
+        end
+    end)
+end
+
+--- 更新中间显示
+function BossFuBenPanl:UpdateCenterInfo()
+    local index = self.tzindexlist[self.LeftIndex]
+    local congig = SL:GetValue("MONSTER_CONFIG", Boss_FuBen_data[index]['monidx']) or {}
+    FGUI:GTextField_setText(self._ui.bossname, congig.Name or "")
+
+    if self._BossModel then
+        self:UIModel_Unbind(self._ui.graph_model_boss)
+    end
+    self._BossModel = self:UIModel_Bind(self._ui.graph_model_boss)
+    self._modelIndex = FGUI:UIModel_addLegoModel(self._BossModel, congig.Model, nil, nil, Vector3.one * Boss_FuBen_data[index]['Model_Scale'])
+end
+
+-------------------------------↓↓↓ 网络消息 ↓↓↓---------------------------------------
+--- 数据更新回调
+function BossFuBenPanl:OnUpdateData(data)
+    self:UpdateTZCount()
+end
+
+return BossFuBenPanl

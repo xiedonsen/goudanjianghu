@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="5kjkomte">
+  <resources>
+    <component id="k5y20" name="item_player.xml" path="/Components/"/>
+    <image id="k5y21" name="list_bg_9.png" path="/Images/" scale="9grid" scale9grid="15,21,10,12"/>
+    <image id="k5y22" name="content_bg_9.png" path="/Images/" scale="9grid" scale9grid="11,8,2,3" duplicatePadding="true"/>
+    <image id="k5y23" name="item_title_bg.png" path="/Images/" scale="9grid" scale9grid="17,16,10,12"/>
+    <image id="k5y24" name="split_line.png" path="/Images/"/>
+    <component id="k5y25" name="PCNearPlayerPanel.xml" path="/" exported="true"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

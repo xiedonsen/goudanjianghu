@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="800,600">
+  <displayList>
+    <image id="n1_ri6w" name="n1" src="ri6w1" fileName="Images/bg.png" xy="117,152">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n2_ri6w" name="n2" src="ri6w2" fileName="Images/bg2.png" xy="301,229" size="216,19">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n3_ri6w" name="n3" xy="427,227" size="36,23" fontSize="15" color="#00ff00" align="center" strokeColor="#000000" text="0000">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n7_ri6w" name="btn_close" src="fbc0v4o" fileName="common/btn_close.xml" pkg="st7dgeqq" xy="692,176" size="25,27">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n11_ri6w" name="btn_zfb" src="ri6w6" fileName="Components/btn_zfb.xml" xy="242,302">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n12_ri6w" name="btn_wx" src="ri6w7" fileName="Components/btn_wx.xml" xy="392,302" size="88,33">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n13_ri6w" name="btn_hb" src="ri6w8" fileName="Components/btn_hb.xml" xy="542,302" size="88,33">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <image id="n14_ri6w" name="zf_ok_1" src="ri6we" fileName="Images/store_recharge3_1.png" xy="312,303">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n15_ri6w" name="zf_ok_2" src="ri6wa" fileName="Images/store_recharge1_1.png" xy="458,303">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n16_ri6w" name="zf_ok_3" src="ri6wc" fileName="Images/store_recharge2_1.png" xy="608,303">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <component id="n18_ri6w" name="btn_pay" src="ri6wj" fileName="Components/btn_pay.xml" xy="350,364" aspect="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+  </displayList>
+</component>

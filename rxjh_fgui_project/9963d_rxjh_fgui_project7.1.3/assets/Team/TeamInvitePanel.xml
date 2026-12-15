@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750">
+  <displayList>
+    <graph id="n33_j694" name="mask" xy="0,0" size="1334,750" alpha="0.3" touchable="false" type="rect" fillColor="#ff000000">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <component id="n34_gpvo" name="bg" src="kra4vor" fileName="common/CommonBg.xml" pkg="st7dgeqq" xy="667,375" pivot="0.5,0.5" anchor="true" size="700,450">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <image id="n35_gpvo" name="bg2" src="g2qekvp1" fileName="image/black_bg.png" pkg="st7dgeqq" xy="667,425" pivot="0.5,0.5" anchor="true" size="650,310">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n30_mp8v" name="text_title" xy="667,178" pivot="0.5,0.5" anchor="true" size="100,34" font="ui://st7dgeqq9kdgkvpj" fontSize="24" color="#9aafbb" text="邀请入队">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <image id="n36_gqkz" name="img_nothing" src="iwlbkvpz" fileName="image/img.png" pkg="st7dgeqq" xy="482,284" group="n38_gqkz"/>
+    <text id="n37_gqkz" name="text_nothing" xy="667,541" pivot="0.5,0.5" anchor="true" size="200,34" group="n38_gqkz" font="ui://st7dgeqq9kdgkvpj" fontSize="24" color="#fff7d1" align="center" vAlign="middle" autoSize="none" strokeColor="#000000" text="暂无队伍"/>
+    <group id="n38_gqkz" name="panel_nothing" xy="482,284" size="371,280" visible="false" advanced="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </group>
+    <list id="n32_mp8v" name="list_page" xy="345,220" size="600,50" layout="row" overflow="hidden" scroll="horizontal" defaultItem="ui://pnop7ha6vjv73" autoClearItems="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+    </list>
+    <list id="n3_vjv7" name="list_player" xy="668,424" pivot="0.5,0.5" anchor="true" size="620,280" selectionMode="none" overflow="scroll" lineGap="10" defaultItem="ui://pnop7ha6f0so1g" autoClearItems="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+    </list>
+    <component id="n31_mp8v" name="btn_close" src="vjv72" fileName="Components/btn_close.xml" xy="993,178" pivot="0.5,0.5" anchor="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+  </displayList>
+</component>

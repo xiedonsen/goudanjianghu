@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1024,768" opaque="false">
+  <displayList>
+    <component id="n25_ghle" name="background" src="emvcm" fileName="common/CommonBg.xml" pkg="qa9a7rit" xy="539,167" size="310,433" group="n46_gnrf"/>
+    <component id="n1_hriw" name="btn_close" src="emvc8" fileName="common/btn_close.xml" pkg="qa9a7rit" xy="839,187" group="n46_gnrf"/>
+    <text id="n2_hriw" name="title" xy="693,186" pivot="0.5,0.5" anchor="true" size="100,24" group="n46_gnrf" font="ui://qa9a7ritrqwtkvph" fontSize="16" color="#9aafbb" align="center" vAlign="middle" text="附近角色名称"/>
+    <graph id="n28_gnrf" name="mask" xy="551,209" size="287,333" group="n46_gnrf" type="rect" lineColor="#80000000" fillColor="#4c000000" corner="3"/>
+    <list id="n45_gnrf" name="target_player_list" xy="553,210" size="282,328" group="n46_gnrf" selectionMode="none" overflow="scroll" margin="3,0,0,0" lineGap="3" defaultItem="ui://o9dt5fs4gt7ckvrj" autoClearItems="true">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <image id="n47_gt7c" name="n47" src="bk1i5t" fileName="image/input_bg.png" pkg="qa9a7rit" xy="552,559" size="213,30" group="n46_gnrf"/>
+    <text id="n48_gt7c" name="input_player_name" xy="565,559" size="190,30" group="n46_gnrf" fontSize="12" color="#00ff00" vAlign="middle" autoSize="none" singleLine="true" text="" input="true" prompt="[color=#009900]输入玩家名[/color]"/>
+    <component id="n49_gt7c" name="btn_add" src="nudukvr6" fileName="Components/btn_second_green.xml" xy="781,561" size="50,26" group="n46_gnrf">
+      <Button titleFontSize="12"/>
+    </component>
+    <group id="n46_gnrf" name="root" xy="539,167" size="315,433" advanced="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </group>
+  </displayList>
+</component>

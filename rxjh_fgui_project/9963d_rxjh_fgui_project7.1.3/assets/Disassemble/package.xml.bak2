@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="pdgereo5">
+  <resources>
+    <component id="vf8clf" name="DisassemblePanel.xml" path="/" exported="true"/>
+    <component id="vf8c1" name="bag_item2.xml" path="/Components/" exported="true"/>
+    <component id="vf8c2" name="itemRoot.xml" path="/Components/" exported="true"/>
+    <image id="vf8c3" name="kuangdi2.png" path="/Images/" exported="true" scale="9grid" scale9grid="8,8,16,16" duplicatePadding="true"/>
+    <image id="vf8c4" name="rightbg.png" path="/Images/" exported="true"/>
+    <component id="vf8c6" name="hecheng.xml" path="/Components/" exported="true"/>
+    <component id="vf8c7" name="page_btn_toplv.xml" path="/Components/" exported="true"/>
+    <image id="vf8c3m" name="page_lv1.png" path="/Images/" exported="true" scale="9grid" scale9grid="19,10,38,20"/>
+    <image id="vf8c3n" name="page_lv2.png" path="/Images/" exported="true" scale="9grid" scale9grid="19,10,38,20"/>
+    <image id="vf8c3o" name="close_yuan.png" path="/Images/" exported="true"/>
+    <component id="vf8c3p" name="closebtn_yuan.xml" path="/Components/" exported="true"/>
+    <component id="11isklg" name="equipChangePanel.xml" path="/" exported="true"/>
+    <component id="bv06klk" name="tybtn1.xml" path="/Components/" exported="true"/>
+    <image id="bv06kll" name="btn_zong.png" path="/Images/" exported="true"/>
+    <component id="bv06klm" name="item_select.xml" path="/Components/" exported="true"/>
+    <image id="bv06kln" name="jia1.png" path="/Images/" exported="true"/>
+    <image id="bv06klo" name="jia2.png" path="/Images/" exported="true"/>
+    <image id="bv06klp" name="kuangdi1.png" path="/Images/" exported="true"/>
+    <image id="ou79klq" name="icon_hei_bg.png" path="/Images/" exported="true" scale="9grid" scale9grid="8,6,16,12"/>
+    <component id="kt00lf" name="KaiTianPanel.xml" path="/" exported="true"/>
+    <component id="kt01" name="kaitian_right.xml" path="/Components/" exported="true"/>
+    <component id="kt02" name="kaitian_slot_btn.xml" path="/Components/" exported="true"/>
+    <component id="kt04" name="kaitian_item_select2.xml" path="/Components/" exported="true"/>
+    <component id="kt05" name="kaitian_checkBox.xml" path="/Components/" exported="true"/>
+    <image id="ktdz011" name="011.png" path="/Images/duanzao/" exported="true"/>
+    <image id="ktdz09" name="09.png" path="/Images/duanzao/" exported="true"/>
+    <image id="ktdz07" name="07.png" path="/Images/duanzao/" exported="true"/>
+    <image id="ktdzgou" name="gou.png" path="/Images/duanzao/" exported="true"/>
+    <image id="ktdzkd2" name="kuangdi2.png" path="/Images/duanzao/" exported="true"/>
+    <misc id="h2zgklr" name="KaiTianPanel.xml.bak" path="/"/>
+    <misc id="h2zgkls" name="kaitian_right.xml.bak" path="/Components/"/>
+    <component id="h2zgklt" name="kaitian_check.xml" path="/Components/"/>
+    <component id="ei00lf" name="EquipInheritPanel.xml" path="/" exported="true"/>
+    <component id="ei01" name="inherit_right.xml" path="/Components/" exported="true"/>
+    <component id="ei02" name="inherit_item_select.xml" path="/Components/" exported="true"/>
+    <misc id="h2zgklu" name="package.xml.bak" path="/"/>
+    <misc id="h2zgklv" name="inherit_right.xml.bak" path="/Components/"/>
+    <misc id="h2zgklw" name="inherit_item_select.xml.bak" path="/Components/"/>
+    <misc id="h2zgklx" name="inherit_right.xml.bak2" path="/Components/"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

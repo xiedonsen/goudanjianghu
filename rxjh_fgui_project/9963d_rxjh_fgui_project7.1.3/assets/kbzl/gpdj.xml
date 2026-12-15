@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="985,591">
+  <displayList>
+    <image id="n1_raaz" name="n1" src="q1tq1" fileName="Images/bg2.png" xy="-3,2"/>
+    <text id="n2_raaz" name="n2" xy="415,4" size="184,60" fontSize="45" color="#ffff00" strokeColor="#000000" text="公平对决"/>
+    <component id="n3_raaz" name="btn_1v1" src="raaz34" fileName="gpdj/btn_1v1.xml" xy="196,451" size="106,45"/>
+    <component id="n4_raaz" name="btn_5V5" src="raaz35" fileName="gpdj/btn_5V5.xml" xy="696,453"/>
+    <image id="n5_o7ho" name="n5" src="o7ho36" fileName="Images/djbg.png" xy="0,1"/>
+  </displayList>
+</component>

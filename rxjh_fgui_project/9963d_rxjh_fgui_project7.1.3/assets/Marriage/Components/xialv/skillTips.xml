@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750">
+  <displayList>
+    <component id="n1_shks" name="bg" src="m7gi3w" fileName="Components/common/kongbg.xml" xy="0,0" aspect="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <image id="n0_shks" name="n0" src="m6xm4b" fileName="images/srbbg.png" xy="271,178" size="400,219">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n2_shks" name="n2" xy="278,184" size="385,56" fontSize="20" color="#ffffff" autoSize="height" text="举案齐眉：与侠侣同队同图时，本人经验+10%、爆率+20%">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <richtext id="n3_shks" name="n3" xy="278,246" size="387,29" fontSize="20" color="#ffffff" autoSize="none" text="生效时状态栏显示：举案齐眉">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </richtext>
+    <text id="n4_shks" name="n4" xy="278,281" size="385,29" fontSize="20" color="#ffffff" autoSize="height" text="双宿双飞：立刻传送到侠侣身边，cd180秒">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+  </displayList>
+</component>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="772,40">
+  <displayList>
+    <image id="n13_jait" name="n13" src="uaxwt" fileName="Images/标题栏-九宫.png" xy="0,0" size="772,40"/>
+    <text id="n9_xpkf" name="name" xy="106,0" size="100,40" fontSize="24" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="姓名"/>
+    <text id="n10_xpkf" name="lv" xy="236,1" size="100,40" fontSize="24" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="等级"/>
+    <text id="n11_xpkf" name="guildName" xy="361,0" size="100,40" fontSize="24" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="门派"/>
+    <text id="n12_xpkf" name="n12" xy="546,0" size="131,40" fontSize="24" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="操作"/>
+    <image id="n14_jait" name="n14" src="uaxws" fileName="Images/标题栏-分割线.png" xy="222,1" size="2,40"/>
+    <image id="n15_jait" name="n15" src="uaxws" fileName="Images/标题栏-分割线.png" xy="348,0" size="2,40"/>
+    <image id="n16_jait" name="n16" src="uaxws" fileName="Images/标题栏-分割线.png" xy="485,0" size="2,40"/>
+  </displayList>
+</component>

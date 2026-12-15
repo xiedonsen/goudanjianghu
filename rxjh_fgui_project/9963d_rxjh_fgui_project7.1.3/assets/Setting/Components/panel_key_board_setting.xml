@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="992,588">
+  <displayList>
+    <graph id="n13_t0pf" name="n13" xy="10,10" size="972,480" type="rect" lineColor="#80000000" fillColor="#4c000000" corner="3"/>
+    <list id="n3_vjv7" name="List_key" xy="110,20" size="772,470" layout="flow_hz" selectionMode="none" overflow="scroll" lineGap="24" colGap="40" lineItemCount="2" defaultItem="ui://xpq1wbq8t0pf6g" align="center" autoClearItems="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <component id="n9_path" name="Node_attach" src="ilk5vnm" fileName="Node.xml" pkg="o8ixb2zy" xy="174,696" size="0,0"/>
+    <graph id="n14_gsii" name="n14" xy="10,505" size="690,40" type="rect" lineColor="#80000000" fillColor="#4c000000" corner="3"/>
+    <component id="n7_uapu" name="Btn_reset" src="zah9v4d" fileName="common/btn_second_red.xml" pkg="st7dgeqq" xy="780,505" size="136,42">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="重 置" titleColor="#fced00" titleFontSize="20"/>
+    </component>
+    <text id="n15_gsii" name="tips" xy="30,513" size="640,28" fontSize="18" color="#ffffff" ubb="true" autoClearText="true" text="设置[color=#00ff00]开始自动奔跑[/color]的快捷键，或则按[color=#ffff00]Escape/Backspace[/color]清除"/>
+  </displayList>
+</component>

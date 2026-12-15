@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750">
+  <controller name="tabMode" exported="true" pages="0,合成,1,升级,2,加工" selected="0"/>
+  <displayList>
+    <component id="n1_ler3" name="bg" src="kra4vor" fileName="common/CommonBg.xml" pkg="st7dgeqq" xy="129,43" size="1076,640">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n42_vf8c" name="closebtn" src="vf8c3p" fileName="Components/closebtn_yuan.xml" xy="1156,47">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n4_ler3" name="n4" xy="610,53" pivot="0.5,0.5" size="139,34" fontSize="22" color="#ffffff" autoSize="none" text="首饰合成">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <image id="n43_ou79" name="n43" src="ou79klq" fileName="Images/icon_hei_bg.png" xy="145,99" size="533,574">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n_bag_title" name="bag_title" xy="145,102" size="529,34" fontSize="20" color="#ffff00" align="center" autoSize="none" text="背包">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <list id="n28_ger5" name="List_bag" xy="146,140" size="529,533" layout="flow_hz" overflow="scroll" margin="2,0,4,2" lineGap="5" colGap="5" lineItemCount="7" defaultItem="ui://pdgereo5vf8c1" autoClearItems="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <component id="n40_vf8c" name="panl_hc" src="jc01" fileName="Components/jewelry_craft_right.xml" xy="692,96">
+      <gearDisplay controller="tabMode" pages="0,1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n41_jg" name="panl_jg" src="jc02" fileName="Components/jewelry_qianghua_right.xml" xy="692,96">
+      <gearDisplay controller="tabMode" pages="2"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <list id="n26_page" name="List_Page" xy="1201,92" size="51,554" lineGap="2" defaultItem="ui://st7dgeqquaxwkvq2" selectionController="tabMode">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item title="合成"/>
+      <item title="升级"/>
+      <item title="加工"/>
+    </list>
+  </displayList>
+</component>

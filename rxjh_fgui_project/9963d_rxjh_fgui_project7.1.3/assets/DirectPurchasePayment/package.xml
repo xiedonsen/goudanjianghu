@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="3pyiipzs">
+  <resources>
+    <component id="ri6w0" name="Payment.xml" path="/" exported="true"/>
+    <image id="ri6w1" name="bg.png" path="/Images/" exported="true"/>
+    <image id="ri6w2" name="bg2.png" path="/Images/" exported="true"/>
+    <component id="ri6w6" name="btn_zfb.xml" path="/Components/" exported="true"/>
+    <component id="ri6w7" name="btn_wx.xml" path="/Components/" exported="true"/>
+    <component id="ri6w8" name="btn_hb.xml" path="/Components/" exported="true"/>
+    <image id="ri6w9" name="store_recharge1.png" path="/Images/" exported="true"/>
+    <image id="ri6wa" name="store_recharge1_1.png" path="/Images/" exported="true"/>
+    <image id="ri6wb" name="store_recharge2.png" path="/Images/" exported="true"/>
+    <image id="ri6wc" name="store_recharge2_1.png" path="/Images/" exported="true"/>
+    <image id="ri6wd" name="store_recharge3.png" path="/Images/" exported="true"/>
+    <image id="ri6we" name="store_recharge3_1.png" path="/Images/" exported="true"/>
+    <image id="ri6wg" name="anx.png" path="/Images/" exported="true"/>
+    <image id="ri6wh" name="mr.png" path="/Images/" exported="true"/>
+    <image id="ri6wi" name="xt.png" path="/Images/" exported="true"/>
+    <component id="ri6wj" name="btn_pay.xml" path="/Components/" exported="true"/>
+    <component id="ri6wk" name="btn_gold.xml" path="/Components/" exported="true"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="dgxzqc9s">
+  <resources>
+    <component id="amoq0" name="hyyq_panl.xml" path="/" exported="true"/>
+    <image id="amoq1" name="bd.png" path="/Images/"/>
+    <image id="amoq2" name="bd2.png" path="/Images/"/>
+    <image id="amoq3" name="bg.png" path="/Images/"/>
+    <image id="amoq4" name="input.png" path="/Images/"/>
+    <image id="amoq5" name="ok.png" path="/Images/"/>
+    <component id="amoq6" name="itemRoot.xml" path="/Components/"/>
+    <component id="amoq7" name="hyyq_btn_1.xml" path="/Components/"/>
+    <component id="amoq8" name="hyyq_btn_2.xml" path="/Components/"/>
+    <component id="amoq9" name="hyyq_btn_3.xml" path="/Components/"/>
+    <component id="amoqa" name="hyyq_btn_4.xml" path="/Components/"/>
+    <component id="amoqb" name="hyyq_btn_5.xml" path="/Components/"/>
+    <component id="amoqc" name="hyyq_btn_6.xml" path="/Components/"/>
+    <component id="amoqd" name="hyyq_btn_7.xml" path="/Components/"/>
+    <component id="amoqe" name="hyyq_btn_8.xml" path="/Components/"/>
+    <image id="amoqf" name="htiao.png" path="/Images/"/>
+    <image id="amoqg" name="jdt.png" path="/Images/"/>
+    <image id="amoqh" name="jdtd.png" path="/Images/"/>
+    <component id="amoqi" name="hyyq_btn_yq.xml" path="/Components/"/>
+    <image id="p09wj" name="1.png" path="/Images/"/>
+    <image id="p09wk" name="2.png" path="/Images/"/>
+    <component id="p09wl" name="btn_close.xml" path="/Components/"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

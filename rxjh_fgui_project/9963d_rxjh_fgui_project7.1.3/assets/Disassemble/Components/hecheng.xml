@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="500,580">
+  <displayList>
+    <image id="n24_bv06" name="n24" src="vf8c4" fileName="Images/rightbg.png" xy="38,12"/>
+    <component id="n26_ouy5" name="xzequip" src="bv06klm" fileName="Components/item_select.xml" xy="215,202" visible="false"/>
+    <component id="n25_bv06" name="qhbtn" src="bv06klk" fileName="Components/tybtn1.xml" xy="171,516">
+      <Button title="确定"/>
+    </component>
+  </displayList>
+</component>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="474,90" bgColorEnabled="true" bgColor="#0b1b1d">
+  <controller name="isXianGou" pages="0,是,1,否" selected="0"/>
+  <controller name="isSelected" pages="0,选中,1,未选中" selected="0"/>
+  <displayList>
+    <image id="n277_u2za" name="bg01" src="u2zadv7v" fileName="Images/new/skill_item_bg_9.png" xy="0,0" size="474,90" alpha="0.5"/>
+    <graph id="n275_u2za" name="n275" xy="0,0" size="474,90" type="rect" lineColor="#ff7ad1db" fillColor="#00ffffff"/>
+    <graph id="n279_u2za" name="n279" xy="0,0" size="100,90" type="rect" lineColor="#ff7ad1db" fillColor="#00ffffff"/>
+    <graph id="n280_u2za" name="n280" xy="99,0" size="130,90" type="rect" lineColor="#ff7ad1db" fillColor="#00ffffff"/>
+    <graph id="n281_u2za" name="n281" xy="228,0" size="88,90" type="rect" lineColor="#ff7ad1db" fillColor="#00ffffff"/>
+    <graph id="n284_u2za" name="n284" xy="315,0" size="159,90" type="rect" lineColor="#ff7ad1db" fillColor="#00ffffff"/>
+    <component id="n269_jo9b" name="commonItem" src="u13q2" fileName="Icons/CommonItem.xml" pkg="st7dgeqq" xy="14,11" size="70,70" aspect="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <image id="n273_yh61" name="img_isXianGou" src="yh61dv74" fileName="Images/isXianGOu.png" xy="0,0" size="45,23" aspect="true">
+      <gearDisplay controller="isXianGou" pages="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n254_cym7" name="text_xiangou" xy="122,65" size="82,22" fontSize="14" color="#ff0000" align="center" vAlign="middle" text="今日限购3次">
+      <gearDisplay controller="isXianGou" pages="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n274_tqs0" name="text_name" src="zwd8vnu" fileName="ScrollText.xml" pkg="o8ixb2zy" xy="101,30" size="129,27">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Label titleColor="#f6cd2b" titleFontSize="18"/>
+    </component>
+    <component id="n272_yh61" name="com_money" src="efnsdv70" fileName="Components/com_money.xml" xy="229,0">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n283_u2za" name="descrip" xy="320,2" size="151,87" fontSize="16" color="#ffffff" autoSize="none" text="物品的说明文字，有关物品的说明文字，物品的说明文字"/>
+    <image id="n285_fykx" name="checked_effect" src="fbc0v4y" fileName="image/icon_item_select.png" pkg="st7dgeqq" xy="0,0" size="474,90">
+      <gearDisplay2 controller="isSelected" pages="0" condition="0"/>
+    </image>
+  </displayList>
+</component>

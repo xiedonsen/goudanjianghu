@@ -1,0 +1,5 @@
+//此文件配置需要开启 读取图片纹理信息 的图片(注:会增加内存,非必须不要配置)
+//配置图片路径,每行一条,以//开头为注释(不启用)
+//例:
+FGUIExport\Appearance\Appearance_atlas_tdbp6.png
+FGUIExport\Appearance\Appearance_atlas0.png

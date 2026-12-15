@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750">
+  <displayList>
+    <component id="n15_epiq" name="bg" src="m7gi3w" fileName="Components/common/kongbg.xml" xy="2,-1">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <image id="n0_c1p9" name="backGround" src="la2y6" fileName="images/bg_lv2.png" xy="667,375" pivot="0.5,0.5" anchor="true" size="600,348">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <component id="n1_c1p9" name="btn_close" src="la2y4" fileName="Components/common/btn_closeyuan.xml" xy="916,207">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n3_c1p9" name="title" xy="607,207" size="120,45" fontSize="24" color="#cccccc" align="center" vAlign="middle" letterSpacing="2" autoSize="none" text="提示">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n4_c1p9" name="n4" xy="460,311" pivot="0.5,0.5" size="418,34" fontSize="24" color="#ffffcc" align="center" vAlign="middle" letterSpacing="2" ubb="true" text="对方发起解除侠侣契约，是否同意？">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n27_gwga" name="n27" src="la2yf" fileName="Components/common/btn_green.xml" xy="708,421">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="同意" titleColor="#ffffff" titleFontSize="22"/>
+    </component>
+    <component id="n28_gwga" name="n28" src="la2y15" fileName="Components/common/btn_red.xml" xy="475,421" size="159,53">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="拒绝" titleColor="#ff0000" titleFontSize="22"/>
+    </component>
+  </displayList>
+</component>

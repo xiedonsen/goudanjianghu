@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="107,35" pivot="0.5,0.5" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n0_nudu" name="n0" src="emvc3g" fileName="image/btn_second_green.png" pkg="qa9a7rit" xy="0,0" size="107,35">
+      <gearDisplay controller="button" pages="0"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n1_nudu" name="n1" src="emvc3g" fileName="image/btn_second_green.png" pkg="qa9a7rit" xy="0,0" size="107,35">
+      <gearDisplay controller="button" pages="1"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n2_nudu" name="n2" src="emvc3g" fileName="image/btn_second_green.png" pkg="qa9a7rit" xy="0,0" size="107,35">
+      <gearDisplay controller="button" pages="2"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n3_nudu" name="n3" src="emvc3g" fileName="image/btn_second_green.png" pkg="qa9a7rit" xy="0,0" size="107,35">
+      <gearDisplay controller="button" pages="3"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <text id="n4_nudu" name="title" xy="0,0" size="107,35" fontSize="16" color="#ffff00" align="center" vAlign="middle" autoSize="none" strokeColor="#000000" singleLine="true" text="新增">
+      <relation target="" sidePair="width-width,height-height"/>
+    </text>
+  </displayList>
+  <Button downEffect="scale" downEffectValue="0.8"/>
+</component>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="410,90" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n29_uzmj" name="bg" src="uzmjkvqz" fileName="Images/ignore_monster_bg.png" xy="0,0"/>
+    <image id="n38_hpv0" name="n38" src="plaqkvp4" fileName="image/img_equip_di.png" pkg="st7dgeqq" xy="10,11" size="68,68">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <loader id="n39_hpv0" name="icon" xy="16,18" size="54,54" url="ui://793j2bfvkh4eys" align="center" vAlign="middle" fill="scaleFree" clearOnPublish="true">
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+    <text id="n33_uzmj" name="title" xy="90,29" size="219,32" fontSize="22" color="#ffffff" autoSize="none" singleLine="true" text="练功师"/>
+    <image id="n36_uq55" name="n36" src="lxrgv56" fileName="image/checkbox_bg.png" pkg="st7dgeqq" xy="356,29">
+      <relation target="" sidePair=""/>
+    </image>
+    <image id="n37_uq55" name="icon_select" src="lxrgv57" fileName="image/checkbox_icon.png" pkg="st7dgeqq" xy="356,29">
+      <gearDisplay controller="button" pages="1,3"/>
+    </image>
+    <image id="n35_uzmj" name="select" src="uzmjkvr0" fileName="Images/ignore_monster_select.png" xy="1,1">
+      <gearDisplay controller="button" pages="1,3"/>
+    </image>
+  </displayList>
+  <Button mode="Check"/>
+</component>

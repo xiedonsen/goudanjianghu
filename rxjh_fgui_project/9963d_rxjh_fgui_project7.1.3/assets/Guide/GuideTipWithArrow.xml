@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="200,50">
+  <controller name="arrDir" pages="0,Left,4,UpperLeft,1,Up,5,UpperRight,2,Right,6,LowerRight,3,Down,7,LowerLeft" selected="0"/>
+  <displayList>
+    <component id="n26_7t9o" name="Node_sui" src="ilk5vnm" fileName="Node.xml" pkg="o8ixb2zy" xy="9,11" size="0,0" group="n18_o9ph">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <image id="n14_o9ph" name="leftbg" src="lxrgv52" fileName="image/bg_tips.png" pkg="st7dgeqq" xy="0,0" size="200,50" group="n34_tsed">
+      <gearDisplay controller="arrDir" pages="0"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n21_o9ph" name="leftArrow" src="lxrgv51" fileName="image/arrow.png" pkg="st7dgeqq" xy="-43,17" pivot="0.5,0.5" size="28,19" group="n34_tsed" rotation="90">
+      <gearDisplay controller="arrDir" pages="0"/>
+      <relation target="n14_o9ph" sidePair="middle-middle,left-left"/>
+    </image>
+    <text id="n16_o9ph" name="desc1" xy="9,11" size="180,29" group="n34_tsed" fontSize="20" color="#ffffff" align="center" vAlign="middle" ubb="true" autoSize="height" text="">
+      <gearDisplay controller="arrDir" pages="0"/>
+      <relation target="n14_o9ph" sidePair="left-left,top-top"/>
+    </text>
+    <group id="n34_tsed" name="n34" xy="-43,0" size="243,50" group="n18_o9ph" advanced="true"/>
+    <image id="n27_tsed" name="upLeftbg" src="lxrgv52" fileName="image/bg_tips.png" pkg="st7dgeqq" xy="0,0" size="200,50" group="n35_tsed">
+      <gearDisplay controller="arrDir" pages="4"/>
+      <relation target="n16_o9ph" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n22_o9ph" name="upLeftArrow" src="lxrgv51" fileName="image/arrow.png" pkg="st7dgeqq" xy="-42,-38" pivot="0.5,0.5" size="28,19" group="n35_tsed" rotation="135">
+      <gearDisplay controller="arrDir" pages="4"/>
+      <relation target="n27_tsed" sidePair="center-center,left-left,top-top"/>
+    </image>
+    <text id="n43_tsed" name="desc2" xy="9,11" size="180,29" group="n35_tsed" fontSize="20" color="#ffffff" align="center" vAlign="middle" ubb="true" autoSize="height" text="">
+      <gearDisplay controller="arrDir" pages="4"/>
+      <relation target="n27_tsed" sidePair="left-left,top-top"/>
+    </text>
+    <group id="n35_tsed" name="n35" xy="-42,-38" size="242,88" group="n18_o9ph" advanced="true"/>
+    <image id="n28_tsed" name="up" src="lxrgv52" fileName="image/bg_tips.png" pkg="st7dgeqq" xy="0,0" size="200,50" group="n36_tsed">
+      <gearDisplay controller="arrDir" pages="1"/>
+      <relation target="n16_o9ph" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n17_o9ph" name="upArrow" src="lxrgv51" fileName="image/arrow.png" pkg="st7dgeqq" xy="84,-40" pivot="0.5,0.5" size="28,19" group="n36_tsed" rotation="180">
+      <gearDisplay controller="arrDir" pages="1"/>
+      <relation target="n28_tsed" sidePair="center-center,top-top"/>
+    </image>
+    <text id="n44_tsed" name="desc3" xy="9,11" size="180,29" group="n36_tsed" fontSize="20" color="#ffffff" align="center" vAlign="middle" ubb="true" autoSize="height" text="">
+      <gearDisplay controller="arrDir" pages="1"/>
+      <relation target="n28_tsed" sidePair="left-left,top-top"/>
+    </text>
+    <group id="n36_tsed" name="n36" xy="0,-40" size="200,90" group="n18_o9ph" advanced="true"/>
+    <image id="n30_tsed" name="tightbg" src="lxrgv52" fileName="image/bg_tips.png" pkg="st7dgeqq" xy="0,0" size="200,50" group="n38_tsed">
+      <gearDisplay controller="arrDir" pages="2"/>
+      <relation target="n16_o9ph" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n20_o9ph" name="rightArrow" src="lxrgv51" fileName="image/arrow.png" pkg="st7dgeqq" xy="215,15" pivot="0.5,0.5" size="28,19" group="n38_tsed" rotation="-90">
+      <gearDisplay controller="arrDir" pages="2"/>
+      <relation target="n30_tsed" sidePair="middle-middle,right-right"/>
+    </image>
+    <text id="n45_tsed" name="desc4" xy="9,11" size="180,29" group="n38_tsed" fontSize="20" color="#ffffff" align="center" vAlign="middle" ubb="true" autoSize="height" text="">
+      <gearDisplay controller="arrDir" pages="5"/>
+      <relation target="n30_tsed" sidePair="left-left,top-top"/>
+    </text>
+    <group id="n38_tsed" name="n38" xy="0,0" size="243,50" group="n18_o9ph" advanced="true"/>
+    <image id="n29_tsed" name="upRight" src="lxrgv52" fileName="image/bg_tips.png" pkg="st7dgeqq" xy="0,0" size="200,50" group="n39_tsed">
+      <gearDisplay controller="arrDir" pages="5"/>
+      <relation target="n16_o9ph" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n23_o9ph" name="upRightArrow" src="lxrgv51" fileName="image/arrow.png" pkg="st7dgeqq" xy="212,-38" pivot="0.5,0.5" size="28,19" group="n39_tsed" rotation="-135">
+      <gearDisplay controller="arrDir" pages="5"/>
+      <relation target="n29_tsed" sidePair="center-center,right-right,top-top"/>
+    </image>
+    <text id="n46_tsed" name="desc5" xy="9,11" size="180,29" group="n39_tsed" fontSize="20" color="#ffffff" align="center" vAlign="middle" ubb="true" autoSize="height" text="">
+      <gearDisplay controller="arrDir" pages="2"/>
+      <relation target="n29_tsed" sidePair="left-left,top-top"/>
+    </text>
+    <group id="n39_tsed" name="n39" xy="0,-38" size="240,88" group="n18_o9ph" advanced="true"/>
+    <image id="n31_tsed" name="lowerright" src="lxrgv52" fileName="image/bg_tips.png" pkg="st7dgeqq" xy="0,0" size="200,50" group="n40_tsed">
+      <gearDisplay controller="arrDir" pages="6"/>
+      <relation target="n16_o9ph" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n25_o9ph" name="downRightArrow" src="lxrgv51" fileName="image/arrow.png" pkg="st7dgeqq" xy="212,67" pivot="0.5,0.5" size="28,19" group="n40_tsed" rotation="-45">
+      <gearDisplay controller="arrDir" pages="6"/>
+      <relation target="n31_tsed" sidePair="center-center,right-right,bottom-bottom"/>
+    </image>
+    <text id="n47_tsed" name="desc6" xy="9,11" size="180,29" group="n40_tsed" fontSize="20" color="#ffffff" align="center" vAlign="middle" ubb="true" autoSize="height" text="">
+      <gearDisplay controller="arrDir" pages="6"/>
+      <relation target="n31_tsed" sidePair="left-left,top-top"/>
+    </text>
+    <group id="n40_tsed" name="n40" xy="0,0" size="240,86" group="n18_o9ph" advanced="true"/>
+    <image id="n32_tsed" name="down" src="lxrgv52" fileName="image/bg_tips.png" pkg="st7dgeqq" xy="0,0" size="200,50" group="n41_tsed">
+      <gearDisplay controller="arrDir" pages="3"/>
+      <relation target="n16_o9ph" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n19_o9ph" name="downArrow" src="lxrgv51" fileName="image/arrow.png" pkg="st7dgeqq" xy="84,71" pivot="0.5,0.5" size="28,19" group="n41_tsed">
+      <gearDisplay controller="arrDir" pages="3"/>
+      <relation target="n32_tsed" sidePair="center-center,bottom-bottom"/>
+    </image>
+    <text id="n48_tsed" name="desc7" xy="9,11" size="180,29" group="n41_tsed" fontSize="20" color="#ffffff" align="center" vAlign="middle" ubb="true" autoSize="height" text="">
+      <gearDisplay controller="arrDir" pages="3"/>
+      <relation target="n32_tsed" sidePair="left-left,top-top"/>
+    </text>
+    <group id="n41_tsed" name="n41" xy="0,0" size="200,90" group="n18_o9ph" advanced="true"/>
+    <image id="n33_tsed" name="lowerleft" src="lxrgv52" fileName="image/bg_tips.png" pkg="st7dgeqq" xy="0,0" size="200,50" group="n42_tsed">
+      <gearDisplay controller="arrDir" pages="7"/>
+      <relation target="n16_o9ph" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n24_o9ph" name="downLeftArrow" src="lxrgv51" fileName="image/arrow.png" pkg="st7dgeqq" xy="-42,67" pivot="0.5,0.5" size="28,19" group="n42_tsed" rotation="45">
+      <gearDisplay controller="arrDir" pages="7"/>
+      <relation target="n33_tsed" sidePair="center-center,left-left,bottom-bottom"/>
+    </image>
+    <text id="n49_tsed" name="desc8" xy="9,11" size="180,29" group="n42_tsed" fontSize="20" color="#ffffff" align="center" vAlign="middle" ubb="true" autoSize="height" text="">
+      <gearDisplay controller="arrDir" pages="7"/>
+      <relation target="n33_tsed" sidePair="left-left,top-top"/>
+    </text>
+    <group id="n42_tsed" name="n42" xy="-42,0" size="242,86" group="n18_o9ph" advanced="true"/>
+    <group id="n18_o9ph" name="GuideContent" xy="-43,-40" size="286,130" advanced="true">
+      <relation target="n16_o9ph" sidePair="width-width,height-height"/>
+    </group>
+  </displayList>
+  <relation target="n14_o9ph" sidePair="width-width,height-height"/>
+  <transition name="ArrowAni" autoPlayRepeat="-1">
+    <item time="0" type="XY" target="n34_tsed" tween="true" startValue="-43,-" endValue="-50,-" duration="6" ease="Linear" repeat="-1" yoyo="true"/>
+    <item time="0" type="XY" target="n35_tsed" tween="true" startValue="-43,-38" endValue="-50,-38" duration="6" ease="Linear" repeat="-1" yoyo="true"/>
+    <item time="0" type="XY" target="n36_tsed" label="upArrowStart" tween="true" startValue="-,-40" endValue="-,-47" duration="6" label2="upArrowEnd" ease="Linear" repeat="-1" yoyo="true"/>
+    <item time="0" type="XY" target="n38_tsed" tween="true" startValue="0,-" endValue="7,-" duration="6" ease="Linear" repeat="-1" yoyo="true"/>
+    <item time="0" type="XY" target="n39_tsed" tween="true" startValue="0,-38" endValue="7,-38" duration="6" ease="Linear" repeat="-1" yoyo="true"/>
+    <item time="0" type="XY" target="n40_tsed" tween="true" startValue="0,0" endValue="7,0" duration="6" ease="Linear" repeat="-1" yoyo="true"/>
+    <item time="0" type="XY" target="n41_tsed" label="downArrowStart" tween="true" startValue="-,0" endValue="-,7" duration="6" label2="downArrowEnd" ease="Linear" repeat="-1" yoyo="true"/>
+    <item time="0" type="XY" target="n42_tsed" tween="true" startValue="-43,0" endValue="-50,0" duration="6" ease="Linear" repeat="-1" yoyo="true"/>
+  </transition>
+</component>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="73,73">
+  <controller name="c2" exported="true" pages="0,可添加物品,1,已添加物品" selected="0"/>
+  <displayList>
+    <image id="n3_equip_bg" name="n3" src="ktdz011" fileName="Images/duanzao/011.png" xy="36,36" pivot="0.5,0.5" anchor="true" visible="true"/>
+    <text id="n10_kt" name="n10" xy="6,7" size="59,53" font="SimHei" fontSize="22" color="#ffffff" align="center" vAlign="middle" leading="1" autoSize="none" strokeColor="#4b524a" strokeSize="2" text="装备" visible="true">
+      <gearDisplay controller="c2" pages="0"/>
+    </text>
+    <component id="n13_kt" name="itemRoot" src="vf8c2" fileName="Components/itemRoot.xml" xy="5,3" size="60,60"/>
+    <component id="n9_close" name="closeitembtn" src="vf8c3p" fileName="Components/closebtn_yuan.xml" xy="61,-10" size="22,22" visible="false"/>
+    <graph id="n14_kt" name="shan_di" xy="4,3" size="64,62" visible="false" alpha="0.72" type="rect" fillColor="#ff724cdd"/>
+    <text id="n15_kt" name="num" xy="5,42" size="61,22" fontSize="14" color="#00ff00" align="right" autoSize="none" autoClearText="true" text=""/>
+  </displayList>
+</component>

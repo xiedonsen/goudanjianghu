@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750" bgColor="#ff0000">
+  <controller name="addlistshow" exported="true" pages="5,武器" selected="0"/>
+  <displayList>
+    <component id="n6_w4id" name="bg" src="egru78" fileName="Components/tongyong/kongbg.xml" xy="0,0"/>
+    <image id="n3_o4l6" name="n3" src="o4l65e" fileName="Images/0tongyong/tipsdi.png" xy="533,22" size="366,396"/>
+    <list id="n5_o4l6" name="additemlist1" xy="533,22" size="366,396" layout="flow_hz" overflow="scroll" margin="2,2,2,2" lineGap="3" colGap="3" lineItemCount="5" defaultItem="ui://fgihxfyes9up6v" autoClearItems="true">
+      <relation target="" sidePair="width-width,height-height"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+  </displayList>
+</component>

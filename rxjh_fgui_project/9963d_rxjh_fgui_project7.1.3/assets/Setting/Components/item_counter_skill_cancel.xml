@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="60,78" extention="Button">
+  <controller name="button" pages="0,up,1,down,4,over,5,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n1_uzmj" name="n1" src="plaqkvp4" fileName="image/img_equip_di.png" pkg="st7dgeqq" xy="3,3" size="54,54">
+      <relation target="" sidePair=""/>
+    </image>
+    <text id="n7_qc7t" name="n7" xy="7,8" size="44,44" fontSize="26" color="#ffffff" align="center" vAlign="middle" autoSize="none" singleLine="true" text="无"/>
+    <text id="n6_uzmj" name="n8" xy="30,56" pivot="0.5,0" anchor="true" size="32,22" fontSize="14" color="#ffffff" align="center" text="默认"/>
+    <image id="n3_uzmj" name="select" src="uzmjkvqt" fileName="Images/item_skill_select.png" xy="29,2" pivot="0.5,0" anchor="true" size="56,56">
+      <gearDisplay controller="button" pages="1,5"/>
+      <relation target="" sidePair=""/>
+    </image>
+  </displayList>
+  <Button mode="Check"/>
+</component>

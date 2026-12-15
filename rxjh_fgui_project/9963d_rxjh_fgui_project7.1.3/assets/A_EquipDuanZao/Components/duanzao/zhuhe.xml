@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="500,580">
+  <controller name="additem" exported="true" pages="0,关闭选择框,1,打开选择装备框,2,打开选择幸运符框,3,打开选择提升道具框" selected="0"/>
+  <displayList>
+    <image id="n27_8v8x" name="n27" src="izp3d" fileName="Images/04duanzao/03.png" xy="77,31"/>
+    <image id="n28_8v8x" name="n28" src="izp3e" fileName="Images/04duanzao/012.png" xy="146,91"/>
+    <component id="n29_8v8x" name="xzequip" src="s04x13" fileName="Components/duanzao/item_select3.xml" xy="209,156" controller="c1,9,c3,0"/>
+    <component id="n30_8v8x" name="xzqhitem1" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="208,20" controller="c1,8,c3,0">
+      <gearDisplay controller="additem" pages="0,1,2,3"/>
+    </component>
+    <component id="n34_8v8x" name="qhbtn" src="izp3l" fileName="Components/tongyong/fangbtn.xml" xy="272,510" size="159,53">
+      <Button title="组 合"/>
+    </component>
+    <text id="n35_8v8x" name="costfont3" xy="140,243" pivot="0,1" size="226,26" visible="false" alpha="0" fontSize="18" color="#00ff00" align="center" autoSize="none" strokeColor="#000000" text="成功率加成：0%"/>
+    <text id="n36_8v8x" name="costfont4" xy="115,276" pivot="0,1" size="277,26" visible="false" alpha="0" fontSize="18" color="#ff0000" align="center" autoSize="none" strokeColor="#000000" text=""/>
+    <text id="n37_8v8x" name="costfont1" xy="164,422" pivot="0,1" size="227,26" visible="false" alpha="0" fontSize="18" color="#fcf1bf" autoSize="none" text="使用50元宝提升成功率"/>
+    <component id="n38_8v8x" name="ischeck" src="izp3j" fileName="Components/tongyong/checkBox.xml" xy="119,418" visible="false" alpha="0"/>
+    <text id="n39_8v8x" name="costfont2" xy="145,455" pivot="0,1" size="226,26" visible="false" fontSize="18" color="#fcf1bf" autoSize="none" text="消耗：             1000000"/>
+    <component id="n40_8v8x" name="costitem1" src="u13q2" fileName="Icons/CommonItem.xml" pkg="st7dgeqq" xy="204,457" size="27,27" visible="false"/>
+    <component id="n41_8v8x" name="btn_clear" src="izp3n" fileName="Components/tongyong/Bbtnlv.xml" xy="80,510">
+      <Button title="取 消"/>
+    </component>
+  </displayList>
+</component>

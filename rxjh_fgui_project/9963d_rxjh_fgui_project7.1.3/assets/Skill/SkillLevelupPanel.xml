@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750" extention="Slider">
+  <displayList>
+    <graph id="n3_hxmr" name="mask" xy="0,-1" size="1334,750" alpha="0.3" type="rect" lineSize="0" fillColor="#ff000000">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <component id="n0_hxmr" name="bg_batch" src="kra4vor" fileName="common/CommonBg.xml" pkg="st7dgeqq" xy="367,175" size="600,400">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <image id="n7_hxmr" name="arrow" src="jh3v1d" fileName="Images/skill_arrow2.png" xy="667,310" pivot="0.5,0.5" anchor="true" size="48,44" scale="1.8,1.8">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <graph id="n23_hxmr" name="text_bg" xy="910,420" pivot="0.5,0.5" anchor="true" size="60,30" alpha="0.5" type="rect" fillColor="#ff000000">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </graph>
+    <graph id="n21_hxmr" name="text_bg2" xy="725,480" pivot="0.5,0.5" anchor="true" size="230,30" alpha="0.5" type="rect" fillColor="#ff000000">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </graph>
+    <image id="n20_hxmr" name="arrow2" pkg="qvb3eryh" src="hxmr20" fileName="Images/skill_arrow3.png" xy="725,480" pivot="0.5,0.5" anchor="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n1_hxmr" name="icon_cur_bg" pkg="qvb3eryh" src="hxmr1u" fileName="Images/skill_icon_frame2.png" xy="500,310" pivot="0.5,0.5" anchor="true" size="100,100">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n2_hxmr" name="icon_next_bg" pkg="qvb3eryh" src="hxmr1u" fileName="Images/skill_icon_frame2.png" xy="830,310" pivot="0.5,0.5" anchor="true" size="100,100">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n4_hxmr" name="text_title" xy="667,190" pivot="0.5,0.5" anchor="true" size="100,34" font="ui://st7dgeqq9kdgkvpj" fontSize="24" color="#9aafbb" text="批量升级">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n15_hxmr" name="text_cur" xy="500,375" pivot="0.5,0.5" anchor="true" size="200,29" fontSize="20" color="#ece2b3" align="center" vAlign="middle" autoSize="none" text="名字">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n16_hxmr" name="text_next" xy="830,375" pivot="0.5,0.5" anchor="true" size="200,29" fontSize="20" color="#ece2b3" align="center" vAlign="middle" autoSize="none" text="名字">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n24_hxmr" name="text_level" xy="910,420" pivot="0.5,0.5" anchor="true" size="60,29" fontSize="20" color="#f1ffeb" align="center" vAlign="middle" autoSize="none" text="999">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <loader id="n12_hxmr" name="icon_cur" xy="500,310" pivot="0.5,0.5" anchor="true" size="80,80" align="center" vAlign="middle" fill="scale" useResize="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </loader>
+    <loader id="n13_hxmr" name="icon_next" xy="830,310" pivot="0.5,0.5" anchor="true" size="80,80" align="center" vAlign="middle" fill="scale" useResize="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </loader>
+    <component id="n8_hxmr" name="btn_close" src="fbc0v4o" fileName="common/btn_close.xml" pkg="st7dgeqq" xy="940,204">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n10_hxmr" name="btn_add" pkg="qvb3eryh" src="hxmr1x" fileName="Components/btn_addorminus.xml" xy="850,420" pivot="0.5,0.5" anchor="true" size="44,44">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n11_hxmr" name="btn_minus" pkg="qvb3eryh" src="hxmr1x" fileName="Components/btn_addorminus.xml" xy="485,420" pivot="0.5,0.5" anchor="true" size="44,44">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n25_mmi3" name="bar_level" src="mmi31r" fileName="Components/bar_level.xml" xy="667,420" pivot="0.5,0.5" anchor="true" size="320,30">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Slider value="50" max="100" min="1"/>
+    </component>
+    <text id="n19_hxmr" name="text_qigong" xy="560,480" pivot="0.5,0.5" anchor="true" size="100,29" fontSize="20" color="#9ecb50" align="center" vAlign="middle" autoSize="none" text="气功点：">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n17_hxmr" name="text_my" xy="660,480" pivot="0.5,0.5" anchor="true" size="100,29" fontSize="20" color="#75bcac" align="center" vAlign="middle" autoSize="none" text="999">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n18_hxmr" name="text_left" xy="790,480" pivot="0.5,0.5" anchor="true" size="100,29" fontSize="20" color="#75bcac" align="center" vAlign="middle" autoSize="none" text="999">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <image id="n22_hxmr" name="btn_up" src="mmi320" fileName="Images/skill_icon_frame2.png" xy="599,510">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+  </displayList>
+  <Slider/>
+</component>

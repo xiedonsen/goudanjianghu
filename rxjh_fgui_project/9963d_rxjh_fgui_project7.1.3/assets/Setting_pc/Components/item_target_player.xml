@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="282,36" extention="Label">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n29_uzmj" name="bg" src="gnrf6p" fileName="Images/ignore_monster_bg.png" xy="0,0" size="254,36">
+      <relation target="" sidePair="height-height,rightext-right"/>
+    </image>
+    <text id="n33_uzmj" name="title" xy="13,3" size="235,30" fontSize="12" color="#ffffff" vAlign="middle" autoSize="none" singleLine="true" text="练功师">
+      <relation target="" sidePair="height-height,rightext-right"/>
+    </text>
+    <component id="n40_n9tl" name="btn_add" src="gt7ckvrk" fileName="Components/btn_add.xml" xy="268,18" pivot="0.5,0.5" anchor="true" size="22,22">
+      <relation target="" sidePair="middle-middle,right-right"/>
+    </component>
+  </displayList>
+</component>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="718,476">
+  <controller name="page" pages="0,,3," selected="0">
+    <remark page="0" value="属性"/>
+    <remark page="1" value="装备"/>
+  </controller>
+  <controller name="attrtc" pages="0,,1," selected="0">
+    <remark page="0" value="隐藏"/>
+    <remark page="1" value="喂养"/>
+  </controller>
+  <controller name="iswear" pages="0,,1," selected="0">
+    <remark page="0" value="无穿戴灵兽召唤符"/>
+    <remark page="1" value="有穿戴灵兽召唤符"/>
+  </controller>
+  <controller name="showHHlist" pages="0,,1," selected="0">
+    <remark page="0" value="隐藏可幻化列表"/>
+    <remark page="1" value="显示可幻化列表"/>
+  </controller>
+  <displayList>
+    <component id="n97_rdgb" name="bg" src="emvcm" fileName="common/CommonBg.xml" pkg="qa9a7rit" xy="0,0" size="718,476">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n56_swkl" name="n56" xy="310,7" pivot="0.5,0.5" size="32,22" font="SimHei" fontSize="14" color="#ffffff" align="center" vAlign="middle" text="灵兽">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <image id="n66_lg98" name="n66" src="m0m21x" fileName="Images/newattr/01.png" xy="5,40" size="642,428">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n67_lg98" name="n67" src="m0m220" fileName="Images/newattr/014.png" xy="7,38" size="150,427">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <list id="n68_lg98" name="petList" xy="8,38" size="150,429" overflow="scroll" defaultItem="ui://ty1r2y5fm0m20" autoClearItems="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <image id="n69_lg98" name="n69" src="m0m21z" fileName="Images/newattr/015.png" xy="488,34" size="225,433">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n70_lg98" name="n70" src="m0m227" fileName="Images/newattr/07.png" xy="200,53">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n71_lg98" name="petname" xy="289,59" pivot="0.5,0.5" size="60,22" font="SimHei" fontSize="14" color="#ffff00" align="center" vAlign="middle" text="宠物名字">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <image id="n72_lg98" name="n72" src="m0m22c" fileName="Images/newattr/02.png" xy="176,338" size="288,83">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <graph id="n73_lg98" name="graph_pet" xy="315,353" pivot="0.5,0.5" anchor="true" size="100,100" blend="screen">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </graph>
+    <component id="n74_lg98" name="panel_touch" src="ilk5vnm" fileName="Node.xml" pkg="o8ixb2zy" xy="226,137" size="188,275">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n99_n4ap" name="btn_help" src="fbc0v4p" fileName="common/btn_help.xml" pkg="st7dgeqq" xy="465,73" size="20,20">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n75_lg98" name="n12" src="m0m2c" fileName="Components/shuxing/wyitem.xml" xy="206,95">
+      <gearDisplay controller="iswear" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n86_lg98" name="btn_pet" src="m0m2g" fileName="Components/shuxing/btn_zong.xml" xy="261,430" size="100,30">
+      <gearDisplay controller="iswear" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="召 唤" titleColor="#ffffff" titleFontSize="14"/>
+    </component>
+    <component id="n93_k8bw" name="attr_panl" src="m0m25q" fileName="attrPanl.xml" xy="485,34" size="225,437">
+      <gearDisplay controller="page" pages="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n90_mawg" name="equip_panl" src="m0m25r" fileName="equipPanl.xml" xy="495,39" size="210,429">
+      <gearDisplay controller="page" pages="3"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <list id="n58_kdof" name="List_Page" xy="709,28" size="28,348" scroll="horizontal" margin="4,2,6,0" lineGap="3" colGap="2" defaultItem="ui://ty1r2y5fm0m25u" align="right" selectionController="page">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item title="属性"/>
+      <item title="装备"/>
+    </list>
+    <loader id="n76_lg98" name="di15" xy="171,192" size="48,48" group="n94_h8of" aspect="true" url="ui://fgihxfyel2uigh" fill="scaleFree"/>
+    <loader id="n77_lg98" name="di16" xy="170,280" size="48,48" group="n94_h8of" url="ui://fgihxfyel2uigh" fill="scaleFree"/>
+    <loader id="n78_lg98" name="di17" xy="420,190" size="48,48" group="n94_h8of" aspect="true" url="ui://fgihxfyel2uigh" fill="scaleFree"/>
+    <loader id="n79_lg98" name="di18" xy="420,280" size="48,48" group="n94_h8of" aspect="true" url="ui://fgihxfyel2uigh" fill="scaleFree"/>
+    <component id="n80_lg98" name="equip0" src="m0m22" fileName="Components/shuxing/equipItem.xml" xy="170,190" pivot="0.5,0.5" group="n94_h8of" scale="0.8,0.8"/>
+    <component id="n81_lg98" name="equip1" src="m0m22" fileName="Components/shuxing/equipItem.xml" xy="170,280" pivot="0.5,0.5" group="n94_h8of" scale="0.8,0.8"/>
+    <component id="n82_lg98" name="equip2" src="m0m22" fileName="Components/shuxing/equipItem.xml" xy="420,190" pivot="0.5,0.5" group="n94_h8of" scale="0.8,0.8"/>
+    <component id="n83_lg98" name="equip3" src="m0m22" fileName="Components/shuxing/equipItem.xml" xy="420,280" pivot="0.5,0.5" group="n94_h8of" scale="0.8,0.8"/>
+    <group id="n94_h8of" name="n94" xy="170,190" size="298,138" advanced="true">
+      <gearDisplay controller="iswear" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </group>
+    <component id="n95_j9zz" name="hhbtn" src="m0m2k" fileName="Components/hhbtn.xml" xy="166,51" size="30,30" aspect="true">
+      <gearDisplay controller="iswear" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n96_j9zz" name="panl_hhlist" src="m0m2l" fileName="Components/panl_hhlist.xml" xy="0,0" size="718,476">
+      <gearDisplay controller="showHHlist" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n98_rdgb" name="btn_close" src="emvc8" fileName="common/btn_close.xml" pkg="qa9a7rit" xy="698,19">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+  </displayList>
+</component>

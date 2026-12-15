@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="44,44" extention="Button">
+  <controller name="button" pages="0,up,1,down" selected="0"/>
+  <controller name="BagItemType" pages="0,empty,1,item" selected="0"/>
+  <displayList>
+    <image id="n3_q9ls" name="n3" src="emvc3r" fileName="image/icon_item1.png" pkg="qa9a7rit" xy="0,0" size="44,44">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <component id="n18_ljsg" name="ContentItem" src="ilk5vnm" fileName="Node.xml" pkg="o8ixb2zy" xy="0,0" size="44,44">
+      <gearDisplay controller="BagItemType" pages="1"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </component>
+    <image id="n4_s6ej" name="Lock" src="emvc45" fileName="image/lock.png" pkg="qa9a7rit" xy="12,13" size="20,17" aspect="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+  </displayList>
+  <Button mode="Radio"/>
+</component>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750" designImage="ui://np2le5vgudpo5" designImageAlpha="100">
+  <displayList>
+    <graph id="n3_udpo" name="n3" xy="455,115" size="429,522" group="n24_udpo" type="rect" lineSize="0" fillColor="#ff224a45"/>
+    <image id="n8_udpo" name="n8" src="udpo1" fileName="Images/04.png" xy="453,591" group="n22_udpo"/>
+    <image id="n9_udpo" name="n9" src="udpoc" fileName="Images/010.png" xy="468,603" group="n11_udpo"/>
+    <text id="n10_udpo" name="n10" xy="486,595" size="49,32" group="n11_udpo" fontSize="22" color="#0b0a03" letterSpacing="1" text="流畅"/>
+    <group id="n11_udpo" name="n11" xy="468,595" size="66,32" group="n22_udpo"/>
+    <image id="n12_udpo" name="n12" src="udpob" fileName="Images/011.png" xy="543,603" group="n14_udpo"/>
+    <text id="n13_udpo" name="n13" xy="560,595" size="49,32" group="n14_udpo" fontSize="22" color="#0b0a03" letterSpacing="1" text="繁忙"/>
+    <group id="n14_udpo" name="n14" xy="543,595" size="66,32" group="n22_udpo"/>
+    <image id="n15_udpo" name="n15" src="udpoa" fileName="Images/012.png" xy="616,603" group="n17_udpo"/>
+    <text id="n16_udpo" name="n16" xy="633,595" size="49,32" group="n17_udpo" fontSize="22" color="#0b0a03" letterSpacing="1" text="爆满"/>
+    <group id="n17_udpo" name="n17" xy="616,595" size="66,32" group="n22_udpo"/>
+    <image id="n18_udpo" name="n18" src="udpo9" fileName="Images/013.png" xy="689,603" group="n20_udpo"/>
+    <text id="n19_udpo" name="n19" xy="706,595" size="49,32" group="n20_udpo" fontSize="22" color="#0b0a03" letterSpacing="1" text="维护"/>
+    <group id="n20_udpo" name="n20" xy="689,595" size="66,32" group="n22_udpo"/>
+    <component id="n21_udpo" name="btn_srv_workload" src="udpoq" fileName="Components/btn_refresh_lines.xml" xy="769,591" group="n22_udpo"/>
+    <group id="n22_udpo" name="n22" xy="453,591" size="432,44" group="n24_udpo"/>
+    <list id="n23_udpo" name="list_line" xy="460,137" pivot="0.5,0" size="415,454" group="n24_udpo" layout="flow_hz" overflow="scroll" lineGap="6" defaultItem="ui://np2le5vgudpop" align="center" autoClearItems="true">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <image id="n1_udpo" name="n1" src="udpo3" fileName="Images/02.png" xy="345,74" group="n24_udpo"/>
+    <text id="n4_udpo" name="title" xy="599,89" size="136,34" group="n24_udpo" fontSize="24" color="#f8f0c2" letterSpacing="12" bold="true" strokeColor="#2b0200" strokeSize="2" text="选择路线"/>
+    <group id="n24_udpo" name="root" xy="345,74" size="617,577" advanced="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </group>
+    <component id="n25_udpo" name="btn_back" src="udpokvqn" fileName="Components/btn_back.xml" xy="19,11">
+      <relation target="" sidePair="left-left,top-top"/>
+    </component>
+    <component id="n27_udpo" name="btn_enter" src="udpokvq2" fileName="Components/btn_enter.xml" xy="588,668" size="158,53">
+      <relation target="n24_udpo" sidePair="center-center,top-bottom"/>
+      <Button title="进  入"/>
+    </component>
+  </displayList>
+</component>

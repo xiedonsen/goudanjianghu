@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="399,82" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n5_udpo" name="bg" src="udpo2" fileName="Images/03.png" xy="0,0"/>
+    <image id="n9_q2lz" name="bg_selected" src="q2lzkvqq" fileName="Images/03_selected.png" xy="0,0">
+      <gearDisplay controller="button" pages="1,3"/>
+    </image>
+    <text id="n6_udpo" name="name" xy="8,25" size="153,32" fontSize="22" color="#0b0a03" letterSpacing="1" text="[热血江湖-1线]"/>
+    <list id="n7_udpo" name="list" xy="206,26" size="181,31" layout="row" selectionMode="none" overflow="hidden" colGap="1" defaultItem="ui://np2le5vgudpoo">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <image id="n8_udpo" name="n8" src="q2lzkvqr" fileName="Images/选中框九宫2.png" xy="-8,-8" size="415,98">
+      <gearDisplay controller="button" pages="1,3"/>
+    </image>
+  </displayList>
+  <Button mode="Check"/>
+</component>

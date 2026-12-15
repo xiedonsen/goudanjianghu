@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="73,73">
+  <controller name="c2" pages="0,可添加物品,1,不可添加物品" selected="1"/>
+  <displayList>
+    <image id="n0_o4l6" name="n0" src="ler34k" fileName="Images/04duanzao/kuangdi1.png" xy="36,36" pivot="0.5,0.5" anchor="true"/>
+    <image id="n2_o4l6" name="n4" src="ler34p" fileName="Images/04duanzao/jia2.png" xy="36,36" pivot="0.5,0.5" anchor="true">
+      <gearDisplay2 controller="c2" pages="0" condition="0"/>
+    </image>
+    <image id="n6_fovl" name="n6" src="fovl6p" fileName="Images/zhizhao/suo.png" xy="10,23">
+      <gearDisplay controller="c2" pages="1"/>
+    </image>
+    <component id="n5_o4l6" name="itemRoot" src="ger553" fileName="Components/tongyong/itemRoot.xml" xy="2,3" size="66,66">
+      <gearDisplay controller="c2" pages="0"/>
+    </component>
+    <text id="n7_s9up" name="num" xy="0,50" size="73,22" fontSize="12" color="#ffffff" align="right" vAlign="bottom" autoSize="shrink" strokeColor="#000000" singleLine="true" autoClearText="true" text="">
+      <gearDisplay controller="c2" pages="0"/>
+    </text>
+  </displayList>
+</component>

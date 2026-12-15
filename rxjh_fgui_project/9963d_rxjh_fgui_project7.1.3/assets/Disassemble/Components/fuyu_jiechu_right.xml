@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="500,580">
+  <displayList>
+    <image id="n24_bv06" name="n24" src="vf8c4" fileName="Images/rightbg.png" xy="38,12"/>
+    <text id="n_tip" name="tip_text" xy="60,24" size="380,24" fontSize="16" color="#fcf1bf" align="center" autoSize="none" text="选择要解除赋予属性的装备"/>
+    <component id="n26_ouy5" name="xzequip" src="bv06klm" fileName="Components/item_select.xml" xy="215,202" visible="false"/>
+    <text id="n49_cost3" name="costfont3" xy="52,340" size="396,26" fontSize="18" color="#00ff00" align="center" autoSize="none" strokeColor="#000000" text="成功率：100%"/>
+    <component id="n25_btn" name="qhbtn" src="bv06klk" fileName="Components/tybtn1.xml" xy="171,516">
+      <Button title="确定解除"/>
+    </component>
+  </displayList>
+</component>

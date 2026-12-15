@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750" opaque="false">
+  <displayList>
+    <component id="n0_uaaz" name="PlayerIcon" src="dssq1a" fileName="common/CommonPlayerFrame.xml" pkg="st7dgeqq" xy="300,138" size="70,70" aspect="true">
+      <relation target="" sidePair="left-left,top-top"/>
+    </component>
+    <graph id="n3_12xjn" name="Text_bg" xy="305,190" size="30,14" alpha="0.8" touchable="false" type="rect" fillColor="#ff000000">
+      <relation target="" sidePair="left-left,top-top"/>
+    </graph>
+    <text id="n2_uaaz" name="Text_level" xy="302,185" size="36,24" fontSize="15" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="9999">
+      <relation target="" sidePair="left-left,top-top"/>
+    </text>
+    <component id="n9_fx6d" name="btn_close" src="rrqifvds" fileName="Components/Target/TargetClose.xml" xy="370,143" pivot="0.5,0.5" anchor="true"/>
+    <image id="n6_l0x6" name="bar_bg" src="k5e7v9i" fileName="Images/Target/main_target_hp_bg_9.png" xy="300,208" size="70,12" group="n8_l0x6">
+      <relation target="" sidePair="left-left,top-top"/>
+    </image>
+    <component id="n5_l0x6" name="ProgressBar_hp" src="o6ikv5o" fileName="ProgressBar.xml" pkg="o8ixb2zy" xy="301,209" size="68,10" group="n8_l0x6" touchable="false">
+      <relation target="" sidePair="left-left,top-top"/>
+      <ProgressBar value="100" max="100"/>
+      <property target="bar" propertyId="1" value="ui://zj419n3dk5e7v9h"/>
+    </component>
+    <text id="n7_l0x6" name="Text_hp" xy="300,204" size="70,19" group="n8_l0x6" visible="false" fontSize="12" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="9999">
+      <relation target="" sidePair="left-left,top-top"/>
+    </text>
+    <group id="n8_l0x6" name="Player_hp" xy="300,204" size="70,19" advanced="true"/>
+  </displayList>
+</component>

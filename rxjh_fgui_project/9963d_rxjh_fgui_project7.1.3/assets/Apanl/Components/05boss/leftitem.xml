@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="264,100" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="3"/>
+  <displayList>
+    <component id="n7_knfx" name="itemRoot2" src="ger553" fileName="Components/tongyong/itemRoot.xml" xy="0,0" size="264,100"/>
+    <component id="n5_n22n" name="itemRoot" src="ger553" fileName="Components/tongyong/itemRoot.xml" xy="11,13" size="72,72"/>
+    <image id="n9_p6qf" name="n0" src="p6qfat" fileName="Images/05boss/头像底-未选中.png" xy="0,0" size="264,100">
+      <gearDisplay controller="button" pages=""/>
+    </image>
+    <image id="n10_p6qf" name="n10" src="p6qfau" fileName="Images/05boss/头像底-选中.png" xy="0,0" size="264,100">
+      <gearDisplay controller="button" pages="1,3"/>
+    </image>
+    <text id="n11_p6qf" name="level" xy="91,52" size="66,34" fontSize="24" color="#80a185" align="center" vAlign="middle" text="LV.70">
+      <gearColor controller="button" default="#80a185,#000000"/>
+    </text>
+    <component id="n16_seto" name="name" src="jq787b" fileName="Components/zhizhao/ScrollText.xml" xy="92,12" size="165,34">
+      <gearColor controller="button" pages="0,1,3" values="#80a185|#f6cd2b|#f6cd2b" default="#80a185"/>
+      <Label titleColor="#f6cd2b" titleFontSize="24"/>
+    </component>
+    <component id="n15_p6qf" name="head" src="p6qfb7" fileName="Components/05boss/show_head.xml" xy="11,13" size="72,72"/>
+  </displayList>
+  <Button mode="Check"/>
+</component>

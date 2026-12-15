@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="70,28" pivot="0.5,0.5" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n0_kwu7" name="n0" src="dn9zfvmk" fileName="Images/Bottom/AboveChat/btn_red.png" xy="0,0" size="70,28">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <text id="n1_kwu7" name="btn_text" xy="12,-1" size="48,26" fontSize="18" color="#e5e2e2" letterSpacing="5" autoSize="none" text="按钮"/>
+  </displayList>
+  <Button downEffect="scale" downEffectValue="0.8"/>
+</component>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1024,768" opaque="false" designImageLayer="1">
+  <controller name="tog" pages="0,,1,,2,,3," selected="0"/>
+  <displayList>
+    <component id="n57_sv8g" name="bg" src="emvcm" fileName="common/CommonBg.xml" pkg="qa9a7rit" xy="512,384" pivot="0.5,0.5" anchor="true" size="676,432">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <image id="n58_sv8g" name="bg1" src="emvc5b" fileName="image/black_bg.png" pkg="qa9a7rit" xy="185,210" size="115,380">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n59_sv8g" name="bg2" src="emvc5b" fileName="image/black_bg.png" pkg="qa9a7rit" xy="305,245" size="535,305"/>
+    <component id="n102_help" name="btn_help" src="vjv7r" fileName="Components/btn_help.xml" pkg="y890q37s" xy="796,175" size="24,24">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n60_sv8g" name="btn_close" src="emvc8" fileName="common/btn_close.xml" pkg="qa9a7rit" xy="839,186">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n4_itla" name="text_title" xy="512,188" pivot="0.5,0.5" anchor="true" size="52,24" font="ui://qa9a7ritrqwtkvph" fontSize="16" color="#9aafbb" text="排行榜">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <list id="n6_itla" name="tree_list" xy="185,215" size="115,370" layout="flow_vt" overflow="scroll" lineGap="4" align="center" autoClearItems="true" treeView="true" indent="15" clickToExpand="1">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item url="ui://vccyhmfwitlam" level="0"/>
+      <item url="ui://vccyhmfwid4uy" level="1"/>
+      <item url="ui://vccyhmfwid4uy" level="1"/>
+      <item url="ui://vccyhmfwid4uy" level="1"/>
+      <item url="ui://vccyhmfwitlam" level="0"/>
+      <item url="ui://vccyhmfwid4uy" level="1"/>
+      <item url="ui://vccyhmfwid4uy" level="1"/>
+      <item url="ui://vccyhmfwid4uy" level="1"/>
+    </list>
+    <list id="n7_itla" name="list_type" xy="305,215" size="531,28" layout="row" overflow="scroll" scroll="horizontal" defaultItem="ui://vccyhmfwitlan" autoClearItems="true">
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <image id="n100_st01" name="img_rank_curtain" src="rlcq1a" fileName="Images/bg0.png" xy="310,248" size="525,132"/>
+    <image id="n100_st02" name="img_rank_podium" src="rlcq1b" fileName="Images/bjt.png" xy="395,312" size="355,72"/>
+    <graph id="n100_st22" name="graph_model2" xy="491,349" pivot="0.5,1" anchor="true" size="56,68" blend="screen" lineColor="#00000000" fillColor="#00ffffff"/>
+    <graph id="n100_st21" name="graph_model1" xy="571,336" pivot="0.5,1" anchor="true" size="64,78" blend="screen" lineColor="#00000000" fillColor="#00ffffff"/>
+    <graph id="n100_st23" name="graph_model3" xy="655,350" pivot="0.5,1" anchor="true" size="56,68" blend="screen" lineColor="#00000000" fillColor="#00ffffff"/>
+    <text id="n100_st11" name="text_top2_name" xy="490,268" pivot="0.5,0.5" anchor="true" size="90,18" fontSize="11" color="#ffffff" align="center" vAlign="middle" autoSize="shrink" strokeColor="#000000" text=""/>
+    <text id="n100_st12" name="text_top1_name" xy="573,252" pivot="0.5,0.5" anchor="true" size="100,18" fontSize="12" color="#ffd83c" align="center" vAlign="middle" autoSize="shrink" strokeColor="#000000" text=""/>
+    <text id="n100_st13" name="text_top3_name" xy="658,270" pivot="0.5,0.5" anchor="true" size="90,18" fontSize="11" color="#ffffff" align="center" vAlign="middle" autoSize="shrink" strokeColor="#000000" text=""/>
+    <text id="n101_snap" name="text_snap_hint" xy="572,536" pivot="0.5,0.5" anchor="true" size="520,25" fontSize="10" color="#ffd83c" align="center" vAlign="middle" autoSize="shrink" strokeColor="#000000" text=""/>
+    <image id="n53_v75j" name="bg4" src="v75j16" fileName="Images/rank_top.png" xy="310,388" size="525,30"/>
+    <text id="n40_nsq9" name="text_info_rank" xy="345,403" pivot="0.5,0.5" anchor="true" size="60,20" fontSize="12" color="#f1ffeb" align="center" vAlign="middle" autoSize="none" text="排名"/>
+    <list id="n39_nsq9" name="list_title" xy="380,388" size="455,30" touchable="false" layout="row" selectionMode="none" overflow="scroll" scroll="horizontal" defaultItem="ui://vccyhmfwnsq9z" autoClearItems="true">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <list id="n8_itla" name="list_rank" xy="310,418" size="525,122" overflow="scroll" lineGap="2" defaultItem="ui://vccyhmfwitlao" autoClearItems="true">
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <component id="n47_pl2t" name="btn_arrow" src="pl2t13" fileName="Components/btn_arrow.xml" xy="835,418" size="24,122"/>
+    <group id="n44_nsq9" name="panel_self" xy="308,553" size="525,40" advanced="true"/>
+    <image id="n54_v75j" name="item_me" src="v75j15" fileName="Images/rank_bottom.png" xy="308,553" size="525,40" group="n44_nsq9"/>
+    <text id="n14_qpwo" name="text_myRank" xy="343,573" pivot="0.5,0.5" anchor="true" size="65,24" group="n44_nsq9" fontSize="12" color="#f1ffeb" align="center" autoSize="none" strokeColor="#000000" text="0"/>
+    <list id="n41_nsq9" name="list_self" xy="378,553" size="455,40" group="n44_nsq9" touchable="false" layout="row" selectionMode="none" overflow="scroll" scroll="horizontal" defaultItem="ui://vccyhmfwnsq9z" autoClearItems="true">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <component id="n100_st31" name="btn_stage_toggle" src="rlcq1c" fileName="Components/btn_stage_toggle.xml" xy="186,549" size="110,34"/>
+    <component id="n27_path" name="Node_attach" src="ilk5vnm" fileName="Node.xml" pkg="o8ixb2zy" xy="19,705" size="0,0">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+  </displayList>
+</component>

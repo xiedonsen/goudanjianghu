@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="772,40">
+  <displayList>
+    <image id="n9_jait" name="n9" src="uaxwi" fileName="Images/02.png" xy="0,0" size="772,40"/>
+    <text id="n1_h138" name="name" xy="95,0" size="100,40" fontSize="24" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="姓名"/>
+    <text id="n2_h138" name="lv" xy="225,1" size="100,40" fontSize="24" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="等级"/>
+    <text id="n3_h138" name="guildName" xy="350,0" size="100,40" fontSize="24" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="门派"/>
+    <text id="n8_h138" name="n8" xy="535,0" size="131,40" fontSize="24" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="操作"/>
+    <image id="n10_jait" name="n10" src="uaxws" fileName="Images/标题栏-分割线.png" xy="209,0" size="2,40"/>
+    <image id="n11_jait" name="n11" src="uaxws" fileName="Images/标题栏-分割线.png" xy="336,0" size="2,40"/>
+    <image id="n12_jait" name="n12" src="uaxws" fileName="Images/标题栏-分割线.png" xy="474,0" size="2,40"/>
+  </displayList>
+</component>

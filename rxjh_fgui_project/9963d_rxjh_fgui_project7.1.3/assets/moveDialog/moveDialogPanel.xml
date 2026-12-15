@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1344,750">
+  <displayList>
+    <component id="n0_vf8c" name="n0" src="kra4vor" fileName="common/CommonBg.xml" pkg="st7dgeqq" xy="643,386" pivot="0.5,0.5" anchor="true" size="264,582"/>
+    <component id="n1_vf8c" name="closeBtn" src="fbc0v4o" fileName="common/btn_close.xml" pkg="st7dgeqq" xy="747,125"/>
+    <component id="n2_vf8c" name="searchView" src="vf8cvp3" fileName="Component/searchView.xml" xy="517,148" size="246,40"/>
+    <list id="n3_vf8c" name="list" xy="520,197" size="242,385" overflow="scroll" lineGap="3" defaultItem="ui://pn495nvrvf8c1" autoClearItems="true">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <component id="n4_vf8c" name="qd" src="vf8cvp6" fileName="Component/btn_red.xml" xy="644,601" size="120,50">
+      <Button title="确定" selectedTitle="确定"/>
+    </component>
+    <component id="n5_vf8c" name="qx" src="vf8cvp5" fileName="Component/btn_lv.xml" xy="521,601" size="120,50">
+      <Button title="确定" selectedTitle="确定"/>
+    </component>
+    <text id="n6_vf8c" name="n6" xy="647,604" size="120,45" fontSize="20" color="#00ff00" align="center" vAlign="middle" autoSize="none" text="确定"/>
+    <text id="n7_vf8c" name="n7" xy="524,602" size="110,48" fontSize="20" color="#ff0000" align="center" vAlign="middle" autoSize="none" text="取消"/>
+    <text id="n8_vf8c" name="textName" xy="551,108" size="178,29" fontSize="20" color="#ffffff" align="center" autoSize="none" text="物品名称"/>
+  </displayList>
+</component>

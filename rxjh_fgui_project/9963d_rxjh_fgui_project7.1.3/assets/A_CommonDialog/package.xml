@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="xe10uyxb">
+  <resources>
+    <component id="mxsa0" name="XSCommonDialog.xml" path="/" exported="true"/>
+    <component id="mxsa1" name="fangbtn.xml" path="/Components/tongyong/"/>
+    <image id="mxsa2" name="btn_hong.png" path="/Images/0tongyong/" scale="9grid" scale9grid="16,13,32,26"/>
+    <component id="mxsa3" name="Bbtnlv.xml" path="/Components/tongyong/"/>
+    <image id="mxsa4" name="btn_lv.png" path="/Images/0tongyong/" scale="9grid" scale9grid="39,13,78,26"/>
+    <component id="mxsa5" name="itemkuang2.xml" path="/Components/tongyong/"/>
+    <image id="mxsa6" name="kuangdi2.png" path="/Images/04duanzao/" scale="9grid" scale9grid="8,8,16,16" duplicatePadding="true"/>
+    <component id="mxsa7" name="itemRoot.xml" path="/Components/tongyong/"/>
+    <component id="mxsa8" name="campPanl.xml" path="/" exported="true"/>
+    <image id="mxsa9" name="jindutiao2.png" path="/Images/0tongyong/" scale="9grid" scale9grid="50,3,100,6"/>
+    <image id="mxsaa" name="转职_正邪底.png" path="/Images/08camp/"/>
+    <image id="mxsab" name="正派旗子.png" path="/Images/08camp/"/>
+    <image id="mxsac" name="邪派旗子.png" path="/Images/08camp/"/>
+    <component id="mxsad" name="btn_xie.xml" path="/Components/08camp/"/>
+    <image id="mxsae" name="加入邪派-按钮.png" path="/Images/08camp/"/>
+    <component id="mxsaf" name="btn_zeng.xml" path="/Components/08camp/"/>
+    <image id="mxsag" name="加入正派-按钮.png" path="/Images/08camp/"/>
+    <image id="mxsah" name="正 派.png" path="/Images/08camp/"/>
+    <image id="mxsai" name="邪 派.png" path="/Images/08camp/"/>
+    <image id="mxsaj" name="奖励底.png" path="/Images/08camp/"/>
+    <image id="mxsak" name="任务奖励.png" path="/Images/08camp/"/>
+    <component id="mxsal" name="gxhdpanl2.xml" path="/Components/zhizhao/"/>
+    <component id="mxsam" name="kongbg.xml" path="/Components/tongyong/"/>
+    <image id="mxsan" name="gxhddi.png" path="/Images/0tongyong/"/>
+    <image id="mxsao" name="gxhd.png" path="/Images/0tongyong/"/>
+    <component id="mxsap" name="closebtn_yuan.xml" path="/Components/tongyong/"/>
+    <image id="mxsaq" name="close_yuan.png" path="/Images/0tongyong/"/>
+    <component id="eutgr" name="checkBox.xml" path="/Components/tongyong/"/>
+    <image id="eutgs" name="kuangdi2(1).png" path="/Images/04duanzao/" scale="9grid" scale9grid="8,8,16,16" duplicatePadding="true"/>
+    <image id="eutgt" name="gou.png" path="/Images/04duanzao/"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

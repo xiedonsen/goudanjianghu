@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="800,600">
+  <displayList>
+    <image id="n16_qt54" name="n16" src="qt54b" fileName="Images/1.png" xy="61,24">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n17_qt54" name="n17" src="qt54c" fileName="Images/2.png" xy="305,214" size="240,45">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n4_9sl9" name="n4" xy="313,220" size="225,34" font="ui://qa9a7ritrqwtkvph" fontSize="15" vAlign="middle" autoSize="none" text="" input="true" prompt="输入玩家名(不填默认自己)">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <image id="n18_qt54" name="n18" src="qt54c" fileName="Images/2.png" xy="320,277" size="62,63" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n19_qt54" name="n19" src="qt54c" fileName="Images/2.png" xy="467,277" size="62,63" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <component id="n5_9sl9" name="zbitemRoot_1" src="9sl91" fileName="Components/itemRoot.xml" xy="212,282" size="56,61" visible="false" touchable="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n6_9sl9" name="zbitemRoot_2" src="9sl91" fileName="Components/itemRoot.xml" xy="323,283" size="56,52" visible="false" touchable="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n7_9sl9" name="zbitemRoot_3" src="9sl91" fileName="Components/itemRoot.xml" xy="471,282" size="56,55" visible="false" touchable="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n9_fnel" name="zbitemRoot_4" src="fnel5" fileName="Components/TitleSFX1.xml" xy="134,373" visible="false" touchable="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n11_fnel" name="zbitemRoot_5" src="fnel6" fileName="Components/TitleSFX2.xml" xy="321,377" visible="false" touchable="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n12_fnel" name="zbitemRoot_6" src="fnel8" fileName="Components/TitleSFX3.xml" xy="540,374" visible="false" touchable="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n10_fnel" name="n10" xy="209,130" size="424,42" fontSize="30" color="#ffff00" align="center" vAlign="middle" strokeColor="#000000" text="会根据玩家职业发放不同的装备">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n14_v7yi" name="zbitemRoot_7" src="v7yia" fileName="Components/txtret.xml" xy="375,289">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n15_qt54" name="btn_close" src="qt54g" fileName="Components/btn_close.xml" xy="700,46">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <richtext id="n20_jaol" name="n20" xy="554,293" size="96,33" fontSize="23" color="#ffff00" strokeColor="#000000" text="金服抽奖">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </richtext>
+  </displayList>
+  <transition name="t0">
+    <item time="0" type="Alpha" target="n10_fnel" tween="true" startValue="0" endValue="1" duration="5"/>
+    <item time="0" type="Alpha" target="n11_fnel" tween="true" startValue="0" endValue="0" duration="11"/>
+    <item time="0" type="Alpha" target="n12_fnel" tween="true" startValue="0" endValue="0" duration="17"/>
+    <item time="0" type="Alpha" target="n5_9sl9" tween="true" startValue="0" endValue="1" duration="12"/>
+    <item time="0" type="Alpha" target="n6_9sl9" tween="true" startValue="0" endValue="1" duration="12"/>
+    <item time="0" type="Alpha" target="n7_9sl9" tween="true" startValue="0" endValue="1" duration="12"/>
+    <item time="0" type="Alpha" target="n9_fnel" tween="true" startValue="0" endValue="1" duration="10"/>
+    <item time="0" type="XY" target="n10_fnel" tween="true" startValue="204,54" endValue="204,112" duration="6"/>
+    <item time="0" type="XY" target="n5_9sl9" tween="true" startValue="394,263" endValue="306,263" duration="13"/>
+    <item time="0" type="XY" target="n7_9sl9" tween="true" startValue="396,263" endValue="484,263" duration="13"/>
+    <item time="11" type="Alpha" target="n11_fnel" tween="true" startValue="0" endValue="1" duration="5"/>
+    <item time="17" type="Alpha" target="n12_fnel" tween="true" startValue="0" endValue="1" duration="6"/>
+  </transition>
+</component>

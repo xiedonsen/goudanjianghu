@@ -1,0 +1,208 @@
+local config = {
+    [1] = {
+        content = [[<font color='#ffffff'>本服组队规则一览</font><br>
+<font color='#cccccc'>▎参与条件</font><br>
+· 队友须<font color='#00ff00'>在线</font>，且与击杀者在<font color='#00ff00'>同一张地图</font><br>
+· 同图在线不足 <font color='#00ff00'>2</font> 人：仅击杀者获得收益，<font color='#ff0000'>无</font>人数经验加成<br><br>
+
+<font color='#cccccc'>▎人数经验加成</font><br>
+<font color='#ffffff'>2人组队加成</font>　<font color='#00ff00'>1%</font><br>
+<font color='#ffffff'>3人组队加成</font>　<font color='#00ff00'>5%</font><br>
+<font color='#ffffff'>4人组队加成</font>　<font color='#00ff00'>10%</font><br>
+<font color='#ffffff'>5人组队加成</font>　<font color='#00ff00'>15%</font><br>
+<font color='#ffffff'>6人组队加成</font>　<font color='#00ff00'>20%</font><br>
+<font color='#ffffff'>7人组队加成</font>　<font color='#00ff00'>25%</font><br>
+<font color='#ffffff'>8人组队加成</font>　<font color='#00ff00'>30%</font><br><br>
+<font color='#ffff00'>一、侠侣加成（举案齐眉）</font><br>
+· 已婚且侠侣<font color='#00ff00'>在线</font>、<font color='#00ff00'>同队</font>、<font color='#00ff00'>同图</font>时生效<br>
+· 本人分到的经验 <font color='#00ff00'>+10%</font>，本人爆率 <font color='#00ff00'>+10%</font><br>
+· 队伍中多对情侣各自计算，<font color='#00ff00'>不互相叠加</font>全队加成<br>
+<font color='#ffff00'>二、医生职业额外加成</font><br>
+· 同图在线队伍中有医生时：经验总池在人数加成上<font color='#00ff00'>再 +5%</font>，然后<font color='#00ff00'>全队平分</font><br>
+· <font color='#00ff00'>不随医生人数叠加</font>（例：8 人无医生 +30%；有医生 +35%）<br>
+· 医生特殊加成<font color='#ff0000'>爆率 +2%</font>（仅医生，离队后恢复）<br>
+
+<font color='#ffff00'>三、等级限制</font><br>
+· 邀请组队、申请入队：双方等级差超过 <font color='#ff0000'>21级</font> 无法组队<br>
+· 升级后若队内最高与最低等级差超过 <font color='#ff0000'>21级</font>，将<font color='#ff0000'>自动退队</font><br><br>
+
+<font color='#ffff00'>四、好友免审批入队</font><br>
+· 队长在组队设置中开启「好友通过」后，<font color='#00ff00'>好友申请</font>可直接入队<br>
+· 主动离队 / 被踢后，该设置对<font color='#00ff00'>离队者</font>会重置<br><br>
+
+<font color='#ffff00'>五、职业人数限制（刀客 / 弓手）</font><br>
+· 队伍中<font color='#00ff00'>在线</font>刀客、弓手各最多 <font color='#00ff00'>3</font> 人；<font color='#00ff00'>离线不计</font><br>
+· 已满 3 人时，同职业<font color='#ff0000'>无法再入队</font><br>
+· 在线同职业超过 3 人：全队<font color='#ff0000'>无经验、无掉落</font>；登录超限<font color='#ff0000'>强制退队</font><br><br>
+
+<font color='#ffff00'>六、任务杀怪共享</font><br>
+· 同队、<font color='#00ff00'>同图</font>、<font color='#00ff00'>在线</font>时，队友击杀的怪物可计入你的<font color='#00ff00'>杀怪任务进度</font><br>
+· 须已接取对应杀怪任务，且任务未完成；每人独立判定任务概率<br>
+· <font color='#ff0000'>不共享</font>「杀怪掉落任务道具」类进度，仅击杀者本人获得<br>
+· 未组队、队友不同图或离线：<font color='#ff0000'>不共享</font>，须自己击杀<br>]],
+        showFooter = true,
+    },
+    [2] = {
+        title = "武勋说明",
+        content = [[1. 武勋可通过PK获得<br>
+· 击杀玩家：<font color='#00FF00'>+4500</font> 武勋<br>
+· 被击杀：<font color='#ff0000'>-5000</font> 武勋<br>
+· 每日获得上限：<font color='#00FF00'>500000</font><br>
+<br>
+2. PK保护规则<br>
+· 自己武勋低于 <font color='#00FF00'>1万</font>，无法对玩家发起攻击<br>
+· 对方武勋低于 <font color='#00FF00'>1万</font> 受保护，无法被攻击<br>
+<br>
+3. 武勋阶段与称号<br>
+· 武勋2级【后起之秀】：1001 起<br>
+<font color='#00FF00'>　无额外属性</font><br>
+· 武勋3级【冷面杀手】：15001 起<br>
+<font color='#00FF00'>　攻击：5　防御：5</font><br>
+· 武勋4级【万人敌|千人斩】：50001 起<br>
+<font color='#00FF00'>　攻击：8　防御：8　生命：50　内功：50</font><br>
+· 武勋5级【宗师|邪魔】：100001 起<br>
+<font color='#00FF00'>　攻击：15　防御：15　生命：100　内功：100</font><br>
+· 武勋6级【武尊|魔尊】：600000 起<br>
+<font color='#00FF00'>　攻击：30　防御：30　生命：200　内功：200</font><br>
+· 武勋7级【武皇|霸皇】：1200000 起<br>
+<font color='#00FF00'>　攻击：50　防御：50　生命：300　内功：300　全气功等级：+1</font><br>
+· 武勋8级【武圣|魔神】：1500000 起<br>
+<font color='#00FF00'>　攻击：100　防御：100　生命：500　内功：500　全气功等级：+1</font><br>
+<font color='#ffcc33'>　每日扣减武勋：30000</font><br>
+· 武勋9级【大武圣|大魔神】：5000000 起<br>
+<font color='#00FF00'>　攻击：120　防御：120　生命：800　内功：800　全气功等级：+2</font><br>
+<font color='#ffcc33'>　每日扣减武勋：50000</font><br>]],
+    },
+    [3] = {
+        title = "善恶说明",
+        content = [[1. 善恶如何变化<br>
+· 击杀<font color='#00FF00'>善恶为0</font>的玩家：击杀者善恶<font color='#ff0000'>+20</font>（同阵营）/ <font color='#ff0000'>+5</font>（不同阵营）<br>
+· 击杀已有善恶的玩家：被杀者善恶<font color='#00FF00'>-20</font><br>
+· 在线每满 <font color='#00FF00'>60</font> 秒：善恶<font color='#00FF00'>-10</font><br>
+· 打怪洗善恶：按与怪物等级差，每次减少 <font color='#00FF00'>10~1</font> 点<br>
+<br>
+2. 善恶惩罚（<font color='#ffcc33'>300 以下</font>无下列惩罚）<br>
+· <font color='#ffcc33'>300 ~ 1000</font>：死亡掉经验 <font color='#ff0000'>15%</font>，商店物价 <font color='#ff0000'>+25%</font><br>
+· <font color='#ffcc33'>1001 ~ 5000</font>：死亡 <font color='#ff0000'>20%</font>，商店 <font color='#ff0000'>+50%</font>，<font color='#ff0000'>禁仓库</font><br>
+· <font color='#ffcc33'>5001 ~ 10000</font>：死亡 <font color='#ff0000'>25%</font>，商店 <font color='#ff0000'>+100%</font>，<font color='#ff0000'>禁仓库</font><br>
+· <font color='#ffcc33'>10001 及以上</font>：死亡 <font color='#ff0000'>30%</font>，<font color='#ff0000'>无法使用商店与仓库</font><br>
+<br>
+3. 其它<br>
+· 善恶为 <font color='#00FF00'>0</font> 时死亡：仍按常规约<font color='#ff0000'>10%</font> 掉经验<br>
+· 善恶 &gt; 0 时名字通常会<font color='#ff0000'>变红</font><br>
+· 善恶超过 <font color='#ff0000'>20000</font>：将被<font color='#ff0000'>关进牢房</font><br>]],
+    },
+
+    [4] = {
+        title = "等级说明",
+        content = [[<font color='#ffffff'>等级相关规则</font><br>
+
+<font color='#ffff00'>一、打怪 · 掉落等级限制</font><br>
+· 你比怪物<font color='#ff0000'>高 5 级及以上</font>：击杀后<font color='#ff0000'>无任何物品掉落</font><br>
+· 怪物比你<font color='#ff0000'>高 21 级及以上</font>：同样<font color='#ff0000'>无掉落</font><br>
+
+
+<font color='#ffff00'>二、组队等级差</font><br>
+· 邀请/申请入队：双方等级差超过 <font color='#ff0000'>21 级</font> 无法组队<br>
+· 升级后队内最高与最低相差超过 <font color='#ff0000'>21 级</font>：<font color='#ff0000'>自动退队</font><br>
+· 详细组队加成见「组队说明」<br><br>]],
+    },
+    [5] = {
+        title = "死亡说明",
+        content = [[<font color='#ffffff'>人物</font><font color='#00ff00'>死亡复活</font><font color='#ffffff'>规则（本服）：</font><br><br>
+1. <font color='#ffff00'>原地复活</font><br>
+· 扣除<font color='#00ff00'>当前等级经验</font>的 <font color='#00ff00'>10%</font>（有金符为 <font color='#00ff00'>1%</font>）<br>
+· 每日前 <font color='#00ff00'>10</font> 次免费<br>
+· 第 <font color='#00ff00'>11~20</font> 次：<font color='#00ff00'>5万</font> 金币<br>
+· 第 <font color='#00ff00'>21~30</font> 次：<font color='#00ff00'>10万</font> 金币<br>
+· 第 <font color='#00ff00'>31~50</font> 次：<font color='#00ff00'>20万</font> 金币<br>
+· 第 <font color='#00ff00'>51</font> 次起：<font color='#ff0000'>2元宝</font><br>
+· 若当前等级经验为 <font color='#00ff00'>0</font>，改为扣 <font color='#00ff00'>当前历练10%</font>（历练为0则不扣）<br><br>
+2. <font color='#ffff00'>回城复活</font><br>
+· 扣除当前等级经验的 <font color='#00ff00'>5%</font>（金符 <font color='#00ff00'>1%</font>）<br>
+· <font color='#00ff00'>不扣</font>金币/元宝，不占原地免费次数<br>
+· 经验为0时同样按历练10%规则<br><br>
+3. <font color='#ffff00'>出尘戒</font><br>
+· 佩戴者死亡后<font color='#00ff00'>直接原地满血复活</font>，消耗戒指，不扣经验/历练/金币<br><br>
+4. <font color='#ffff00'>挂机复活设置</font><br>
+· 设置里可勾选自动原地/回城，倒计时结束<font color='#00ff00'>优先原地</font>]],
+showFooter = true,
+},
+[6] = {
+    title = "挂机用药说明",
+    content = [[<font color='#ffffff'>挂机设置中的</font><font color='#ffff00'>自动用药</font><font color='#ffffff'>与</font><font color='#ffff00'>自动买药</font><font color='#ffffff'>规则（本服）：</font><br><br>
+1. <font color='#ffff00'>使用条件</font><br>
+· 须先使用<font color='#00ff00'>无极金尊符</font>（金符），否则无法设置，也不会自动执行<br><br>
+2. <font color='#ffff00'>自动用药（中间栏 · buff丹）</font><br>
+· 勾选某种丹药后，该丹药<font color='#00ff00'>buff 到期</font>时，自动从背包使用 1 颗<br>
+· 当前支持：五色神丹、太极神丹、护心丹20% 等<br><br>
+3. <font color='#ffff00'>药品低于 N 个自动购买</font>（只针对中间栏这些 buff 丹）<br>
+· 须勾选该行总开关，并填写数量 N（0 表示关闭，最大 999）<br>
+· <font color='#ff0000'>重要：</font>只有下方<font color='#00ff00'>已勾选</font>的丹药（例如「五色神丹」）才会进入自动购买；<font color='#ff0000'>未勾选的不买</font><br>
+· 背包数量低于 N 时，从商城自动补足（扣金币或元宝，以商城为准）<br><br>
+4. <font color='#ffff00'>自动买药（右侧栏 · 红药/蓝药/口粮等）</font><br>
+· 与中间栏自动用药<font color='#00ff00'>相互独立</font>，互不影响<br>
+· 「低于」填 0~999（0 为关闭），并选择要买的种类<br>
+· 挂机约每 5 秒检测，低于阈值则从商城购买补足<br><br>
+5. <font color='#ffff00'>其它</font><br>
+· 商城无该药品、背包满、金币/元宝不足时，会提示且不会扣费<br>
+· 精练九转丹等元宝药选择时可能有二次确认]],
+},
+[7] = {
+    title = "灵兽说明",
+    content = [[<font color='#ffffff'>灵兽系统规则</font><br>
+
+<font color='#ffff00'>一、穿戴与召唤</font><br>
+· 将<font color='#00ff00'>灵兽召唤符</font>穿戴在<font color='#00ff00'>人物身上且自由交易</font><br>
+· 界面点「召唤」；须<font color='#00ff00'>忠诚度 &gt; 0</font><br>
+· 忠诚度为 0 时无法召唤，请先喂食口粮<br>
+
+<font color='#ffff00'>二、人物经验加成（仅召唤中生效）</font><br>
+· <font color='#00ff00'>忠诚度</font>越高加成越高（170 以上约 <font color='#00ff00'>+5%</font>；过低会<font color='#ff0000'>减经验</font>）<br>
+· 另加：<font color='#00ff00'>灵兽升级会少量增加</font> 人物经验<br>
+
+<font color='#ffff00'>三、忠诚度（界面显示 0~200）</font><br>
+· 记录在召唤符上；首次穿戴会初始化<br>
+· <font color='#00ff00'>召唤后每 60 秒</font>自动下降，下降速度与「经验分配」有关：<br>
+　分配 ≤50%：每分钟 -1　|　51%~75%：-2　|　&gt;75%：-3<br>
+· 过低会被<font color='#ff0000'>强制收回</font><br>
+· 喂食专用口粮每次 +5（龙猫/雕/豹/虎口粮不同），满 200 不再增加<br>
+· 战斗设置可勾选「忠诚度自动口粮」（须<font color='#00ff00'>已召唤</font>）<br><br>
+
+<font color='#ffff00'>四、经验分配</font><br>
+· 属性页滑条：把打怪经验的 0~100% 分给灵兽（人物经验相应减少）<br><br>
+
+<font color='#ffff00'>五、死亡与复活</font><br>
+· 灵兽战死可消耗<font color='#00ff00'>忠诚度</font>复活（单次最多 20 点）<br>
+· 忠诚度耗尽且仍死亡：需<font color='#00ff00'>还魂符(未转职灵兽)</font><br>
+· 人物死亡时灵兽会被收回<br><br>
+
+<font color='#ffff00'>六、召唤符合成与分解</font><br>
+· <font color='#00ff00'>5 合 1</font>：背包内<font color='#00ff00'>双击对应碎片</font>，确认后消耗 <font color='#00ff00'>5 个同类碎片 + 金币</font>，获得 1 张灵兽召唤符<br>
+· 合成后<font color='#00ff00'>攻击、防御等附加属性随机</font>；若随机到该种类<font color='#ffff00'>最高属性（满属性）</font>，将<font color='#00ff00'>全服公告</font>并播放特效<br>
+· 对已合成的召唤符：<font color='#00ff00'>Ctrl+右键</font> 或道具提示内分解（须先卸下、灵兽收回）<br><br>
+
+<font color='#cccccc'>▎合成消耗（均为 5 合 1）</font><br>
+· 龙猫碎片 ×5 + 金币 <font color='#00ff00'>200 万</font> → 灵兽召唤符(龙猫)<br>
+· 雪翼雕碎片 ×5 + 金币 <font color='#00ff00'>500 万</font> → 灵兽召唤符(雪翼雕)<br>
+· 追风豹碎片 ×5 + 金币 <font color='#00ff00'>2500 万</font> → 灵兽召唤符(追风豹)<br>
+· 霸天虎碎片 ×5 + 金币 <font color='#00ff00'>7500 万</font> → 灵兽召唤符(霸天虎)<br><br>
+
+<font color='#cccccc'>▎各召唤符属性区间与满属性</font><br>
+· <font color='#00ff00'>龙猫</font>：攻击 <font color='#00ff00'>1~10</font>、防御 <font color='#00ff00'>1~10</font>（满属性：攻<font color='#ffff00'>10</font> / 防<font color='#ffff00'>10</font>）<br>
+· <font color='#00ff00'>雪翼雕</font>：攻击 <font color='#00ff00'>10~15</font>、防御 <font color='#00ff00'>10~15</font>（满属性：攻<font color='#ffff00'>15</font> / 防<font color='#ffff00'>15</font>）<br>
+· <font color='#00ff00'>追风豹</font>：攻击 <font color='#00ff00'>16 / 18 / 20</font>、防御 <font color='#00ff00'>16 / 18 / 20</font>、武功攻击力 <font color='#00ff00'>5% / 8% / 10%</font>（满属性：攻防<font color='#ffff00'>20</font>、武功<font color='#ffff00'>10%</font>）<br>
+· <font color='#00ff00'>霸天虎</font>：攻击 <font color='#00ff00'>20 / 22 / 25</font>、防御 <font color='#00ff00'>20 / 22 / 25</font>、武功攻击力 <font color='#00ff00'>15% / 20% / 25%</font>、全部气功 <font color='#00ff00'>+1 / +2</font>（满属性：攻防<font color='#ffff00'>25</font>、武功<font color='#ffff00'>25%</font>、全气功<font color='#ffff00'>+2</font>）<br><br>
+
+<font color='#cccccc'>▎分解获得（召唤符消失，已随机属性一并消失）</font><br>
+· 龙猫召唤符 → 雪翼雕碎片 ×1<br>
+· 雪翼雕召唤符 → 追风豹碎片 ×1<br>
+· 追风豹召唤符 → 霸天虎碎片 ×1<br>
+· 霸天虎召唤符 → 龙猫碎片 ×100<br><br>
+
+<font color='#ffff00'>七、其它</font><br>
+· 灵兽可穿戴环、防具等；支持幻化外观<br>
+· 详细口粮可在灵兽界面喂养栏查看]],
+},
+}
+return config

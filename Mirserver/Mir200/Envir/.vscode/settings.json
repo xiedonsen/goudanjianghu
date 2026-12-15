@@ -1,0 +1,18 @@
+{
+    "Lua.diagnostics.globals": [
+        "hasbuff",
+        "addbuff",
+        "delbuff",
+        "addmirrormap",
+        "delmirrormap",
+        "json2tbl"
+    ],
+    "Lua.diagnostics.disable": [
+        "undefined-global",
+        "lowercase-global"
+    ],
+    "files.encoding": "gb2312",
+    "Codegeex.Comment.LanguagePreference": "中文",
+    "Codegeex.SidebarUI.LanguagePreference": "中文",
+    "lua.targetVersion": "5.1",
+}

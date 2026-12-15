@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="pn495nvr">
+  <resources>
+    <component id="vf8c0" name="moveDialogPanel.xml" path="/" exported="true"/>
+    <component id="vf8cvp4" name="searchBtn.xml" path="/Component/" exported="true"/>
+    <component id="vf8cvp3" name="searchView.xml" path="/Component/" exported="true"/>
+    <component id="vf8cvp5" name="btn_lv.xml" path="/Component/" exported="true"/>
+    <component id="vf8cvp6" name="btn_red.xml" path="/Component/" exported="true"/>
+    <component id="vf8c1" name="userItem.xml" path="/Component/" exported="true"/>
+    <image id="vf8c2" name="道具选中效果框.png" path="/Images/" exported="true" scale="9grid" scale9grid="16,16,32,32"/>
+    <image id="b6fxvp7" name="main_team_member_bg.png" path="/Images/" exported="true" scale="9grid" scale9grid="100,13,92,28" duplicatePadding="true"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="985,591">
+  <displayList>
+    <image id="n22_hx62" name="n22" src="q1tq1" fileName="Images/bg2.png" xy="0,1" size="987,588"/>
+    <image id="n23_hx62" name="fc_title" src="n2vog" fileName="Images/fcmd.png" xy="176,48"/>
+    <text id="n24_hx62" name="fc_empty" xy="240,285" size="112,26" fontSize="18" color="#ffcc00" strokeColor="#000000" text="暂无复仇对象"/>
+    <richtext id="n25_hx62" name="fc_content" xy="80,110" size="541,380" fontSize="16" color="#ffffff" ubb="true" autoSize="height" strokeColor="#000000" text=""/>
+    <component id="n26_hx62" name="btn_fc_query_pos" src="ighbkvp6" fileName="common/btn_first_green.xml" pkg="st7dgeqq" xy="100,510" size="180,42">
+      <Button title="100万金币查询" titleFontSize="16"/>
+    </component>
+    <component id="n42_hx62" name="btn_fc_query_pos_yb" src="ighbkvp6" fileName="common/btn_first_green.xml" pkg="st7dgeqq" xy="320,510" size="180,42">
+      <Button title="5元宝查询" titleFontSize="16"/>
+    </component>
+    <image id="n27_hx62" name="fc_n3" src="q1tq6" fileName="Images/txtshow3.png" xy="675,207"/>
+    <text id="n31_hx62" name="fc_desc1" xy="627,72" size="358,24" fontSize="16" color="#ffff00" letterSpacing="1" strokeColor="#000000" text="带狂暴被玩家击杀，击杀者记入名单(最多10人)"/>
+    <text id="n32_hx62" name="fc_desc2" xy="639,96" size="326,24" fontSize="16" color="#ffff00" letterSpacing="1" strokeColor="#000000" text="击杀名单内玩家即复仇成功，并从名单移除"/>
+    <text id="n37_hx62" name="fc_desc6" xy="652,131" size="292,24" fontSize="16" color="#cccccc" letterSpacing="1" strokeColor="#000000" text="复仇仍需满足被攻击玩家的被攻击条件"/>
+    <text id="n29_hx62" name="fc_power_tip" xy="620,329" size="360,30" fontSize="18" color="#ffff00" align="center" vAlign="middle" letterSpacing="2" autoSize="none" strokeColor="#000000" strokeSize="2" text="未开启复仇之力，点击下方按钮开启"/>
+    <text id="n35_hx62" name="fc_desc5" xy="634,302" size="343,24" fontSize="16" color="#cccccc" letterSpacing="1" strokeColor="#000000" text="仅对名单内玩家生效，不影响怪物及其他玩家"/>
+    <text id="n33_hx62" name="fc_desc3" xy="662,362" size="264,24" fontSize="16" color="#ffff00" letterSpacing="1" strokeColor="#000000" text="50元宝开启复仇之力，持续30分钟"/>
+    <component id="n39_n2vo" name="open_fc_revenge" src="n2voj" fileName="Components/open_fc_revenge.xml" xy="715,405"/>
+    <component id="n40_n2vo" name="close_fc_revenge" src="n2vol" fileName="Components/close_fc_revenge.xml" xy="715,405" visible="false"/>
+    <text id="n41_n2vo" name="fc_desc2" xy="648,268" size="293,24" fontSize="16" color="#ffff00" letterSpacing="1" strokeColor="#000000" text="开启后对复仇对象：忽视20%防御效果"/>
+  </displayList>
+</component>

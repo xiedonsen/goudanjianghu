@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="360,30" extention="Slider">
+  <displayList>
+    <image id="n0_hxmr" name="bg" pkg="qvb3eryh" src="hxmr1s" fileName="Images/skill_bar_bg.png" xy="0,0" size="360,30">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n1_hxmr" name="bar" pkg="qvb3eryh" src="hxmr1r" fileName="Images/skill_bar_bar.png" xy="0,4" size="324,22">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <component id="n3_hxmr" name="grip" src="mmi31s" fileName="Components/bar_level_grip.xml" xy="324,-3" size="36,36">
+      <relation target="n1_hxmr" sidePair="left-left,right-right"/>
+    </component>
+  </displayList>
+  <Slider/>
+</component>

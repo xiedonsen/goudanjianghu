@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="500,580">
+  <controller name="additem" exported="true" pages="0,关闭选择框,1,打开选择装备框,2,打开选择幸运符框,3,打开选择提升道具框" selected="0"/>
+  <displayList>
+    <image id="n0_jc" name="n0" src="ktdz03" fileName="Images/duanzao/03.png" xy="77,31"/>
+    <image id="n31_jc" name="n31" src="ktdz012" fileName="Images/duanzao/012.png" xy="146,91"/>
+    <component id="n24_jc" name="xzequip" src="jc03" fileName="Components/jewelry_item_select3.xml" xy="209,156" controller="c1,0,c3,0"/>
+    <component id="n20_jc" name="xzqhitem1" src="kt04" fileName="Components/kaitian_item_select2.xml" xy="208,20" controller="c1,8,c3,2">
+      <gearDisplay controller="additem" pages="0,1,2,3"/>
+    </component>
+    <text id="n8_jc" name="costfont2" xy="182,464" pivot="0,1" size="226,26" visible="false" fontSize="18" color="#fcf1bf" autoSize="none" text="消耗：             1000"/>
+    <component id="n9_jc" name="costitem1" src="u13q2" fileName="Icons/CommonItem.xml" pkg="st7dgeqq" xy="241,463" size="27,27" visible="false"/>
+    <text id="n25_jc" name="costfont3" xy="140,243" pivot="0,1" size="226,26" fontSize="18" color="#00ff00" align="center" autoSize="none" strokeColor="#000000" text="成功率加成：0%"/>
+    <text id="n26_jc" name="costfont4" xy="115,276" pivot="0,1" size="277,26" fontSize="18" color="#ff0000" align="center" autoSize="none" strokeColor="#000000" text=""/>
+    <component id="n27_jc" name="xzqhitem3" src="kt04" fileName="Components/kaitian_item_select2.xml" xy="342,155" controller="c1,6,c3,2">
+      <gearDisplay controller="additem" pages="0,1,2,3"/>
+    </component>
+    <component id="n29_jc" name="xzqhitem2" src="kt04" fileName="Components/kaitian_item_select2.xml" xy="80,155" controller="c1,3,c3,2">
+      <gearDisplay controller="additem" pages="0,1,2,3"/>
+    </component>
+    <component id="n17_jc" name="xzitem1" src="kt04" fileName="Components/kaitian_item_select2.xml" xy="157,323" controller="c1,1,c3,1">
+      <gearDisplay controller="additem" pages="0,1,2,3"/>
+    </component>
+    <component id="n16_jc" name="xzitem2" src="kt04" fileName="Components/kaitian_item_select2.xml" xy="275,323" controller="c1,7,c3,10">
+      <gearDisplay controller="additem" pages="0,1,2,3"/>
+    </component>
+    <text id="n34_jc" name="costfont1" xy="157,426" pivot="0,1" size="227,26" fontSize="18" color="#fcf1bf" autoSize="none" text="使用50元宝提升成功率">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n35_jc" name="ischeck" src="kt05" fileName="Components/kaitian_checkBox.xml" xy="112,422">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n42_jc" name="chk_reinsert" src="kt05" fileName="Components/kaitian_checkBox.xml" xy="17,332"/>
+    <text id="n43_jc" name="font_reinsert" xy="53,335" size="100,26" fontSize="16" color="#fcf1bf" autoSize="none" text="重新放入"/>
+    <component id="n44_jc" name="chk_protect" src="kt05" fileName="Components/kaitian_checkBox.xml" xy="18,371"/>
+    <text id="n45_jc" name="font_protect" xy="53,373" size="100,26" fontSize="16" color="#fcf1bf" autoSize="none" text="保护确认"/>
+    <component id="n36_jc" name="qhbtn" src="jc04" fileName="Components/jewelry_fangbtn.xml" xy="272,510" size="159,53">
+      <Button title="加 工"/>
+    </component>
+    <component id="n37_jc" name="btn_clear" src="jc05" fileName="Components/jewelry_Bbtnlv.xml" xy="80,510">
+      <Button title="取 消"/>
+    </component>
+  </displayList>
+</component>

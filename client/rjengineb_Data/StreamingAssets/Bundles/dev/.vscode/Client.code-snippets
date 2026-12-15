@@ -1,0 +1,5597 @@
+{
+	"设置列表项渲染回调":{
+		"prefix":"FGUI:GList_itemRenderer",
+		"description":"设置列表项渲染回调",
+		"body":"FGUI:GList_itemRenderer(widget, callback)"
+	},
+	"设置列表项提供器":{
+		"prefix":"FGUI:GList_itemProvider",
+		"description":"设置列表项提供器",
+		"body":"FGUI:GList_itemProvider(widget, callback)"
+	},
+	"获取是否折叠不可见项":{
+		"prefix":"FGUI:GList_getFoldInvisibleItems",
+		"description":"获取是否折叠不可见项",
+		"body":"FGUI:GList_getFoldInvisibleItems(widget)"
+	},
+	"设置是否折叠不可见项":{
+		"prefix":"FGUI:GList_setFoldInvisibleItems",
+		"description":"设置是否折叠不可见项",
+		"body":"FGUI:GList_setFoldInvisibleItems(widget, value)"
+	},
+	"获取选择模式":{
+		"prefix":"FGUI:GList_getSelectionMode",
+		"description":"获取选择模式",
+		"body":"FGUI:GList_getSelectionMode(widget)"
+	},
+	"设置选择模式":{
+		"prefix":"FGUI:GList_setSelectionMode",
+		"description":"设置选择模式",
+		"body":"FGUI:GList_setSelectionMode(widget, mode)"
+	},
+	"获取点击自动滚动":{
+		"prefix":"FGUI:GList_getScrollItemToViewOnClick",
+		"description":"获取点击自动滚动",
+		"body":"FGUI:GList_getScrollItemToViewOnClick(widget)"
+	},
+	"设置点击自动滚动":{
+		"prefix":"FGUI:GList_setScrollItemToViewOnClick",
+		"description":"设置点击自动滚动",
+		"body":"FGUI:GList_setScrollItemToViewOnClick(widget, value)"
+	},
+	"获取列表项点击事件监听":{
+		"prefix":"FGUI:GList_getOnClickItemListener",
+		"description":"获取列表项点击事件监听",
+		"body":"FGUI:GList_getOnClickItemListener(widget)"
+	},
+	"添加点击项事件":{
+		"prefix":"FGUI:GList_addOnClickItemEvent",
+		"description":"添加点击项事件",
+		"body":"FGUI:GList_addOnClickItemEvent(widget, func)"
+	},
+	"获取列表右键点击事件监听":{
+		"prefix":"FGUI:GList_getOnRightClickItemListener",
+		"description":"获取列表右键点击事件监听",
+		"body":"FGUI:GList_getOnRightClickItemListener(widget)"
+	},
+	"获取默认项模板":{
+		"prefix":"FGUI:GList_getDefaultItem",
+		"description":"获取默认项模板",
+		"body":"FGUI:GList_getDefaultItem(widget)"
+	},
+	"设置默认项模板":{
+		"prefix":"FGUI:GList_setDefaultItem",
+		"description":"设置默认项模板",
+		"body":"FGUI:GList_setDefaultItem(widget, url)"
+	},
+	"获取布局类型":{
+		"prefix":"FGUI:GList_getLayout",
+		"description":"获取布局类型",
+		"body":"FGUI:GList_getLayout(widget)"
+	},
+	"设置布局类型":{
+		"prefix":"FGUI:GList_setLayout",
+		"description":"设置布局类型",
+		"body":"FGUI:GList_setLayout(widget, layout)"
+	},
+	"获取列表行数":{
+		"prefix":"FGUI:GList_getLineCount",
+		"description":"获取列表行数",
+		"body":"FGUI:GList_getLineCount(widget)"
+	},
+	"设置列表行数":{
+		"prefix":"FGUI:GList_setLineCount",
+		"description":"设置列表行数",
+		"body":"FGUI:GList_setLineCount(widget, count)"
+	},
+	"获取列表列数":{
+		"prefix":"FGUI:GList_getColumnCount",
+		"description":"获取列表列数",
+		"body":"FGUI:GList_getColumnCount(widget)"
+	},
+	"设置列表列数":{
+		"prefix":"FGUI:GList_setColumnCount",
+		"description":"设置列表列数",
+		"body":"FGUI:GList_setColumnCount(widget, count)"
+	},
+	"获取行间距":{
+		"prefix":"FGUI:GList_getLineGap",
+		"description":"获取行间距",
+		"body":"FGUI:GList_getLineGap(widget)"
+	},
+	"设置行间距":{
+		"prefix":"FGUI:GList_setLineGap",
+		"description":"设置行间距",
+		"body":"FGUI:GList_setLineGap(widget, gap)"
+	},
+	"获取列间距":{
+		"prefix":"FGUI:GList_getColumnGap",
+		"description":"获取列间距",
+		"body":"FGUI:GList_getColumnGap(widget)"
+	},
+	"设置列间距":{
+		"prefix":"FGUI:GList_setColumnGap",
+		"description":"设置列间距",
+		"body":"FGUI:GList_setColumnGap(widget, gap)"
+	},
+	"获取水平对齐方式":{
+		"prefix":"FGUI:GList_getAlign",
+		"description":"获取水平对齐方式",
+		"body":"FGUI:GList_getAlign(widget)"
+	},
+	"设置水平对齐方式":{
+		"prefix":"FGUI:GList_setAlign",
+		"description":"设置水平对齐方式",
+		"body":"FGUI:GList_setAlign(widget, align)"
+	},
+	"获取垂直对齐方式":{
+		"prefix":"FGUI:GList_getVerticalAlign",
+		"description":"获取垂直对齐方式",
+		"body":"FGUI:GList_getVerticalAlign(widget)"
+	},
+	"设置垂直对齐方式":{
+		"prefix":"FGUI:GList_setVerticalAlign",
+		"description":"设置垂直对齐方式",
+		"body":"FGUI:GList_setVerticalAlign(widget, align)"
+	},
+	"获取item自适应状态":{
+		"prefix":"FGUI:GList_getAutoResizeItem",
+		"description":"获取item自适应状态",
+		"body":"FGUI:GList_getAutoResizeItem(widget)"
+	},
+	"设置item自适应状态":{
+		"prefix":"FGUI:GList_setAutoResizeItem",
+		"description":"设置item自适应状态",
+		"body":"FGUI:GList_setAutoResizeItem(widget, value)"
+	},
+	"获取默认item尺寸":{
+		"prefix":"FGUI:GList_getDefaultItemSize",
+		"description":"获取默认item尺寸",
+		"body":"FGUI:GList_getDefaultItemSize(widget)"
+	},
+	"设置默认Item尺寸":{
+		"prefix":"FGUI:GList_setDefaultItemSize",
+		"description":"设置默认Item尺寸",
+		"body":"FGUI:GList_setDefaultItemSize(widget, width, height)"
+	},
+	"从对象池获取item":{
+		"prefix":"FGUI:GList_getFromPool",
+		"description":"从对象池获取item",
+		"body":"FGUI:GList_getFromPool(widget, url)"
+	},
+	"从对象池添加item":{
+		"prefix":"FGUI:GList_addItemFromPool",
+		"description":"从对象池添加item",
+		"body":"FGUI:GList_addItemFromPool(widget, url)"
+	},
+	"移除item到对象池":{
+		"prefix":"FGUI:GList_removeChildToPoolAt",
+		"description":"移除item到对象池",
+		"body":"FGUI:GList_removeChildToPoolAt(widget, index)"
+	},
+	"移除指定item到对象池":{
+		"prefix":"FGUI:GList_removeChildToPool",
+		"description":"移除指定item到对象池",
+		"body":"FGUI:GList_removeChildToPool(widget, child)"
+	},
+	"移除范围item到对象池":{
+		"prefix":"FGUI:GList_removeChildrenToPool",
+		"description":"移除范围item到对象池",
+		"body":"FGUI:GList_removeChildrenToPool(widget, beginIndex, endIndex)"
+	},
+	"获取当前选中索引":{
+		"prefix":"FGUI:GList_getSelectedIndex",
+		"description":"获取当前选中索引",
+		"body":"FGUI:GList_getSelectedIndex(widget)"
+	},
+	"设置当前选中索引":{
+		"prefix":"FGUI:GList_setSelectedIndex",
+		"description":"设置当前选中索引",
+		"body":"FGUI:GList_setSelectedIndex(widget, index)"
+	},
+	"获取选中索引列表":{
+		"prefix":"FGUI:GList_getSelection",
+		"description":"获取选中索引列表",
+		"body":"FGUI:GList_getSelection(widget)"
+	},
+	"添加选中item":{
+		"prefix":"FGUI:GList_addSelection",
+		"description":"添加选中item",
+		"body":"FGUI:GList_addSelection(widget, index, scrollItToView)"
+	},
+	"移除item选中状态":{
+		"prefix":"FGUI:GList_removeSelection",
+		"description":"移除item选中状态",
+		"body":"FGUI:GList_removeSelection(widget, index)"
+	},
+	"清除所有选中":{
+		"prefix":"FGUI:GList_clearSelection",
+		"description":"清除所有选中",
+		"body":"FGUI:GList_clearSelection(widget)"
+	},
+	"选中所有item":{
+		"prefix":"FGUI:GList_selectAll",
+		"description":"选中所有item",
+		"body":"FGUI:GList_selectAll(widget)"
+	},
+	"列表反选item":{
+		"prefix":"FGUI:GList_selectReverse",
+		"description":"列表反选item",
+		"body":"FGUI:GList_selectReverse(widget)"
+	},
+	"启用选择焦点事件":{
+		"prefix":"FGUI:GList_enableSelectionFocusEvents",
+		"description":"启用选择焦点事件",
+		"body":"FGUI:GList_enableSelectionFocusEvents(widget, enable)"
+	},
+	"列表启用方向键导航":{
+		"prefix":"FGUI:GList_enableArrowKeyNavigation",
+		"description":"列表启用方向键导航",
+		"body":"FGUI:GList_enableArrowKeyNavigation(widget, enable)"
+	},
+	"处理方向键导航":{
+		"prefix":"FGUI:GList_handleArrowKey",
+		"description":"处理方向键导航",
+		"body":"FGUI:GList_handleArrowKey(widget, dir)"
+	},
+	"调整列表尺寸":{
+		"prefix":"FGUI:GList_resizeToFit",
+		"description":"调整列表尺寸",
+		"body":"FGUI:GList_resizeToFit(widget, itemCount, minSize)"
+	},
+	"滚动到指定item":{
+		"prefix":"FGUI:GList_scrollToView",
+		"description":"滚动到指定item",
+		"body":"FGUI:GList_scrollToView(widget, index, ani, setFirst)"
+	},
+	"获取当前点击的item":{
+		"prefix":"FGUI:GList_getTouchItem",
+		"description":"获取当前点击的item",
+		"body":"FGUI:GList_getTouchItem(widget)"
+	},
+	"子对象索引转item索引":{
+		"prefix":"FGUI:GList_childIndexToItemIndex",
+		"description":"子对象索引转item索引",
+		"body":"FGUI:GList_childIndexToItemIndex(widget, index)"
+	},
+	"item索引转子对象索引":{
+		"prefix":"FGUI:GList_itemIndexToChildIndex",
+		"description":"item索引转子对象索引",
+		"body":"FGUI:GList_itemIndexToChildIndex(widget, index)"
+	},
+	"设置虚拟列表模式":{
+		"prefix":"FGUI:GList_setVirtual",
+		"description":"设置虚拟列表模式",
+		"body":"FGUI:GList_setVirtual(widget)"
+	},
+	"设置循环虚拟列表":{
+		"prefix":"FGUI:GList_setVirtualAndLoop",
+		"description":"设置循环虚拟列表",
+		"body":"FGUI:GList_setVirtualAndLoop(widget)"
+	},
+	"获取是否为虚拟列表":{
+		"prefix":"FGUI:GList_getIsVirtual",
+		"description":"获取是否为虚拟列表",
+		"body":"FGUI:GList_getIsVirtual(widget)"
+	},
+	"获取item数量":{
+		"prefix":"FGUI:GList_getNumItems",
+		"description":"获取item数量",
+		"body":"FGUI:GList_getNumItems(widget)"
+	},
+	"设置item数量":{
+		"prefix":"FGUI:GList_setNumItems",
+		"description":"设置item数量",
+		"body":"FGUI:GList_setNumItems(widget, num)"
+	},
+	"刷新虚拟列表":{
+		"prefix":"FGUI:GList_refreshVirtualList",
+		"description":"刷新虚拟列表",
+		"body":"FGUI:GList_refreshVirtualList(widget)"
+	},
+	"获取列表中第一个可见的子项":{
+		"prefix":"FGUI:GList_getFirstChildInView",
+		"description":"获取列表中第一个可见的子项",
+		"body":"FGUI:GList_getFirstChildInView(widget)"
+	},
+	"设置滚动时点击中止item选中":{
+		"prefix":"FGUI:SetScrollPaneDefaultCancelClick",
+		"description":"设置滚动时点击中止item选中",
+		"body":"FGUI:SetScrollPaneDefaultCancelClick(value)"
+	},
+	"获取滚动容器":{
+		"prefix":"FGUI:GetScrollPane",
+		"description":"获取滚动容器",
+		"body":"FGUI:GetScrollPane(widget)"
+	},
+	"设置取消滚动容器点击":{
+		"prefix":"FGUI:ScrollPane_setCancelClick",
+		"description":"设置取消滚动容器点击",
+		"body":"FGUI:ScrollPane_setCancelClick(widget, value)"
+	},
+	"获取是否取消滚动容器点击":{
+		"prefix":"FGUI:ScrollPane_getCancelClick",
+		"description":"获取是否取消滚动容器点击",
+		"body":"FGUI:ScrollPane_getCancelClick(widget)"
+	},
+	"获取X轴滚动百分比":{
+		"prefix":"FGUI:ScrollPane_getPercX",
+		"description":"获取X轴滚动百分比",
+		"body":"FGUI:ScrollPane_getPercX(widget)"
+	},
+	"设置X轴滚动百分比":{
+		"prefix":"FGUI:ScrollPane_setPercX",
+		"description":"设置X轴滚动百分比",
+		"body":"FGUI:ScrollPane_setPercX(widget, value, isAni)"
+	},
+	"获取Y轴滚动百分比":{
+		"prefix":"FGUI:ScrollPane_getPercY",
+		"description":"获取Y轴滚动百分比",
+		"body":"FGUI:ScrollPane_getPercY(widget)"
+	},
+	"设置Y轴滚动百分比":{
+		"prefix":"FGUI:ScrollPane_setPercY",
+		"description":"设置Y轴滚动百分比",
+		"body":"FGUI:ScrollPane_setPercY(widget, value, isAni)"
+	},
+	"获取X轴滚动位置":{
+		"prefix":"FGUI:ScrollPane_getPosX",
+		"description":"获取X轴滚动位置",
+		"body":"FGUI:ScrollPane_getPosX(widget)"
+	},
+	"设置X轴滚动位置":{
+		"prefix":"FGUI:ScrollPane_setPosX",
+		"description":"设置X轴滚动位置",
+		"body":"FGUI:ScrollPane_setPosX(widget, value, isAni)"
+	},
+	"获取Y轴滚动位置":{
+		"prefix":"FGUI:ScrollPane_getPosY",
+		"description":"获取Y轴滚动位置",
+		"body":"FGUI:ScrollPane_getPosY(widget)"
+	},
+	"设置Y轴滚动位置":{
+		"prefix":"FGUI:ScrollPane_setPosY",
+		"description":"设置Y轴滚动位置",
+		"body":"FGUI:ScrollPane_setPosY(widget, value, isAni)"
+	},
+	"设置X轴当前页":{
+		"prefix":"FGUI:ScrollPane_setCurrentPageX",
+		"description":"设置X轴当前页",
+		"body":"FGUI:ScrollPane_setCurrentPageX(widget, value, isAni)"
+	},
+	"设置Y轴当前页":{
+		"prefix":"FGUI:ScrollPane_setCurrentPageY",
+		"description":"设置Y轴当前页",
+		"body":"FGUI:ScrollPane_setCurrentPageY(widget, value, isAni)"
+	},
+	"滚动到顶部":{
+		"prefix":"FGUI:ScrollPane_scrollTop",
+		"description":"滚动到顶部",
+		"body":"FGUI:ScrollPane_scrollTop(widget, isAni)"
+	},
+	"滚动到底部":{
+		"prefix":"FGUI:ScrollPane_scrollBottom",
+		"description":"滚动到底部",
+		"body":"FGUI:ScrollPane_scrollBottom(widget, isAni)"
+	},
+	"向上滚动":{
+		"prefix":"FGUI:ScrollPane_scrollUp",
+		"description":"向上滚动",
+		"body":"FGUI:ScrollPane_scrollUp(widget, ratio, isAni)"
+	},
+	"向下滚动":{
+		"prefix":"FGUI:ScrollPane_scrollDown",
+		"description":"向下滚动",
+		"body":"FGUI:ScrollPane_scrollDown(widget, ratio, isAni)"
+	},
+	"向左滚动":{
+		"prefix":"FGUI:ScrollPane_scrollLeft",
+		"description":"向左滚动",
+		"body":"FGUI:ScrollPane_scrollLeft(widget, ratio, isAni)"
+	},
+	"向右滚动":{
+		"prefix":"FGUI:ScrollPane_scrollRight",
+		"description":"向右滚动",
+		"body":"FGUI:ScrollPane_scrollRight(widget, ratio, isAni)"
+	},
+	"滚动到指定对象":{
+		"prefix":"FGUI:ScrollPane_scrollToView",
+		"description":"滚动到指定对象",
+		"body":"FGUI:ScrollPane_scrollToView(widget, obj, isAni, isSetFirst)"
+	},
+	"判断子物体是否在视野中":{
+		"prefix":"FGUI:ScrollPane_isChildInView",
+		"description":"判断子物体是否在视野中",
+		"body":"FGUI:ScrollPane_isChildInView(widget, obj)"
+	},
+	"取消拖拽状态":{
+		"prefix":"FGUI:ScrollPane_cancelDragging",
+		"description":"取消拖拽状态",
+		"body":"FGUI:ScrollPane_cancelDragging(widget)"
+	},
+	"锁定头部区域":{
+		"prefix":"FGUI:ScrollPane_lockHeader",
+		"description":"锁定头部区域",
+		"body":"FGUI:ScrollPane_lockHeader(widget, size)"
+	},
+	"锁定底部区域":{
+		"prefix":"FGUI:ScrollPane_lockFooter",
+		"description":"锁定底部区域",
+		"body":"FGUI:ScrollPane_lockFooter(widget, size)"
+	},
+	"更新滚动条可见性":{
+		"prefix":"FGUI:ScrollPane_updateScrollBarVisible",
+		"description":"更新滚动条可见性",
+		"body":"FGUI:ScrollPane_updateScrollBarVisible(widget)"
+	},
+	"添加滚动事件监听":{
+		"prefix":"FGUI:ScrollPane_addOnScrollEvent",
+		"description":"添加滚动事件监听",
+		"body":"FGUI:ScrollPane_addOnScrollEvent(widget, eventCB)"
+	},
+	"设置滚动事件监听":{
+		"prefix":"FGUI:ScrollPane_setOnScrollEvent",
+		"description":"设置滚动事件监听",
+		"body":"FGUI:ScrollPane_setOnScrollEvent(widget, eventCB)"
+	},
+	"添加滚动结束事件监听":{
+		"prefix":"FGUI:ScrollPane_addOnScrollEndEvent",
+		"description":"添加滚动结束事件监听",
+		"body":"FGUI:ScrollPane_addOnScrollEndEvent(widget, eventCB)"
+	},
+	"设置滚动结束事件监听":{
+		"prefix":"FGUI:ScrollPane_setOnScrollEndEvent",
+		"description":"设置滚动结束事件监听",
+		"body":"FGUI:ScrollPane_setOnScrollEndEvent(widget, eventCB)"
+	},
+	"添加下拉刷新事件监听":{
+		"prefix":"FGUI:ScrollPane_addOnPullDownReleaseEvent",
+		"description":"添加下拉刷新事件监听",
+		"body":"FGUI:ScrollPane_addOnPullDownReleaseEvent(widget, eventCB)"
+	},
+	"设置下拉刷新事件监听":{
+		"prefix":"FGUI:ScrollPane_setOnPullDownReleaseEvent",
+		"description":"设置下拉刷新事件监听",
+		"body":"FGUI:ScrollPane_setOnPullDownReleaseEvent(widget, eventCB)"
+	},
+	"添加上拉加载事件监听":{
+		"prefix":"FGUI:ScrollPane_addOnPullUpReleaseEvent",
+		"description":"添加上拉加载事件监听",
+		"body":"FGUI:ScrollPane_addOnPullUpReleaseEvent(widget, eventCB)"
+	},
+	"设置上拉加载事件监听":{
+		"prefix":"FGUI:ScrollPane_setOnPullUpReleaseEvent",
+		"description":"设置上拉加载事件监听",
+		"body":"FGUI:ScrollPane_setOnPullUpReleaseEvent(widget, eventCB)"
+	},
+	"获取回弹效果状态":{
+		"prefix":"FGUI:ScrollPane_getBouncebackEffect",
+		"description":"获取回弹效果状态",
+		"body":"FGUI:ScrollPane_getBouncebackEffect(widget)"
+	},
+	"设置回弹效果":{
+		"prefix":"FGUI:ScrollPane_setBouncebackEffect",
+		"description":"设置回弹效果",
+		"body":"FGUI:ScrollPane_setBouncebackEffect(widget, value)"
+	},
+	"获取触摸滚动状态":{
+		"prefix":"FGUI:ScrollPane_getTouchEffect",
+		"description":"获取触摸滚动状态",
+		"body":"FGUI:ScrollPane_getTouchEffect(widget)"
+	},
+	"设置是否允许拖拽内容区域进行滚动":{
+		"prefix":"FGUI:ScrollPane_setTouchEffect",
+		"description":"设置是否允许拖拽内容区域进行滚动",
+		"body":"FGUI:ScrollPane_setTouchEffect(widget, value)"
+	},
+	"获取是否允许惯性滚动":{
+		"prefix":"FGUI:ScrollPane_getInertiaDisabled",
+		"description":"获取是否允许惯性滚动",
+		"body":"FGUI:ScrollPane_getInertiaDisabled(widget)"
+	},
+	"设置是否允许惯性滚动":{
+		"prefix":"FGUI:ScrollPane_setInertiaDisabled",
+		"description":"设置是否允许惯性滚动",
+		"body":"FGUI:ScrollPane_setInertiaDisabled(widget, value)"
+	},
+	"获取是否允许在左/上边缘显示虚化效果":{
+		"prefix":"FGUI:ScrollPane_getSoftness",
+		"description":"获取是否允许在左/上边缘显示虚化效果",
+		"body":"FGUI:ScrollPane_getSoftness(widget)"
+	},
+	"设置是否允许在左/上边缘显示虚化效果":{
+		"prefix":"FGUI:ScrollPane_setSoftness",
+		"description":"设置是否允许在左/上边缘显示虚化效果",
+		"body":"FGUI:ScrollPane_setSoftness(widget, value)"
+	},
+	"获取滑动步长":{
+		"prefix":"FGUI:ScrollPane_getScrollStep",
+		"description":"获取滑动步长",
+		"body":"FGUI:ScrollPane_getScrollStep(widget)"
+	},
+	"设置滑动步长":{
+		"prefix":"FGUI:ScrollPane_setScrollStep",
+		"description":"设置滑动步长",
+		"body":"FGUI:ScrollPane_setScrollStep(widget, value)"
+	},
+	"获取滚动位置是否保持贴近在某个元件的边缘":{
+		"prefix":"FGUI:ScrollPane_getSnapToItem",
+		"description":"获取滚动位置是否保持贴近在某个元件的边缘",
+		"body":"FGUI:ScrollPane_getSnapToItem(widget)"
+	},
+	"设置滚动位置是否保持贴近在某个元件的边缘":{
+		"prefix":"FGUI:ScrollPane_setSnapToItem",
+		"description":"设置滚动位置是否保持贴近在某个元件的边缘",
+		"body":"FGUI:ScrollPane_setSnapToItem(widget, value)"
+	},
+	"获取是否页面滚动模式":{
+		"prefix":"FGUI:ScrollPane_getPageMode",
+		"description":"获取是否页面滚动模式",
+		"body":"FGUI:ScrollPane_getPageMode(widget)"
+	},
+	"设置是否页面滚动模式":{
+		"prefix":"FGUI:ScrollPane_setPageMode",
+		"description":"设置是否页面滚动模式",
+		"body":"FGUI:ScrollPane_setPageMode(widget, value)"
+	},
+	"获取是否允许使用鼠标滚轮进行滚动":{
+		"prefix":"FGUI:ScrollPane_getMouseWheelEnabled",
+		"description":"获取是否允许使用鼠标滚轮进行滚动",
+		"body":"FGUI:ScrollPane_getMouseWheelEnabled(widget)"
+	},
+	"设置是否允许使用鼠标滚轮进行滚动":{
+		"prefix":"FGUI:ScrollPane_setMouseWheelEnabled",
+		"description":"设置是否允许使用鼠标滚轮进行滚动",
+		"body":"FGUI:ScrollPane_setMouseWheelEnabled(widget, value)"
+	},
+	"获取减速的速率":{
+		"prefix":"FGUI:ScrollPane_getDecelerationRate",
+		"description":"获取减速的速率",
+		"body":"FGUI:ScrollPane_getDecelerationRate(widget)"
+	},
+	"设置减速的速率":{
+		"prefix":"FGUI:ScrollPane_setDecelerationRate",
+		"description":"设置减速的速率",
+		"body":"FGUI:ScrollPane_setDecelerationRate(widget, value)"
+	},
+	"获取是否正在被拖动":{
+		"prefix":"FGUI:ScrollPane_getIsDragged",
+		"description":"获取是否正在被拖动",
+		"body":"FGUI:ScrollPane_getIsDragged(widget)"
+	},
+	"检查是否滚动到底部":{
+		"prefix":"FGUI:ScrollPane_getIsBottomMost",
+		"description":"检查是否滚动到底部",
+		"body":"FGUI:ScrollPane_getIsBottomMost(widget)"
+	},
+	"检查是否滚动到最右侧":{
+		"prefix":"FGUI:ScrollPane_getIsRightMost",
+		"description":"检查是否滚动到最右侧",
+		"body":"FGUI:ScrollPane_getIsRightMost(widget)"
+	},
+	"获取当前X轴页码":{
+		"prefix":"FGUI:ScrollPane_getCurrentPageX",
+		"description":"获取当前X轴页码",
+		"body":"FGUI:ScrollPane_getCurrentPageX(widget)"
+	},
+	"获取当前Y轴页码":{
+		"prefix":"FGUI:ScrollPane_getCurrentPageY",
+		"description":"获取当前Y轴页码",
+		"body":"FGUI:ScrollPane_getCurrentPageY(widget)"
+	},
+	"获取X轴实时滚动位置":{
+		"prefix":"FGUI:ScrollPane_getScrollingPosX",
+		"description":"获取X轴实时滚动位置",
+		"body":"FGUI:ScrollPane_getScrollingPosX(widget)"
+	},
+	"获取Y轴实时滚动位置":{
+		"prefix":"FGUI:ScrollPane_getScrollingPosY",
+		"description":"获取Y轴实时滚动位置",
+		"body":"FGUI:ScrollPane_getScrollingPosY(widget)"
+	},
+	"获取内容总宽度":{
+		"prefix":"FGUI:ScrollPane_getContentWidth",
+		"description":"获取内容总宽度",
+		"body":"FGUI:ScrollPane_getContentWidth(widget)"
+	},
+	"获取内容总高度":{
+		"prefix":"FGUI:ScrollPane_getContentHeight",
+		"description":"获取内容总高度",
+		"body":"FGUI:ScrollPane_getContentHeight(widget)"
+	},
+	"获取可视区域宽度":{
+		"prefix":"FGUI:ScrollPane_getViewWidth",
+		"description":"获取可视区域宽度",
+		"body":"FGUI:ScrollPane_getViewWidth(widget)"
+	},
+	"获取可视区域高度":{
+		"prefix":"FGUI:ScrollPane_getViewHeight",
+		"description":"获取可视区域高度",
+		"body":"FGUI:ScrollPane_getViewHeight(widget)"
+	},
+	"获取下拉框可见项数量":{
+		"prefix":"FGUI:GComboBox_getVisibleItemCount",
+		"description":"获取下拉框可见项数量",
+		"body":"FGUI:GComboBox_getVisibleItemCount(widget)"
+	},
+	"设置下拉框可见项数量":{
+		"prefix":"FGUI:GComboBox_setVisibleItemCount",
+		"description":"设置下拉框可见项数量",
+		"body":"FGUI:GComboBox_setVisibleItemCount(widget, count)"
+	},
+	"获取下拉列表组件":{
+		"prefix":"FGUI:GComboBox_getDropdown",
+		"description":"获取下拉列表组件",
+		"body":"FGUI:GComboBox_getDropdown(widget)"
+	},
+	"设置下拉列表组件":{
+		"prefix":"FGUI:GComboBox_setDropdown",
+		"description":"设置下拉列表组件",
+		"body":"FGUI:GComboBox_setDropdown(widget, dropdown)"
+	},
+	"设置选项变化回调":{
+		"prefix":"FGUI:GComboBox_setOnChangeCallback",
+		"description":"设置选项变化回调",
+		"body":"FGUI:GComboBox_setOnChangeCallback(widget, callback)"
+	},
+	"设置下拉框图标":{
+		"prefix":"FGUI:GComboBox_setIcon",
+		"description":"设置下拉框图标",
+		"body":"FGUI:GComboBox_setIcon(widget, url)"
+	},
+	"设置下拉框标题":{
+		"prefix":"FGUI:GComboBox_setTitle",
+		"description":"设置下拉框标题",
+		"body":"FGUI:GComboBox_setTitle(widget, value)"
+	},
+	"设置下拉框文字颜色":{
+		"prefix":"FGUI:GComboBox_setTitleColor",
+		"description":"设置下拉框文字颜色",
+		"body":"FGUI:GComboBox_setTitleColor(widget, color)"
+	},
+	"设置下拉框文字字号":{
+		"prefix":"FGUI:GComboBox_setTitleFontSize",
+		"description":"设置下拉框文字字号",
+		"body":"FGUI:GComboBox_setTitleFontSize(widget, value)"
+	},
+	"设置下拉框选项列表":{
+		"prefix":"FGUI:GComboBox_setItems",
+		"description":"设置下拉框选项列表",
+		"body":"FGUI:GComboBox_setItems(widget, items)"
+	},
+	"获取下拉框选项列表":{
+		"prefix":"FGUI:GComboBox_getItems",
+		"description":"获取下拉框选项列表",
+		"body":"FGUI:GComboBox_getItems(widget)"
+	},
+	"设置下拉框选项图标":{
+		"prefix":"FGUI:GComboBox_setIcons",
+		"description":"设置下拉框选项图标",
+		"body":"FGUI:GComboBox_setIcons(widget, icons)"
+	},
+	"获取下拉框选项图标":{
+		"prefix":"FGUI:GComboBox_getIcons",
+		"description":"获取下拉框选项图标",
+		"body":"FGUI:GComboBox_getIcons(widget)"
+	},
+	"设置下拉框选项值":{
+		"prefix":"FGUI:GComboBox_setValues",
+		"description":"设置下拉框选项值",
+		"body":"FGUI:GComboBox_setValues(widget, values)"
+	},
+	"获取下拉框选项值":{
+		"prefix":"FGUI:GComboBox_getValues",
+		"description":"获取下拉框选项值",
+		"body":"FGUI:GComboBox_getValues(widget)"
+	},
+	"应用列表变更":{
+		"prefix":"FGUI:GComboBox_applyListChange",
+		"description":"应用列表变更",
+		"body":"FGUI:GComboBox_applyListChange(widget)"
+	},
+	"获取当前选中索引 (GComboBox_getSelectedIndex)":{
+		"prefix":"FGUI:GComboBox_getSelectedIndex",
+		"description":"获取当前选中索引",
+		"body":"FGUI:GComboBox_getSelectedIndex(widget)"
+	},
+	"设置选中索引":{
+		"prefix":"FGUI:GComboBox_setSelectedIndex",
+		"description":"设置选中索引",
+		"body":"FGUI:GComboBox_setSelectedIndex(widget, idx)"
+	},
+	"获取当前选中值":{
+		"prefix":"FGUI:GComboBox_getValue",
+		"description":"获取当前选中值",
+		"body":"FGUI:GComboBox_getValue(widget)"
+	},
+	"设置当前选中值":{
+		"prefix":"FGUI:GComboBox_setValue",
+		"description":"设置当前选中值",
+		"body":"FGUI:GComboBox_setValue(widget, value)"
+	},
+	"获取下拉方向":{
+		"prefix":"FGUI:GComboBox_getPopupDirection",
+		"description":"获取下拉方向",
+		"body":"FGUI:GComboBox_getPopupDirection(widget)"
+	},
+	"设置下拉方向":{
+		"prefix":"FGUI:GComboBox_setPopupDirection",
+		"description":"设置下拉方向",
+		"body":"FGUI:GComboBox_setPopupDirection(widget, direction)"
+	},
+	"获取文本组件":{
+		"prefix":"FGUI:GComboBox_getTextField",
+		"description":"获取文本组件",
+		"body":"FGUI:GComboBox_getTextField(widget)"
+	},
+	"刷新下拉列表":{
+		"prefix":"FGUI:GComboBox_updateDropdownList",
+		"description":"刷新下拉列表",
+		"body":"FGUI:GComboBox_updateDropdownList(widget)"
+	},
+	"创建弹出菜单":{
+		"prefix":"FGUI:PopupMenu_createMenu",
+		"description":"创建弹出菜单",
+		"body":"FGUI:PopupMenu_createMenu(url)"
+	},
+	"获取子组件":{
+		"prefix":"FGUI:PopupMenu_getChild",
+		"description":"获取子组件",
+		"body":"FGUI:PopupMenu_getChild(widget, path)"
+	},
+	"添加菜单项(无参回调)":{
+		"prefix":"FGUI:PopupMenu_addItem",
+		"description":"添加菜单项(无参回调)",
+		"body":"FGUI:PopupMenu_addItem(widget, caption, callback)"
+	},
+	"添加菜单项(带参回调)":{
+		"prefix":"FGUI:PopupMenu_addItemRecContext",
+		"description":"添加菜单项(带参回调)",
+		"body":"FGUI:PopupMenu_addItemRecContext(widget, caption, callback)"
+	},
+	"在指定位置添加菜单项(无参回调)":{
+		"prefix":"FGUI:PopupMenu_addItemAt",
+		"description":"在指定位置添加菜单项(无参回调)",
+		"body":"FGUI:PopupMenu_addItemAt(widget, caption, index, callback)"
+	},
+	"在指定位置添加菜单项(带参回调)":{
+		"prefix":"FGUI:PopupMenu_addItemRecContextAt",
+		"description":"在指定位置添加菜单项(带参回调)",
+		"body":"FGUI:PopupMenu_addItemRecContextAt(widget, caption, index, callback)"
+	},
+	"添加分隔条":{
+		"prefix":"FGUI:PopupMenu_addSeperator",
+		"description":"添加分隔条",
+		"body":"FGUI:PopupMenu_addSeperator(widget)"
+	},
+	"在指定位置添加分隔条":{
+		"prefix":"FGUI:PopupMenu_addSeperatorAt",
+		"description":"在指定位置添加分隔条",
+		"body":"FGUI:PopupMenu_addSeperatorAt(widget, index)"
+	},
+	"获取菜单项名称":{
+		"prefix":"FGUI:PopupMenu_getItemName",
+		"description":"获取菜单项名称",
+		"body":"FGUI:PopupMenu_getItemName(widget, index)"
+	},
+	"设置菜单项文本":{
+		"prefix":"FGUI:PopupMenu_setItemText",
+		"description":"设置菜单项文本",
+		"body":"FGUI:PopupMenu_setItemText(widget, name, caption)"
+	},
+	"设置菜单项可见性":{
+		"prefix":"FGUI:PopupMenu_setItemVisible",
+		"description":"设置菜单项可见性",
+		"body":"FGUI:PopupMenu_setItemVisible(widget, name, visible)"
+	},
+	"设置菜单项置灰状态":{
+		"prefix":"FGUI:PopupMenu_setItemGrayed",
+		"description":"设置菜单项置灰状态",
+		"body":"FGUI:PopupMenu_setItemGrayed(widget, name, isGray)"
+	},
+	"设置菜单项可选状态":{
+		"prefix":"FGUI:PopupMenu_setItemCheckable",
+		"description":"设置菜单项可选状态",
+		"body":"FGUI:PopupMenu_setItemCheckable(widget, name, canCheckable)"
+	},
+	"设置菜单项选中状态":{
+		"prefix":"FGUI:PopupMenu_setItemChecked",
+		"description":"设置菜单项选中状态",
+		"body":"FGUI:PopupMenu_setItemChecked(widget, name, isCheck)"
+	},
+	"获取菜单项选中状态":{
+		"prefix":"FGUI:PopupMenu_isItemChecked",
+		"description":"获取菜单项选中状态",
+		"body":"FGUI:PopupMenu_isItemChecked(widget, name)"
+	},
+	"移除菜单项":{
+		"prefix":"FGUI:PopupMenu_removeItem",
+		"description":"移除菜单项",
+		"body":"FGUI:PopupMenu_removeItem(widget, name)"
+	},
+	"清空所有菜单项":{
+		"prefix":"FGUI:PopupMenu_clearItems",
+		"description":"清空所有菜单项",
+		"body":"FGUI:PopupMenu_clearItems(widget)"
+	},
+	"显示弹出菜单":{
+		"prefix":"FGUI:PopupMenu_show",
+		"description":"显示弹出菜单",
+		"body":"FGUI:PopupMenu_show(widget, target, dir, parentMenu)"
+	},
+	"隐藏弹出菜单":{
+		"prefix":"FGUI:PopupMenu_hide",
+		"description":"隐藏弹出菜单",
+		"body":"FGUI:PopupMenu_hide(widget)"
+	},
+	"获取菜单项数量":{
+		"prefix":"FGUI:PopupMenu_getItemCount",
+		"description":"获取菜单项数量",
+		"body":"FGUI:PopupMenu_getItemCount(widget)"
+	},
+	"获取内容面板":{
+		"prefix":"FGUI:PopupMenu_getContentPane",
+		"description":"获取内容面板",
+		"body":"FGUI:PopupMenu_getContentPane(widget)"
+	},
+	"获取菜单列表":{
+		"prefix":"FGUI:PopupMenu_getList",
+		"description":"获取菜单列表",
+		"body":"FGUI:PopupMenu_getList(widget)"
+	},
+	"获得自动计算的pop位置结果":{
+		"prefix":"FGUI:GetPopupPosition",
+		"description":"获得自动计算的pop位置结果",
+		"body":"FGUI:GetPopupPosition(Gobj, target, offsetX, offsetY, dir, horizontalDir)"
+	},
+	"获取点击改变值状态":{
+		"prefix":"FGUI:GSlider_getChangeOnClick",
+		"description":"获取点击改变值状态",
+		"body":"FGUI:GSlider_getChangeOnClick(widget)"
+	},
+	"设置点击改变值状态":{
+		"prefix":"FGUI:GSlider_setChangeOnClick",
+		"description":"设置点击改变值状态",
+		"body":"FGUI:GSlider_setChangeOnClick(widget, value)"
+	},
+	"获取可拖动状态":{
+		"prefix":"FGUI:GSlider_getCanDrag",
+		"description":"获取可拖动状态",
+		"body":"FGUI:GSlider_getCanDrag(widget)"
+	},
+	"设置可拖动状态":{
+		"prefix":"FGUI:GSlider_setCanDrag",
+		"description":"设置可拖动状态",
+		"body":"FGUI:GSlider_setCanDrag(widget, value)"
+	},
+	"添加值改变事件":{
+		"prefix":"FGUI:GSlider_addOnChanged",
+		"description":"添加值改变事件",
+		"body":"FGUI:GSlider_addOnChanged(widget, callback)"
+	},
+	"设置值改变事件":{
+		"prefix":"FGUI:GSlider_setOnChanged",
+		"description":"设置值改变事件",
+		"body":"FGUI:GSlider_setOnChanged(widget, callback)"
+	},
+	"添加滑块触摸结束事件":{
+		"prefix":"FGUI:GSlider_addOnGripTouchEnd",
+		"description":"添加滑块触摸结束事件",
+		"body":"FGUI:GSlider_addOnGripTouchEnd(widget, callback)"
+	},
+	"设置滑块触摸结束事件":{
+		"prefix":"FGUI:GSlider_setOnGripTouchEnd",
+		"description":"设置滑块触摸结束事件",
+		"body":"FGUI:GSlider_setOnGripTouchEnd(widget, callback)"
+	},
+	"获取标题类型":{
+		"prefix":"FGUI:GSlider_getTitleType",
+		"description":"获取标题类型",
+		"body":"FGUI:GSlider_getTitleType(widget)"
+	},
+	"设置标题类型":{
+		"prefix":"FGUI:GSlider_setTitleType",
+		"description":"设置标题类型",
+		"body":"FGUI:GSlider_setTitleType(widget, titleType)"
+	},
+	"获取最小值":{
+		"prefix":"FGUI:GSlider_getMin",
+		"description":"获取最小值",
+		"body":"FGUI:GSlider_getMin(widget)"
+	},
+	"设置最小值":{
+		"prefix":"FGUI:GSlider_setMin",
+		"description":"设置最小值",
+		"body":"FGUI:GSlider_setMin(widget, value)"
+	},
+	"获取最大值":{
+		"prefix":"FGUI:GSlider_getMax",
+		"description":"获取最大值",
+		"body":"FGUI:GSlider_getMax(widget)"
+	},
+	"设置最大值":{
+		"prefix":"FGUI:GSlider_setMax",
+		"description":"设置最大值",
+		"body":"FGUI:GSlider_setMax(widget, value)"
+	},
+	"获取当前值":{
+		"prefix":"FGUI:GSlider_getValue",
+		"description":"获取当前值",
+		"body":"FGUI:GSlider_getValue(widget)"
+	},
+	"设置当前值":{
+		"prefix":"FGUI:GSlider_setValue",
+		"description":"设置当前值",
+		"body":"FGUI:GSlider_setValue(widget, value)"
+	},
+	"获取整数模式":{
+		"prefix":"FGUI:GSlider_getWholeNumbers",
+		"description":"获取整数模式",
+		"body":"FGUI:GSlider_getWholeNumbers(widget)"
+	},
+	"设置整数模式":{
+		"prefix":"FGUI:GSlider_setWholeNumbers",
+		"description":"设置整数模式",
+		"body":"FGUI:GSlider_setWholeNumbers(widget, value)"
+	},
+	"加载按钮纹理":{
+		"prefix":"FGUI:GButton_loadTextures",
+		"description":"加载按钮纹理",
+		"body":"FGUI:GButton_loadTextures(widget, normalURL, pressedURL)"
+	},
+	"设置按钮默认图标":{
+		"prefix":"FGUI:GButton_setIcon",
+		"description":"设置按钮默认图标",
+		"body":"FGUI:GButton_setIcon(widget, url, safe)"
+	},
+	"设置按钮选中图标":{
+		"prefix":"FGUI:GButton_setSelectIcon",
+		"description":"设置按钮选中图标",
+		"body":"FGUI:GButton_setSelectIcon(widget, url)"
+	},
+	"设置按钮默认文本":{
+		"prefix":"FGUI:GButton_setTitle",
+		"description":"设置按钮默认文本",
+		"body":"FGUI:GButton_setTitle(widget, value)"
+	},
+	"设置按钮选中文本":{
+		"prefix":"FGUI:GButton_setSelectTitle",
+		"description":"设置按钮选中文本",
+		"body":"FGUI:GButton_setSelectTitle(widget, value)"
+	},
+	"设置按钮文本颜色":{
+		"prefix":"FGUI:GButton_setTitleColor",
+		"description":"设置按钮文本颜色",
+		"body":"FGUI:GButton_setTitleColor(widget, value)"
+	},
+	"设置按钮文本字号":{
+		"prefix":"FGUI:GButton_setTitleFontSize",
+		"description":"设置按钮文本字号",
+		"body":"FGUI:GButton_setTitleFontSize(widget, value)"
+	},
+	"设置按钮文本字体":{
+		"prefix":"FGUI:GButton_setTitleFontName",
+		"description":"设置按钮文本字体",
+		"body":"FGUI:GButton_setTitleFontName(widget, value)"
+	},
+	"设置按钮文本最大宽度":{
+		"prefix":"FGUI:GButton_setMaxLineWidth",
+		"description":"设置按钮文本最大宽度",
+		"body":"FGUI:GButton_setMaxLineWidth(widget, width)"
+	},
+	"启用文本描边":{
+		"prefix":"FGUI:GButton_titleEnableOutline",
+		"description":"启用文本描边",
+		"body":"FGUI:GButton_titleEnableOutline(widget, color, outline)"
+	},
+	"禁用文本描边":{
+		"prefix":"FGUI:GButton_titleDisableOutLine",
+		"description":"禁用文本描边",
+		"body":"FGUI:GButton_titleDisableOutLine(widget)"
+	},
+	"设置按钮可用状态":{
+		"prefix":"FGUI:GButton_setBright",
+		"description":"设置按钮可用状态",
+		"body":"FGUI:GButton_setBright(widget, value)"
+	},
+	"设置按钮置灰状态":{
+		"prefix":"FGUI:GButton_setGrey",
+		"description":"设置按钮置灰状态",
+		"body":"FGUI:GButton_setGrey(widget, isGrey)"
+	},
+	"设置点击自动切换状态":{
+		"prefix":"FGUI:GButton_setChangeStateOnClick",
+		"description":"设置点击自动切换状态",
+		"body":"FGUI:GButton_setChangeStateOnClick(widget, bChange)"
+	},
+	"设置关联弹出组件":{
+		"prefix":"FGUI:GButton_setLinkedPopup",
+		"description":"设置关联弹出组件",
+		"body":"FGUI:GButton_setLinkedPopup(widget, Gobject)"
+	},
+	"设置状态改变回调":{
+		"prefix":"FGUI:GButton_setOnChangedCallback",
+		"description":"设置状态改变回调",
+		"body":"FGUI:GButton_setOnChangedCallback(widget, callback)"
+	},
+	"获取按钮选中状态":{
+		"prefix":"FGUI:GButton_getSelected",
+		"description":"获取按钮选中状态",
+		"body":"FGUI:GButton_getSelected(widget)"
+	},
+	"设置按钮选中状态":{
+		"prefix":"FGUI:GButton_setSelected",
+		"description":"设置按钮选中状态",
+		"body":"FGUI:GButton_setSelected(widget, bSelected)"
+	},
+	"获取按钮类型":{
+		"prefix":"FGUI:GButton_getMode",
+		"description":"获取按钮类型",
+		"body":"FGUI:GButton_getMode(widget)"
+	},
+	"设置按钮类型":{
+		"prefix":"FGUI:GButton_setMode",
+		"description":"设置按钮类型",
+		"body":"FGUI:GButton_setMode(widget, buttonMode)"
+	},
+	"模拟按钮点击":{
+		"prefix":"FGUI:GButton_fireClick",
+		"description":"模拟按钮点击",
+		"body":"FGUI:GButton_fireClick(widget, bDownEffect, bClickCall)"
+	},
+	"获取按钮文本组件":{
+		"prefix":"FGUI:GButton_getTextField",
+		"description":"获取按钮文本组件",
+		"body":"FGUI:GButton_getTextField(widget)"
+	},
+	"模拟按钮点击(特效同步)":{
+		"prefix":"FGUI:SimulateClick",
+		"description":"模拟按钮点击(特效同步)",
+		"body":"FGUI:SimulateClick(widget, bDownEffect)"
+	},
+	"绑定3D模型到UI组件":{
+		"prefix":"FGUI:UIModel_bind",
+		"description":"绑定3D模型到UI组件",
+		"body":"FGUI:UIModel_bind(component)"
+	},
+	"解绑UI组件中的3D模型":{
+		"prefix":"FGUI:UIModel_unbind",
+		"description":"解绑UI组件中的3D模型",
+		"body":"FGUI:UIModel_unbind(widget)"
+	},
+	"设置3D模型加载回调":{
+		"prefix":"FGUI:UIModel_setModelCallback",
+		"description":"设置3D模型加载回调",
+		"body":"FGUI:UIModel_setModelCallback(widget, callback)"
+	},
+	"添加lego模型到UI组件":{
+		"prefix":"FGUI:UIModel_addLegoModel",
+		"description":"添加lego模型到UI组件",
+		"body":"FGUI:UIModel_addLegoModel(widget, legoId, pos, rot, scale, hideShadow)"
+	},
+	"添加游戏对象到UI组件":{
+		"prefix":"FGUI:UIModel_addGameObject",
+		"description":"添加游戏对象到UI组件",
+		"body":"FGUI:UIModel_addGameObject(widget, path, pos, rot, scale)"
+	},
+	"添加特效到UI组件":{
+		"prefix":"FGUI:UIModel_addFx",
+		"description":"添加特效到UI组件",
+		"body":"FGUI:UIModel_addFx(widget, fxId, loop, pos, rot, scale)"
+	},
+	"添加角色模型到UI组件":{
+		"prefix":"FGUI:UIModel_addCharacterModel",
+		"description":"添加角色模型到UI组件",
+		"body":"FGUI:UIModel_addCharacterModel(widget, extData, pos, rot, scale)"
+	},
+	"移除UI模型":{
+		"prefix":"FGUI:UIModel_remove",
+		"description":"移除UI模型",
+		"body":"FGUI:UIModel_remove(widget, index)"
+	},
+	"清理UI组件3D模型":{
+		"prefix":"FGUI:UIModel_clear",
+		"description":"清理UI组件3D模型",
+		"body":"FGUI:UIModel_clear(widget)"
+	},
+	"播放模型动画":{
+		"prefix":"FGUI:UIModel_playAnimation",
+		"description":"播放模型动画",
+		"body":"FGUI:UIModel_playAnimation(widget, index, name, speed, fadeTime, startTime)"
+	},
+	"设置UI组件角色模型子部件动画":{
+		"prefix":"FGUI:UIModel_setCharacterAnim",
+		"description":"设置UI组件角色模型子部件动画",
+		"body":"FGUI:UIModel_setCharacterAnim(widget, index, id, type)"
+	},
+	"设置UI组件角色模型子部件特效":{
+		"prefix":"FGUI:UIModel_setCharacterFx",
+		"description":"设置UI组件角色模型子部件特效",
+		"body":"FGUI:UIModel_setCharacterFx(widget, index, id, type)"
+	},
+	"应用UIModel设置":{
+		"prefix":"FGUI:UIModel_apply",
+		"description":"应用UIModel设置",
+		"body":"FGUI:UIModel_apply(widget, index)"
+	},
+	"暂停UI模型动画":{
+		"prefix":"FGUI:UIModel_pause",
+		"description":"暂停UI模型动画",
+		"body":"FGUI:UIModel_pause(widget, index)"
+	},
+	"继续播放UI模型动画":{
+		"prefix":"FGUI:UIModel_resume",
+		"description":"继续播放UI模型动画",
+		"body":"FGUI:UIModel_resume(widget, index)"
+	},
+	"设置动画播放速度":{
+		"prefix":"FGUI:UIModel_setSpeed",
+		"description":"设置动画播放速度",
+		"body":"FGUI:UIModel_setSpeed(widget, index, speed)"
+	},
+	"停止UI模型特效":{
+		"prefix":"FGUI:UIModel_stopFx",
+		"description":"停止UI模型特效",
+		"body":"FGUI:UIModel_stopFx(widget, index)"
+	},
+	"播放UI模型特效":{
+		"prefix":"FGUI:UIModel_playFx",
+		"description":"播放UI模型特效",
+		"body":"FGUI:UIModel_playFx(widget, index)"
+	},
+	"暂停UI模型特效":{
+		"prefix":"FGUI:UIModel_pauseFx",
+		"description":"暂停UI模型特效",
+		"body":"FGUI:UIModel_pauseFx(widget, index)"
+	},
+	"重播UI模型特效":{
+		"prefix":"FGUI:UIModel_replayFx",
+		"description":"重播UI模型特效",
+		"body":"FGUI:UIModel_replayFx(widget, index)"
+	},
+	"获取UI模型动画长度":{
+		"prefix":"FGUI:UIModel_getAnimClipLength",
+		"description":"获取UI模型动画长度",
+		"body":"FGUI:UIModel_getAnimClipLength(widget, index, name)"
+	},
+	"设置UI模型父级欧拉角":{
+		"prefix":"FGUI:UIModel_setParentEulerAngles",
+		"description":"设置UI模型父级欧拉角",
+		"body":"FGUI:UIModel_setParentEulerAngles(widget, x, y, z)"
+	},
+	"设置模型欧拉角":{
+		"prefix":"FGUI:UIModel_setObjectEulerAngles",
+		"description":"设置模型欧拉角",
+		"body":"FGUI:UIModel_setObjectEulerAngles(widget, index, x, y, z)"
+	},
+	"获取模型欧拉角":{
+		"prefix":"FGUI:UIModel_getObjectEulerAngles",
+		"description":"获取模型欧拉角",
+		"body":"FGUI:UIModel_getObjectEulerAngles(widget, index)"
+	},
+	"获取监听器类型":{
+		"prefix":"FGUI:EventListener_getType",
+		"description":"获取监听器类型",
+		"body":"FGUI:EventListener_getType(listener)"
+	},
+	"添加事件监听回调":{
+		"prefix":"FGUI:EventListener_add",
+		"description":"添加事件监听回调",
+		"body":"FGUI:EventListener_add(listener, callback)"
+	},
+	"移除事件监听回调":{
+		"prefix":"FGUI:EventListener_remove",
+		"description":"移除事件监听回调",
+		"body":"FGUI:EventListener_remove(listener, callback)"
+	},
+	"设置事件监听回调":{
+		"prefix":"FGUI:EventListener_set",
+		"description":"设置事件监听回调",
+		"body":"FGUI:EventListener_set(listener, callback)"
+	},
+	"清空事件监听":{
+		"prefix":"FGUI:EventListener_clear",
+		"description":"清空事件监听",
+		"body":"FGUI:EventListener_clear(listener)"
+	},
+	"添加监听器捕获":{
+		"prefix":"FGUI:EventListener_addCapture",
+		"description":"添加监听器捕获",
+		"body":"FGUI:EventListener_addCapture(listener, eventHandler)"
+	},
+	"移除监听器捕获":{
+		"prefix":"FGUI:EventListener_removeCapture",
+		"description":"移除监听器捕获",
+		"body":"FGUI:EventListener_removeCapture(listener, eventHandler)"
+	},
+	"执行动作":{
+		"prefix":"FGUI:runAction",
+		"description":"执行动作",
+		"body":"FGUI:runAction(widget, action, tag)"
+	},
+	"停止所有动作":{
+		"prefix":"FGUI:stopAllActions",
+		"description":"停止所有动作",
+		"body":"FGUI:stopAllActions(widget)"
+	},
+	"检查是否存在指定动作":{
+		"prefix":"FGUI:haveActionByTag",
+		"description":"检查是否存在指定动作",
+		"body":"FGUI:haveActionByTag(widget, tag)"
+	},
+	"停止指定动作":{
+		"prefix":"FGUI:stopActionByTag",
+		"description":"停止指定动作",
+		"body":"FGUI:stopActionByTag(widget, tag)"
+	},
+	"创建移动到绝对位置动作":{
+		"prefix":"FGUI:ActionMoveTo",
+		"description":"创建移动到绝对位置动作",
+		"body":"FGUI:ActionMoveTo(time, x, y)"
+	},
+	"创建相对移动动作":{
+		"prefix":"FGUI:ActionMoveBy",
+		"description":"创建相对移动动作",
+		"body":"FGUI:ActionMoveBy(time, x, y)"
+	},
+	"创建缩放到指定比例动作":{
+		"prefix":"FGUI:ActionScaleTo",
+		"description":"创建缩放到指定比例动作",
+		"body":"FGUI:ActionScaleTo(time, ratio, ratioY)"
+	},
+	"创建相对缩放动作":{
+		"prefix":"FGUI:ActionScaleBy",
+		"description":"创建相对缩放动作",
+		"body":"FGUI:ActionScaleBy(time, ratio, ratioY)"
+	},
+	"创建旋转到指定角度动作":{
+		"prefix":"FGUI:ActionRotateTo",
+		"description":"创建旋转到指定角度动作",
+		"body":"FGUI:ActionRotateTo(time, angle)"
+	},
+	"创建相对旋转动作":{
+		"prefix":"FGUI:ActionRotateBy",
+		"description":"创建相对旋转动作",
+		"body":"FGUI:ActionRotateBy(time, angle)"
+	},
+	"创建淡入动作":{
+		"prefix":"FGUI:ActionFadeIn",
+		"description":"创建淡入动作",
+		"body":"FGUI:ActionFadeIn(time)"
+	},
+	"创建淡出动作":{
+		"prefix":"FGUI:ActionFadeOut",
+		"description":"创建淡出动作",
+		"body":"FGUI:ActionFadeOut(time)"
+	},
+	"创建透明度变化动作":{
+		"prefix":"FGUI:ActionFadeTo",
+		"description":"创建透明度变化动作",
+		"body":"FGUI:ActionFadeTo(time, opacity)"
+	},
+	"执行进度条动画（仅GProgress对象使用）":{
+		"prefix":"FGUI:ActionProgressTo",
+		"description":"执行进度条动画（仅GProgress对象使用）",
+		"body":"FGUI:ActionProgressTo(time, v)"
+	},
+	"创建进度条相关动作":{
+		"prefix":"FGUI:ActionProgressBy",
+		"description":"创建进度条相关动作",
+		"body":"FGUI:ActionProgressBy(time, v)"
+	},
+	"执行缩放相关动作":{
+		"prefix":"FGUI:ActionResizeTo",
+		"description":"执行缩放相关动作",
+		"body":"FGUI:ActionResizeTo(time, w, h)"
+	},
+	"创建闪烁动作":{
+		"prefix":"FGUI:ActionBlink",
+		"description":"创建闪烁动作",
+		"body":"FGUI:ActionBlink(time, num)"
+	},
+	"创建回调动作":{
+		"prefix":"FGUI:ActionCallFunc",
+		"description":"创建回调动作",
+		"body":"FGUI:ActionCallFunc(callback)"
+	},
+	"创建延迟动作":{
+		"prefix":"FGUI:ActionDelayTime",
+		"description":"创建延迟动作",
+		"body":"FGUI:ActionDelayTime(time)"
+	},
+	"创建显示动作":{
+		"prefix":"FGUI:ActionShow",
+		"description":"创建显示动作",
+		"body":"FGUI:ActionShow()"
+	},
+	"创建隐藏动作":{
+		"prefix":"FGUI:ActionHide",
+		"description":"创建隐藏动作",
+		"body":"FGUI:ActionHide()"
+	},
+	"创建顺序动作":{
+		"prefix":"FGUI:ActionSequence",
+		"description":"创建顺序动作",
+		"body":"FGUI:ActionSequence(...)"
+	},
+	"创建并行动作":{
+		"prefix":"FGUI:ActionSpawn",
+		"description":"创建并行动作",
+		"body":"FGUI:ActionSpawn(...)"
+	},
+	"创建重复动作":{
+		"prefix":"FGUI:ActionRepeat",
+		"description":"创建重复动作",
+		"body":"FGUI:ActionRepeat(action, time)"
+	},
+	"创建无限重复动作":{
+		"prefix":"FGUI:ActionRepeatForever",
+		"description":"创建无限重复动作",
+		"body":"FGUI:ActionRepeatForever(action)"
+	},
+	"创建自移除动作":{
+		"prefix":"FGUI:ActionRemoveSelf",
+		"description":"创建自移除动作",
+		"body":"FGUI:ActionRemoveSelf(dispose)"
+	},
+	"创建弹跳进入缓动动作":{
+		"prefix":"FGUI:ActionEaseBounceIn",
+		"description":"创建弹跳进入缓动动作",
+		"body":"FGUI:ActionEaseBounceIn(action)"
+	},
+	"创建弹跳退出缓动动作":{
+		"prefix":"FGUI:ActionEaseBounceOut",
+		"description":"创建弹跳退出缓动动作",
+		"body":"FGUI:ActionEaseBounceOut(action)"
+	},
+	"创建弹跳进入退出缓动动作":{
+		"prefix":"FGUI:ActionEaseBounceInOut",
+		"description":"创建弹跳进入退出缓动动作",
+		"body":"FGUI:ActionEaseBounceInOut(action)"
+	},
+	"创建回弹进入缓动动作":{
+		"prefix":"FGUI:ActionEaseBackIn",
+		"description":"创建回弹进入缓动动作",
+		"body":"FGUI:ActionEaseBackIn(action)"
+	},
+	"创建回弹退出缓动动作":{
+		"prefix":"FGUI:ActionEaseBackOut",
+		"description":"创建回弹退出缓动动作",
+		"body":"FGUI:ActionEaseBackOut(action)"
+	},
+	"创建回弹进入退出缓动动作":{
+		"prefix":"FGUI:ActionEaseBackInOut",
+		"description":"创建回弹进入退出缓动动作",
+		"body":"FGUI:ActionEaseBackInOut(action)"
+	},
+	"创建正弦缓入动作":{
+		"prefix":"FGUI:ActionEaseSineIn",
+		"description":"创建正弦缓入动作",
+		"body":"FGUI:ActionEaseSineIn(action)"
+	},
+	"创建正弦缓出动作":{
+		"prefix":"FGUI:ActionEaseSineOut",
+		"description":"创建正弦缓出动作",
+		"body":"FGUI:ActionEaseSineOut(action)"
+	},
+	"创建正弦缓入缓出动作":{
+		"prefix":"FGUI:ActionEaseSineInOut",
+		"description":"创建正弦缓入缓出动作",
+		"body":"FGUI:ActionEaseSineInOut(action)"
+	},
+	"创建弹性缓入动作":{
+		"prefix":"FGUI:ActionEaseElasticIn",
+		"description":"创建弹性缓入动作",
+		"body":"FGUI:ActionEaseElasticIn(action)"
+	},
+	"创建弹性缓出动作":{
+		"prefix":"FGUI:ActionEaseElasticOut",
+		"description":"创建弹性缓出动作",
+		"body":"FGUI:ActionEaseElasticOut(action)"
+	},
+	"创建弹性缓入缓出动作":{
+		"prefix":"FGUI:ActionEaseElasticInOut",
+		"description":"创建弹性缓入缓出动作",
+		"body":"FGUI:ActionEaseElasticInOut(action)"
+	},
+	"创建贝塞尔曲线动作":{
+		"prefix":"FGUI:ActionBezierTo",
+		"description":"创建贝塞尔曲线动作",
+		"body":"FGUI:ActionBezierTo(time, ex, ey, cx1, cy1, cx2, cy2)"
+	},
+	"设置关联滚动面板":{
+		"prefix":"FGUI:GScrollBar_setScrollPane",
+		"description":"设置关联滚动面板",
+		"body":"FGUI:GScrollBar_setScrollPane(widget, scrollPane, vertical)"
+	},
+	"设置显示比例":{
+		"prefix":"FGUI:GScrollBar_setDisplayPerc",
+		"description":"设置显示比例",
+		"body":"FGUI:GScrollBar_setDisplayPerc(widget, value)"
+	},
+	"设置滚动位置比例":{
+		"prefix":"FGUI:GScrollBar_setScrollPerc",
+		"description":"设置滚动位置比例",
+		"body":"FGUI:GScrollBar_setScrollPerc(widget, value)"
+	},
+	"获取最小尺寸":{
+		"prefix":"FGUI:GScrollBar_getMinSize",
+		"description":"获取最小尺寸",
+		"body":"FGUI:GScrollBar_getMinSize(widget)"
+	},
+	"获取滑块拖动状态":{
+		"prefix":"FGUI:GScrollBar_getGripDragging",
+		"description":"获取滑块拖动状态",
+		"body":"FGUI:GScrollBar_getGripDragging(widget)"
+	},
+	"添加文本改变事件":{
+		"prefix":"FGUI:GTextInput_addOnChanged",
+		"description":"添加文本改变事件",
+		"body":"FGUI:GTextInput_addOnChanged(widget, callback)"
+	},
+	"设置文本改变事件":{
+		"prefix":"FGUI:GTextInput_setOnChanged",
+		"description":"设置文本改变事件",
+		"body":"FGUI:GTextInput_setOnChanged(widget, callback)"
+	},
+	"添加提交事件":{
+		"prefix":"FGUI:GTextInput_addOnSubmit",
+		"description":"添加提交事件",
+		"body":"FGUI:GTextInput_addOnSubmit(widget, callback)"
+	},
+	"设置提交事件":{
+		"prefix":"FGUI:GTextInput_setOnSubmit",
+		"description":"设置提交事件",
+		"body":"FGUI:GTextInput_setOnSubmit(widget, callback)"
+	},
+	"获取可编辑状态":{
+		"prefix":"FGUI:GTextInput_getEditable",
+		"description":"获取可编辑状态",
+		"body":"FGUI:GTextInput_getEditable(widget)"
+	},
+	"设置可编辑状态":{
+		"prefix":"FGUI:GTextInput_setEditable",
+		"description":"设置可编辑状态",
+		"body":"FGUI:GTextInput_setEditable(widget, value)"
+	},
+	"获取输入隐藏状态":{
+		"prefix":"FGUI:GTextInput_getHideInput",
+		"description":"获取输入隐藏状态",
+		"body":"FGUI:GTextInput_getHideInput(widget)"
+	},
+	"设置输入隐藏状态":{
+		"prefix":"FGUI:GTextInput_setHideInput",
+		"description":"设置输入隐藏状态",
+		"body":"FGUI:GTextInput_setHideInput(widget, value)"
+	},
+	"获取最大长度":{
+		"prefix":"FGUI:GTextInput_getMaxLength",
+		"description":"获取最大长度",
+		"body":"FGUI:GTextInput_getMaxLength(widget)"
+	},
+	"设置最大长度":{
+		"prefix":"FGUI:GTextInput_setMaxLength",
+		"description":"设置最大长度",
+		"body":"FGUI:GTextInput_setMaxLength(widget, value)"
+	},
+	"获取输入限制规则":{
+		"prefix":"FGUI:GTextInput_getRestrict",
+		"description":"获取输入限制规则",
+		"body":"FGUI:GTextInput_getRestrict(widget)"
+	},
+	"设置输入限制规则":{
+		"prefix":"FGUI:GTextInput_setRestrict",
+		"description":"设置输入限制规则",
+		"body":"FGUI:GTextInput_setRestrict(widget, value)"
+	},
+	"获取密码显示状态":{
+		"prefix":"FGUI:GTextInput_getDisplayAsPassword",
+		"description":"获取密码显示状态",
+		"body":"FGUI:GTextInput_getDisplayAsPassword(widget)"
+	},
+	"设置密码显示状态":{
+		"prefix":"FGUI:GTextInput_setDisplayAsPassword",
+		"description":"设置密码显示状态",
+		"body":"FGUI:GTextInput_setDisplayAsPassword(widget, value)"
+	},
+	"获取光标位置":{
+		"prefix":"FGUI:GTextInput_getCaretPosition",
+		"description":"获取光标位置",
+		"body":"FGUI:GTextInput_getCaretPosition(widget)"
+	},
+	"设置光标位置":{
+		"prefix":"FGUI:GTextInput_setCaretPosition",
+		"description":"设置光标位置",
+		"body":"FGUI:GTextInput_setCaretPosition(widget, value)"
+	},
+	"获取提示文本":{
+		"prefix":"FGUI:GTextInput_getPromptText",
+		"description":"获取提示文本",
+		"body":"FGUI:GTextInput_getPromptText(widget)"
+	},
+	"设置提示文本":{
+		"prefix":"FGUI:GTextInput_setPromptText",
+		"description":"设置提示文本",
+		"body":"FGUI:GTextInput_setPromptText(widget, value)"
+	},
+	"获取键盘输入状态":{
+		"prefix":"FGUI:GTextInput_getKeyboardInput",
+		"description":"获取键盘输入状态",
+		"body":"FGUI:GTextInput_getKeyboardInput(widget)"
+	},
+	"设置键盘输入状态":{
+		"prefix":"FGUI:GTextInput_setKeyboardInput",
+		"description":"设置键盘输入状态",
+		"body":"FGUI:GTextInput_setKeyboardInput(widget, value)"
+	},
+	"获取键盘类型":{
+		"prefix":"FGUI:GTextInput_getKeyboardType",
+		"description":"获取键盘类型",
+		"body":"FGUI:GTextInput_getKeyboardType(widget)"
+	},
+	"设置键盘类型":{
+		"prefix":"FGUI:GTextInput_setKeyboardType",
+		"description":"设置键盘类型",
+		"body":"FGUI:GTextInput_setKeyboardType(widget, value)"
+	},
+	"获取IME禁用状态":{
+		"prefix":"FGUI:GTextInput_getDisableIME",
+		"description":"获取IME禁用状态",
+		"body":"FGUI:GTextInput_getDisableIME(widget)"
+	},
+	"设置IME禁用状态":{
+		"prefix":"FGUI:GTextInput_setDisableIME",
+		"description":"设置IME禁用状态",
+		"body":"FGUI:GTextInput_setDisableIME(widget, value)"
+	},
+	"获取边框状态":{
+		"prefix":"FGUI:GTextInput_getBorder",
+		"description":"获取边框状态",
+		"body":"FGUI:GTextInput_getBorder(widget)"
+	},
+	"设置边框状态":{
+		"prefix":"FGUI:GTextInput_setBorder",
+		"description":"设置边框状态",
+		"body":"FGUI:GTextInput_setBorder(widget, value)"
+	},
+	"获取圆角半径":{
+		"prefix":"FGUI:GTextInput_getCorner",
+		"description":"获取圆角半径",
+		"body":"FGUI:GTextInput_getCorner(widget)"
+	},
+	"设置圆角半径":{
+		"prefix":"FGUI:GTextInput_setCorner",
+		"description":"设置圆角半径",
+		"body":"FGUI:GTextInput_setCorner(widget, value)"
+	},
+	"获取边框颜色":{
+		"prefix":"FGUI:GTextInput_getBorderColor",
+		"description":"获取边框颜色",
+		"body":"FGUI:GTextInput_getBorderColor(widget)"
+	},
+	"设置边框颜色":{
+		"prefix":"FGUI:GTextInput_setBorderColor",
+		"description":"设置边框颜色",
+		"body":"FGUI:GTextInput_setBorderColor(widget, color)"
+	},
+	"获取背景颜色":{
+		"prefix":"FGUI:GTextInput_getBackgroundColor",
+		"description":"获取背景颜色",
+		"body":"FGUI:GTextInput_getBackgroundColor(widget)"
+	},
+	"设置背景颜色":{
+		"prefix":"FGUI:GTextInput_setBackgroundColor",
+		"description":"设置背景颜色",
+		"body":"FGUI:GTextInput_setBackgroundColor(widget, color)"
+	},
+	"获取鼠标滚轮状态":{
+		"prefix":"FGUI:GTextInput_getMouseWheelEnabled",
+		"description":"获取鼠标滚轮状态",
+		"body":"FGUI:GTextInput_getMouseWheelEnabled(widget)"
+	},
+	"设置鼠标滚轮状态":{
+		"prefix":"FGUI:GTextInput_setMouseWheelEnabled",
+		"description":"设置鼠标滚轮状态",
+		"body":"FGUI:GTextInput_setMouseWheelEnabled(widget, value)"
+	},
+	"设置文本选区":{
+		"prefix":"FGUI:GTextInput_setSelection",
+		"description":"设置文本选区",
+		"body":"FGUI:GTextInput_setSelection(widget, start, length)"
+	},
+	"替换选中文本":{
+		"prefix":"FGUI:GTextInput_replaceSelection",
+		"description":"替换选中文本",
+		"body":"FGUI:GTextInput_replaceSelection(widget, value)"
+	},
+	"获取文本内容":{
+		"prefix":"FGUI:GTextInput_getText",
+		"description":"获取文本内容",
+		"body":"FGUI:GTextInput_getText(widget)"
+	},
+	"设置文本内容":{
+		"prefix":"FGUI:GTextInput_setText",
+		"description":"设置文本内容",
+		"body":"FGUI:GTextInput_setText(widget, value)"
+	},
+	"获取FGUI组件控制器":{
+		"prefix":"FGUI:getController",
+		"description":"获取FGUI组件控制器",
+		"body":"FGUI:getController(component, Cname)"
+	},
+	"设置控制器选择index":{
+		"prefix":"FGUI:Controller_setSelectedIndex",
+		"description":"设置控制器选择index",
+		"body":"FGUI:Controller_setSelectedIndex(controller, index)"
+	},
+	"获取控制器当前选中索引":{
+		"prefix":"FGUI:Controller_getSelectedIndex",
+		"description":"获取控制器当前选中索引",
+		"body":"FGUI:Controller_getSelectedIndex(controller)"
+	},
+	"添加控制器值变化监听（可叠加）":{
+		"prefix":"FGUI:Controller_addOnChanged",
+		"description":"添加控制器值变化监听（可叠加）",
+		"body":"FGUI:Controller_addOnChanged(controller, callback)"
+	},
+	"设置控制器值变化监听（覆盖式）":{
+		"prefix":"FGUI:Controller_setOnChanged",
+		"description":"设置控制器值变化监听（覆盖式）",
+		"body":"FGUI:Controller_setOnChanged(controller, callback)"
+	},
+	"播放适配":{
+		"prefix":"FGUI:Video_showVideo",
+		"description":"播放适配",
+		"body":"FGUI:Video_showVideo(parent, url, bPlayOnAwake)"
+	},
+	"设置视频加载完成回调":{
+		"prefix":"FGUI:Video_prepareComplete",
+		"description":"设置视频加载完成回调",
+		"body":"FGUI:Video_prepareComplete(video, callback)"
+	},
+	"设置视频开始播放回调":{
+		"prefix":"FGUI:Video_started",
+		"description":"设置视频开始播放回调",
+		"body":"FGUI:Video_started(video, callback)"
+	},
+	"设置视频结束播放回调":{
+		"prefix":"FGUI:Video_loopPointReached",
+		"description":"设置视频结束播放回调",
+		"body":"FGUI:Video_loopPointReached(video, callback)"
+	},
+	"播放视频":{
+		"prefix":"FGUI:Video_play",
+		"description":"播放视频",
+		"body":"FGUI:Video_play(video)"
+	},
+	"停止视频":{
+		"prefix":"FGUI:Video_stop",
+		"description":"停止视频",
+		"body":"FGUI:Video_stop(video)"
+	},
+	"暂停视频":{
+		"prefix":"FGUI:Video_pause",
+		"description":"暂停视频",
+		"body":"FGUI:Video_pause(video)"
+	},
+	"设置是否循环播放视频":{
+		"prefix":"FGUI:Video_setLoop",
+		"description":"设置是否循环播放视频",
+		"body":"FGUI:Video_setLoop(video, bLoop)"
+	},
+	"设置视频音量":{
+		"prefix":"FGUI:Video_setVolume",
+		"description":"设置视频音量",
+		"body":"FGUI:Video_setVolume(video, value)"
+	},
+	"关闭视频UI":{
+		"prefix":"FGUI:Video_close",
+		"description":"关闭视频UI",
+		"body":"FGUI:Video_close(video)"
+	},
+	"获取根节点":{
+		"prefix":"FGUI:GTree_getRootNode",
+		"description":"获取根节点",
+		"body":"FGUI:GTree_getRootNode(widget)"
+	},
+	"获取缩进值":{
+		"prefix":"FGUI:GTree_getIndent",
+		"description":"获取缩进值",
+		"body":"FGUI:GTree_getIndent(widget)"
+	},
+	"设置缩进值":{
+		"prefix":"FGUI:GTree_setIndent",
+		"description":"设置缩进值",
+		"body":"FGUI:GTree_setIndent(widget, value)"
+	},
+	"获取点击展开状态":{
+		"prefix":"FGUI:GTree_getClickToExpand",
+		"description":"获取点击展开状态",
+		"body":"FGUI:GTree_getClickToExpand(widget)"
+	},
+	"设置点击展开状态":{
+		"prefix":"FGUI:GTree_setClickToExpand",
+		"description":"设置点击展开状态",
+		"body":"FGUI:GTree_setClickToExpand(widget, value)"
+	},
+	"获取选中节点":{
+		"prefix":"FGUI:GTree_getSelectedNode",
+		"description":"获取选中节点",
+		"body":"FGUI:GTree_getSelectedNode(widget)"
+	},
+	"获取多个选中节点":{
+		"prefix":"FGUI:GTree_getSelectedNodes",
+		"description":"获取多个选中节点",
+		"body":"FGUI:GTree_getSelectedNodes(widget, list)"
+	},
+	"选中节点":{
+		"prefix":"FGUI:GTree_selectNode",
+		"description":"选中节点",
+		"body":"FGUI:GTree_selectNode(widget, treeNode)"
+	},
+	"取消选中节点":{
+		"prefix":"FGUI:GTree_unSelectNode",
+		"description":"取消选中节点",
+		"body":"FGUI:GTree_unSelectNode(widget, treeNode)"
+	},
+	"展开所有节点":{
+		"prefix":"FGUI:GTree_expandAll",
+		"description":"展开所有节点",
+		"body":"FGUI:GTree_expandAll(widget, treeNode)"
+	},
+	"折叠所有节点":{
+		"prefix":"FGUI:GTree_collapseAll",
+		"description":"折叠所有节点",
+		"body":"FGUI:GTree_collapseAll(widget, treeNode)"
+	},
+	"更新节点时的渲染回调":{
+		"prefix":"FGUI:GTree_treeNodeRender",
+		"description":"更新节点时的渲染回调",
+		"body":"FGUI:GTree_treeNodeRender(widget, callBack)"
+	},
+	"当节点即将展开或者收缩时回调。":{
+		"prefix":"FGUI:GTree_treeNodeWillExpand",
+		"description":"当节点即将展开或者收缩时回调。",
+		"body":"FGUI:GTree_treeNodeWillExpand(widget, callBack)"
+	},
+	"创建树节点":{
+		"prefix":"FGUI:GTreeNode_create",
+		"description":"创建树节点",
+		"body":"FGUI:GTreeNode_create(url, hasChild)"
+	},
+	"获取父节点":{
+		"prefix":"FGUI:GTreeNode_getParent",
+		"description":"获取父节点",
+		"body":"FGUI:GTreeNode_getParent(widget)"
+	},
+	"获取所属树控件":{
+		"prefix":"FGUI:GTreeNode_getTree",
+		"description":"获取所属树控件",
+		"body":"FGUI:GTreeNode_getTree(widget)"
+	},
+	"获取节点层级":{
+		"prefix":"FGUI:GTreeNode_getLevel",
+		"description":"获取节点层级",
+		"body":"FGUI:GTreeNode_getLevel(widget)"
+	},
+	"获取展开状态":{
+		"prefix":"FGUI:GTreeNode_getExpanded",
+		"description":"获取展开状态",
+		"body":"FGUI:GTreeNode_getExpanded(widget)"
+	},
+	"设置展开状态":{
+		"prefix":"FGUI:GTreeNode_setExpanded",
+		"description":"设置展开状态",
+		"body":"FGUI:GTreeNode_setExpanded(widget, value)"
+	},
+	"展开到根节点":{
+		"prefix":"FGUI:GTreeNode_expandToRoot",
+		"description":"展开到根节点",
+		"body":"FGUI:GTreeNode_expandToRoot(widget)"
+	},
+	"获取是否为文件夹节点":{
+		"prefix":"FGUI:GTreeNode_getIsFolder",
+		"description":"获取是否为文件夹节点",
+		"body":"FGUI:GTreeNode_getIsFolder(widget)"
+	},
+	"获取节点文本":{
+		"prefix":"FGUI:GTreeNode_getText",
+		"description":"获取节点文本",
+		"body":"FGUI:GTreeNode_getText(widget)"
+	},
+	"设置节点文本":{
+		"prefix":"FGUI:GTreeNode_setText",
+		"description":"设置节点文本",
+		"body":"FGUI:GTreeNode_setText(widget, value)"
+	},
+	"获取节点图标":{
+		"prefix":"FGUI:GTreeNode_getIcon",
+		"description":"获取节点图标",
+		"body":"FGUI:GTreeNode_getIcon(widget)"
+	},
+	"设置节点图标":{
+		"prefix":"FGUI:GTreeNode_setIcon",
+		"description":"设置节点图标",
+		"body":"FGUI:GTreeNode_setIcon(widget, value)"
+	},
+	"获取树节点的组件对象":{
+		"prefix":"FGUI:GTreeNode_getCell",
+		"description":"获取树节点的组件对象",
+		"body":"FGUI:GTreeNode_getCell(widget)"
+	},
+	"添加子节点":{
+		"prefix":"FGUI:GTreeNode_addChild",
+		"description":"添加子节点",
+		"body":"FGUI:GTreeNode_addChild(widget, treeNode)"
+	},
+	"在指定位置添加子节点":{
+		"prefix":"FGUI:GTreeNode_addChildAt",
+		"description":"在指定位置添加子节点",
+		"body":"FGUI:GTreeNode_addChildAt(widget, treeNode, index)"
+	},
+	"移除子节点":{
+		"prefix":"FGUI:GTreeNode_removeChild",
+		"description":"移除子节点",
+		"body":"FGUI:GTreeNode_removeChild(widget, treeNode)"
+	},
+	"移除指定位置的子节点":{
+		"prefix":"FGUI:GTreeNode_removeChildAt",
+		"description":"移除指定位置的子节点",
+		"body":"FGUI:GTreeNode_removeChildAt(widget, treeNode, index)"
+	},
+	"移除范围内的子节点":{
+		"prefix":"FGUI:GTreeNode_removeChildren",
+		"description":"移除范围内的子节点",
+		"body":"FGUI:GTreeNode_removeChildren(widget, beginIndex, endIndex)"
+	},
+	"获取指定位置的子节点":{
+		"prefix":"FGUI:GTreeNode_getChildAt",
+		"description":"获取指定位置的子节点",
+		"body":"FGUI:GTreeNode_getChildAt(widget, index)"
+	},
+	"获取子节点索引":{
+		"prefix":"FGUI:GTreeNode_getChildIndex",
+		"description":"获取子节点索引",
+		"body":"FGUI:GTreeNode_getChildIndex(widget, treeNode)"
+	},
+	"获取前一个兄弟节点":{
+		"prefix":"FGUI:GTreeNode_getPrevSibling",
+		"description":"获取前一个兄弟节点",
+		"body":"FGUI:GTreeNode_getPrevSibling(widget)"
+	},
+	"获取下一个兄弟节点":{
+		"prefix":"FGUI:GTreeNode_getNextSibling",
+		"description":"获取下一个兄弟节点",
+		"body":"FGUI:GTreeNode_getNextSibling(widget)"
+	},
+	"设置子节点位置":{
+		"prefix":"FGUI:GTreeNode_setChildIndex",
+		"description":"设置子节点位置",
+		"body":"FGUI:GTreeNode_setChildIndex(widget, treeNode, index)"
+	},
+	"交换两个子节点位置":{
+		"prefix":"FGUI:GTreeNode_swapChildren",
+		"description":"交换两个子节点位置",
+		"body":"FGUI:GTreeNode_swapChildren(widget, treeNode1, treeNode2)"
+	},
+	"交换指定位置的子节点":{
+		"prefix":"FGUI:GTreeNode_swapChildrenAt",
+		"description":"交换指定位置的子节点",
+		"body":"FGUI:GTreeNode_swapChildrenAt(widget, index1, index2)"
+	},
+	"添加超链接点击事件":{
+		"prefix":"FGUI:GRichTextField_addOnLinkClickEvent",
+		"description":"添加超链接点击事件",
+		"body":"FGUI:GRichTextField_addOnLinkClickEvent(widget, func)"
+	},
+	"获取文本内容 (GRichTextField_getText)":{
+		"prefix":"FGUI:GRichTextField_getText",
+		"description":"获取文本内容",
+		"body":"FGUI:GRichTextField_getText(widget)"
+	},
+	"设置文本内容 (GRichTextField_setText)":{
+		"prefix":"FGUI:GRichTextField_setText",
+		"description":"设置文本内容",
+		"body":"FGUI:GRichTextField_setText(widget, text)"
+	},
+	"设置富文本的模板变量":{
+		"prefix":"FGUI:GRichTextField_setVar",
+		"description":"设置富文本的模板变量",
+		"body":"FGUI:GRichTextField_setVar(widget, name, value)"
+	},
+	"刷新富文本的模板变量":{
+		"prefix":"FGUI:GRichTextField_flushVars",
+		"description":"刷新富文本的模板变量",
+		"body":"FGUI:GRichTextField_flushVars(widget)"
+	},
+	"设置文本颜色":{
+		"prefix":"FGUI:GRichTextField_setColor",
+		"description":"设置文本颜色",
+		"body":"FGUI:GRichTextField_setColor(widget, color)"
+	},
+	"获取水平对齐方式 (GRichTextField_getAlign)":{
+		"prefix":"FGUI:GRichTextField_getAlign",
+		"description":"获取水平对齐方式",
+		"body":"FGUI:GRichTextField_getAlign(widget)"
+	},
+	"设置水平对齐方式 (GRichTextField_setAlign)":{
+		"prefix":"FGUI:GRichTextField_setAlign",
+		"description":"设置水平对齐方式",
+		"body":"FGUI:GRichTextField_setAlign(widget, align)"
+	},
+	"获取垂直对齐方式 (GRichTextField_getVerticalAlign)":{
+		"prefix":"FGUI:GRichTextField_getVerticalAlign",
+		"description":"获取垂直对齐方式",
+		"body":"FGUI:GRichTextField_getVerticalAlign(widget)"
+	},
+	"设置垂直对齐方式 (GRichTextField_setVerticalAlign)":{
+		"prefix":"FGUI:GRichTextField_setVerticalAlign",
+		"description":"设置垂直对齐方式",
+		"body":"FGUI:GRichTextField_setVerticalAlign(widget, align)"
+	},
+	"获取是否为单行文本":{
+		"prefix":"FGUI:GRichTextField_getSingleLine",
+		"description":"获取是否为单行文本",
+		"body":"FGUI:GRichTextField_getSingleLine(widget)"
+	},
+	"获取是否为单行文本 (GRichTextField_setSingleLine)":{
+		"prefix":"FGUI:GRichTextField_setSingleLine",
+		"description":"获取是否为单行文本",
+		"body":"FGUI:GRichTextField_setSingleLine(widget, value)"
+	},
+	"获取描边宽度":{
+		"prefix":"FGUI:GRichTextField_getStroke",
+		"description":"获取描边宽度",
+		"body":"FGUI:GRichTextField_getStroke(widget)"
+	},
+	"设置描边宽度":{
+		"prefix":"FGUI:GRichTextField_setStroke",
+		"description":"设置描边宽度",
+		"body":"FGUI:GRichTextField_setStroke(widget, value)"
+	},
+	"设置描边颜色":{
+		"prefix":"FGUI:GRichTextField_setStrokeColor",
+		"description":"设置描边颜色",
+		"body":"FGUI:GRichTextField_setStrokeColor(widget, color)"
+	},
+	"获取阴影偏移量":{
+		"prefix":"FGUI:GRichTextField_getShadowOffset",
+		"description":"获取阴影偏移量",
+		"body":"FGUI:GRichTextField_getShadowOffset(widget)"
+	},
+	"设置阴影偏移量":{
+		"prefix":"FGUI:GRichTextField_setShadowOffset",
+		"description":"设置阴影偏移量",
+		"body":"FGUI:GRichTextField_setShadowOffset(widget, x, y)"
+	},
+	"获取UBB启用状态":{
+		"prefix":"FGUI:GRichTextField_getUBBEnabled",
+		"description":"获取UBB启用状态",
+		"body":"FGUI:GRichTextField_getUBBEnabled(widget)"
+	},
+	"设置UBB启用状态":{
+		"prefix":"FGUI:GRichTextField_setUBBEnabled",
+		"description":"设置UBB启用状态",
+		"body":"FGUI:GRichTextField_setUBBEnabled(widget, enable)"
+	},
+	"获取自适应类型":{
+		"prefix":"FGUI:GRichTextField_getAutoSize",
+		"description":"获取自适应类型",
+		"body":"FGUI:GRichTextField_getAutoSize(widget)"
+	},
+	"设置自适应类型":{
+		"prefix":"FGUI:GRichTextField_setAutoSize",
+		"description":"设置自适应类型",
+		"body":"FGUI:GRichTextField_setAutoSize(widget, type)"
+	},
+	"获取文本宽度":{
+		"prefix":"FGUI:GRichTextField_getTextWidth",
+		"description":"获取文本宽度",
+		"body":"FGUI:GRichTextField_getTextWidth(widget)"
+	},
+	"获取文本高度":{
+		"prefix":"FGUI:GRichTextField_getTextHeight",
+		"description":"获取文本高度",
+		"body":"FGUI:GRichTextField_getTextHeight(widget)"
+	},
+	"设置链接点击事件":{
+		"prefix":"FGUI:GRichTextField_setOnLinkClickEvent",
+		"description":"设置链接点击事件",
+		"body":"FGUI:GRichTextField_setOnLinkClickEvent(widget, callback)"
+	},
+	"设置HTML解析选项":{
+		"prefix":"FGUI:GRichTextField_setHtmlParseOptions",
+		"description":"设置HTML解析选项",
+		"body":"FGUI:GRichTextField_setHtmlParseOptions(widget, underLine, bgColorId, linkColorId, linkHoverBgColorId)"
+	},
+	"注册字体":{
+		"prefix":"FGUI:RegisterFont",
+		"description":"注册字体",
+		"body":"FGUI:RegisterFont(name, fontPath)"
+	},
+	"获取默认字体":{
+		"prefix":"FGUI:GetDefaultFont",
+		"description":"获取默认字体",
+		"body":"FGUI:GetDefaultFont()"
+	},
+	"获取已注册字体":{
+		"prefix":"FGUI:GetRegisterFont",
+		"description":"获取已注册字体",
+		"body":"FGUI:GetRegisterFont(name)"
+	},
+	"注销字体":{
+		"prefix":"FGUI:UnRegisterFont",
+		"description":"注销字体",
+		"body":"FGUI:UnRegisterFont(name)"
+	},
+	"打开界面":{
+		"prefix":"FGUI:Open",
+		"description":"打开界面",
+		"body":"FGUI:Open(packageName, componentName, initData, layer, ext)"
+	},
+	"打开界面 (Open)":{
+		"prefix":"FGUI:Open",
+		"description":"打开界面",
+		"body":"FGUI:Open(\"Common\", \"MessageBox\", nil, FGUI_LAYER.BG, {fullScreen, =, false})"
+	},
+	"关闭界面":{
+		"prefix":"FGUI:Close",
+		"description":"关闭界面",
+		"body":"FGUI:Close(packageName, componentName)"
+	},
+	"检查UI是否已打开":{
+		"prefix":"FGUI:CheckOpen",
+		"description":"检查UI是否已打开",
+		"body":"FGUI:CheckOpen(packageName, componentName)"
+	},
+	"设置默认按钮声音":{
+		"prefix":"FGUI:SetDefaultButtonSound",
+		"description":"设置默认按钮声音",
+		"body":"FGUI:SetDefaultButtonSound(soundUrl)"
+	},
+	"创建组件[同步方式]":{
+		"prefix":"FGUI:CreateObject",
+		"description":"创建组件[同步方式]",
+		"body":"FGUI:CreateObject(parent, packageName, objName, bindClass)"
+	},
+	"创建组件[异步方式]":{
+		"prefix":"FGUI:CreateObjectAsync",
+		"description":"创建组件[异步方式]",
+		"body":"FGUI:CreateObjectAsync(packageName, objName, callback, bindClass)"
+	},
+	"获取子控件":{
+		"prefix":"FGUI:GetChild",
+		"description":"获取子控件",
+		"body":"FGUI:GetChild(component, path)"
+	},
+	"根据索引获取子控件":{
+		"prefix":"FGUI:GetChildAt",
+		"description":"根据索引获取子控件",
+		"body":"FGUI:GetChildAt(component, index)"
+	},
+	"获取控件在组件中的索引":{
+		"prefix":"FGUI:GetChildIndex",
+		"description":"获取控件在组件中的索引",
+		"body":"FGUI:GetChildIndex(widget, item)"
+	},
+	"添加子控件":{
+		"prefix":"FGUI:AddChild",
+		"description":"添加子控件",
+		"body":"FGUI:AddChild(component, child)"
+	},
+	"按索引添加子控件":{
+		"prefix":"FGUI:AddChildAt",
+		"description":"按索引添加子控件",
+		"body":"FGUI:AddChildAt(component, child, index)"
+	},
+	"获取父控件":{
+		"prefix":"FGUI:GetParent",
+		"description":"获取父控件",
+		"body":"FGUI:GetParent(component)"
+	},
+	"获取子控件数量":{
+		"prefix":"FGUI:GetChildCount",
+		"description":"获取子控件数量",
+		"body":"FGUI:GetChildCount(component)"
+	},
+	"获取资源组":{
+		"prefix":"FGUI:GetGroup",
+		"description":"获取资源组",
+		"body":"FGUI:GetGroup(component)"
+	},
+	"移除控件":{
+		"prefix":"FGUI:RemoveFromParent",
+		"description":"移除控件",
+		"body":"FGUI:RemoveFromParent(widget, dispose)"
+	},
+	"移除子控件":{
+		"prefix":"FGUI:RemoveChild",
+		"description":"移除子控件",
+		"body":"FGUI:RemoveChild(component, child, dispose)"
+	},
+	"按照索引移除子控件":{
+		"prefix":"FGUI:RemoveChildAt",
+		"description":"按照索引移除子控件",
+		"body":"FGUI:RemoveChildAt(component, index, dispose)"
+	},
+	"批量移除子控件":{
+		"prefix":"FGUI:RemoveChildren",
+		"description":"批量移除子控件",
+		"body":"FGUI:RemoveChildren(widget, beginIndex, endIndex, dispose)"
+	},
+	"获取对象容器":{
+		"prefix":"FGUI:GetContainer",
+		"description":"获取对象容器",
+		"body":"FGUI:GetContainer(widget)"
+	},
+	"获取所有子控件":{
+		"prefix":"FGUI:GetChildren",
+		"description":"获取所有子控件",
+		"body":"FGUI:GetChildren(widget)"
+	},
+	"设置控件Int型数据":{
+		"prefix":"FGUI:SetIntData",
+		"description":"设置控件Int型数据",
+		"body":"FGUI:SetIntData(widget, val)"
+	},
+	"获取控件Int型数据":{
+		"prefix":"FGUI:GetIntData",
+		"description":"获取控件Int型数据",
+		"body":"FGUI:GetIntData(widget)"
+	},
+	"获取节点唯一ID":{
+		"prefix":"FGUI:GetID",
+		"description":"获取节点唯一ID",
+		"body":"FGUI:GetID(widget)"
+	},
+	"获取动效":{
+		"prefix":"FGUI:GetTransition",
+		"description":"获取动效",
+		"body":"FGUI:GetTransition(component, name)"
+	},
+	"获取界面的包名":{
+		"prefix":"FGUI:GetPackageName",
+		"description":"获取界面的包名",
+		"body":"FGUI:GetPackageName(panel)"
+	},
+	"获取界面组件名":{
+		"prefix":"FGUI:GetComponentName",
+		"description":"获取界面组件名",
+		"body":"FGUI:GetComponentName(panel)"
+	},
+	"获取界面名":{
+		"prefix":"FGUI:GetName",
+		"description":"获取界面名",
+		"body":"FGUI:GetName(panel)"
+	},
+	"设置点击空白区域关闭界面":{
+		"prefix":"FGUI:SetCloseUIWhenClickOutside",
+		"description":"设置点击空白区域关闭界面",
+		"body":"FGUI:SetCloseUIWhenClickOutside(panel)"
+	},
+	"获取控件是否可视":{
+		"prefix":"FGUI:getVisible",
+		"description":"获取控件是否可视",
+		"body":"FGUI:getVisible(widget)"
+	},
+	"设置控件是否可视":{
+		"prefix":"FGUI:setVisible",
+		"description":"设置控件是否可视",
+		"body":"FGUI:setVisible(widget, value)"
+	},
+	"设置控件位置":{
+		"prefix":"FGUI:setPosition",
+		"description":"设置控件位置",
+		"body":"FGUI:setPosition(widget, x, y, z)"
+	},
+	"设置控件横坐标":{
+		"prefix":"FGUI:setPositionX",
+		"description":"设置控件横坐标",
+		"body":"FGUI:setPositionX(widget, x)"
+	},
+	"设置控件纵坐标":{
+		"prefix":"FGUI:setPositionY",
+		"description":"设置控件纵坐标",
+		"body":"FGUI:setPositionY(widget, y)"
+	},
+	"设置控件深度坐标":{
+		"prefix":"FGUI:setPositionZ",
+		"description":"设置控件深度坐标",
+		"body":"FGUI:setPositionZ(widget, z)"
+	},
+	"获取控件位置":{
+		"prefix":"FGUI:getPosition",
+		"description":"获取控件位置",
+		"body":"FGUI:getPosition(widget)"
+	},
+	"获取控件横坐标":{
+		"prefix":"FGUI:getPositionX",
+		"description":"获取控件横坐标",
+		"body":"FGUI:getPositionX(widget)"
+	},
+	"获取控件纵坐标":{
+		"prefix":"FGUI:getPositionY",
+		"description":"获取控件纵坐标",
+		"body":"FGUI:getPositionY(widget)"
+	},
+	"设置控件宽高尺寸":{
+		"prefix":"FGUI:setSize",
+		"description":"设置控件宽高尺寸",
+		"body":"FGUI:setSize(widget, w, h)"
+	},
+	"获取控件宽高尺寸":{
+		"prefix":"FGUI:getSize",
+		"description":"获取控件宽高尺寸",
+		"body":"FGUI:getSize(widget)"
+	},
+	"设置控件宽":{
+		"prefix":"FGUI:setWidth",
+		"description":"设置控件宽",
+		"body":"FGUI:setWidth(widget, w)"
+	},
+	"获取控件宽":{
+		"prefix":"FGUI:getWidth",
+		"description":"获取控件宽",
+		"body":"FGUI:getWidth(widget)"
+	},
+	"设置控件高":{
+		"prefix":"FGUI:setHeight",
+		"description":"设置控件高",
+		"body":"FGUI:setHeight(widget, h)"
+	},
+	"获取控件高":{
+		"prefix":"FGUI:getHeight",
+		"description":"获取控件高",
+		"body":"FGUI:getHeight(widget)"
+	},
+	"设置控件轴心点坐标":{
+		"prefix":"FGUI:setAnchorPoint",
+		"description":"设置控件轴心点坐标",
+		"body":"FGUI:setAnchorPoint(widget, x, y, asAnchor)"
+	},
+	"获取控件轴心点":{
+		"prefix":"FGUI:getAnchorPoint",
+		"description":"获取控件轴心点",
+		"body":"FGUI:getAnchorPoint(widget)"
+	},
+	"获取控件轴心点横坐标":{
+		"prefix":"FGUI:getAnchorPointX",
+		"description":"获取控件轴心点横坐标",
+		"body":"FGUI:getAnchorPointX(widget)"
+	},
+	"获取控件轴心点纵坐标":{
+		"prefix":"FGUI:getAnchorPointY",
+		"description":"获取控件轴心点纵坐标",
+		"body":"FGUI:getAnchorPointY(widget)"
+	},
+	"设置控件是否同步轴心点锚点":{
+		"prefix":"FGUI:setAsAnchor",
+		"description":"设置控件是否同步轴心点锚点",
+		"body":"FGUI:setAsAnchor(widget, value)"
+	},
+	"获取控件是否同步轴心点锚点":{
+		"prefix":"FGUI:getAsAnchor",
+		"description":"获取控件是否同步轴心点锚点",
+		"body":"FGUI:getAsAnchor(widget)"
+	},
+	"设置控件缩放":{
+		"prefix":"FGUI:setScale",
+		"description":"设置控件缩放",
+		"body":"FGUI:setScale(widget, x, y)"
+	},
+	"设置控件x轴缩放":{
+		"prefix":"FGUI:setScaleX",
+		"description":"设置控件x轴缩放",
+		"body":"FGUI:setScaleX(widget, x)"
+	},
+	"设置控件y轴缩放":{
+		"prefix":"FGUI:setScaleY",
+		"description":"设置控件y轴缩放",
+		"body":"FGUI:setScaleY(widget, y)"
+	},
+	"获取控件缩放":{
+		"prefix":"FGUI:getScale",
+		"description":"获取控件缩放",
+		"body":"FGUI:getScale(widget)"
+	},
+	"获取控件x轴缩放":{
+		"prefix":"FGUI:getScaleX",
+		"description":"获取控件x轴缩放",
+		"body":"FGUI:getScaleX(widget)"
+	},
+	"获取控件y轴缩放":{
+		"prefix":"FGUI:getScaleY",
+		"description":"获取控件y轴缩放",
+		"body":"FGUI:getScaleY(widget)"
+	},
+	"设置控件最小宽度":{
+		"prefix":"FGUI:setMinWidth",
+		"description":"设置控件最小宽度",
+		"body":"FGUI:setMinWidth(widget, value)"
+	},
+	"设置控件最大宽度":{
+		"prefix":"FGUI:setMaxWidth",
+		"description":"设置控件最大宽度",
+		"body":"FGUI:setMaxWidth(widget, value)"
+	},
+	"设置控件最小高度":{
+		"prefix":"FGUI:setMinHeight",
+		"description":"设置控件最小高度",
+		"body":"FGUI:setMinHeight(widget, value)"
+	},
+	"设置控件最大高度":{
+		"prefix":"FGUI:setMaxHeight",
+		"description":"设置控件最大高度",
+		"body":"FGUI:setMaxHeight(widget, value)"
+	},
+	"设置控件是否响应触摸":{
+		"prefix":"FGUI:setTouchEnabled",
+		"description":"设置控件是否响应触摸",
+		"body":"FGUI:setTouchEnabled(widget, value)"
+	},
+	"获取控件是否响应触摸":{
+		"prefix":"FGUI:getTouchEnabled",
+		"description":"获取控件是否响应触摸",
+		"body":"FGUI:getTouchEnabled(widget)"
+	},
+	"设置控件禁止触摸并延时恢复触摸":{
+		"prefix":"FGUI:delayTouchEnabled",
+		"description":"设置控件禁止触摸并延时恢复触摸",
+		"body":"FGUI:delayTouchEnabled(widget, delay)"
+	},
+	"设置组件不透明属性":{
+		"prefix":"FGUI:setOpaque",
+		"description":"设置组件不透明属性",
+		"body":"FGUI:setOpaque(widget, value)"
+	},
+	"获取组件不透明属性":{
+		"prefix":"FGUI:getOpaque",
+		"description":"获取组件不透明属性",
+		"body":"FGUI:getOpaque(widget)"
+	},
+	"设置控件旋转":{
+		"prefix":"FGUI:setRotation",
+		"description":"设置控件旋转",
+		"body":"FGUI:setRotation(widget, value)"
+	},
+	"获取控件旋转":{
+		"prefix":"FGUI:getRotation",
+		"description":"获取控件旋转",
+		"body":"FGUI:getRotation(widget)"
+	},
+	"设置倾斜":{
+		"prefix":"FGUI:setSkew",
+		"description":"设置倾斜",
+		"body":"FGUI:setSkew(widget, skewX, skewY)"
+	},
+	"获取控件倾斜":{
+		"prefix":"FGUI:getSkew",
+		"description":"获取控件倾斜",
+		"body":"FGUI:getSkew(widget)"
+	},
+	"设置控件透明度":{
+		"prefix":"FGUI:setAlpha",
+		"description":"设置控件透明度",
+		"body":"FGUI:setAlpha(widget, value)"
+	},
+	"获取控件透明度":{
+		"prefix":"FGUI:getAlpha",
+		"description":"获取控件透明度",
+		"body":"FGUI:getAlpha(widget)"
+	},
+	"设置控件是否启用":{
+		"prefix":"FGUI:setEnabled",
+		"description":"设置控件是否启用",
+		"body":"FGUI:setEnabled(widget, value)"
+	},
+	"获取控件是否启用":{
+		"prefix":"FGUI:getEnabled",
+		"description":"获取控件是否启用",
+		"body":"FGUI:getEnabled(widget)"
+	},
+	"设置控件是否变灰":{
+		"prefix":"FGUI:setGrey",
+		"description":"设置控件是否变灰",
+		"body":"FGUI:setGrey(widget, isGrey)"
+	},
+	"获取控件是否变灰":{
+		"prefix":"FGUI:getGrey",
+		"description":"获取控件是否变灰",
+		"body":"FGUI:getGrey(widget)"
+	},
+	"设置控件层级":{
+		"prefix":"FGUI:setSortingOrder",
+		"description":"设置控件层级",
+		"body":"FGUI:setSortingOrder(widget, value)"
+	},
+	"获取控件层级":{
+		"prefix":"FGUI:getSortingOrder",
+		"description":"获取控件层级",
+		"body":"FGUI:getSortingOrder(widget)"
+	},
+	"设置控件是否可拖拽":{
+		"prefix":"FGUI:setDragable",
+		"description":"设置控件是否可拖拽",
+		"body":"FGUI:setDragable(widget, value)"
+	},
+	"获取控件是否可拖拽":{
+		"prefix":"FGUI:getDragable",
+		"description":"获取控件是否可拖拽",
+		"body":"FGUI:getDragable(widget)"
+	},
+	"获取控件当前是否在被拖拽":{
+		"prefix":"FGUI:getDragging",
+		"description":"获取控件当前是否在被拖拽",
+		"body":"FGUI:getDragging(widget)"
+	},
+	"获取拖拽开始位置":{
+		"prefix":"FGUI:getDragStartPos",
+		"description":"获取拖拽开始位置",
+		"body":"FGUI:getDragStartPos(widget)"
+	},
+	"设置控件批处理":{
+		"prefix":"FGUI:setFairyBatching",
+		"description":"设置控件批处理",
+		"body":"FGUI:setFairyBatching(widget, v)"
+	},
+	"获取控件批处理":{
+		"prefix":"FGUI:getFairyBatching",
+		"description":"获取控件批处理",
+		"body":"FGUI:getFairyBatching(widget)"
+	},
+	"获取控件世界坐标":{
+		"prefix":"FGUI:getWorldPosition",
+		"description":"获取控件世界坐标",
+		"body":"FGUI:getWorldPosition(widget)"
+	},
+	"全局坐标转控件本地坐标（计算屏幕缩放）":{
+		"prefix":"FGUI:WorldToLocal",
+		"description":"全局坐标转控件本地坐标（计算屏幕缩放）",
+		"body":"FGUI:WorldToLocal(widget, x, y)"
+	},
+	"将控件局部坐标转换为全局坐标（计算屏幕缩放）":{
+		"prefix":"FGUI:LocalToWorld",
+		"description":"将控件局部坐标转换为全局坐标（计算屏幕缩放）",
+		"body":"FGUI:LocalToWorld(widget, x, y)"
+	},
+	"场景坐标转UI世界坐标":{
+		"prefix":"FGUI:SceneConvertToWorld",
+		"description":"场景坐标转UI世界坐标",
+		"body":"FGUI:SceneConvertToWorld(x, y, z)"
+	},
+	"创建UI代理对象":{
+		"prefix":"FGUI:ui_delegate",
+		"description":"创建UI代理对象",
+		"body":"FGUI:ui_delegate(nativeUI)"
+	},
+	"添加控件关联关系":{
+		"prefix":"FGUI:addRelation",
+		"description":"添加控件关联关系",
+		"body":"FGUI:addRelation(widget, target, relationType, usePercent)"
+	},
+	"阻止事件默认行为":{
+		"prefix":"FGUI:EventContext_preventDefault",
+		"description":"阻止事件默认行为",
+		"body":"FGUI:EventContext_preventDefault(eventData)"
+	},
+	"划线，以FGUI元素填充":{
+		"prefix":"FGUI:GComponent_drawLine",
+		"description":"划线，以FGUI元素填充",
+		"body":"FGUI:GComponent_drawLine(widget, url, space, positions)"
+	},
+	"清除划线":{
+		"prefix":"FGUI:GComponent_clearLine",
+		"description":"清除划线",
+		"body":"FGUI:GComponent_clearLine(widget)"
+	},
+	"获取组件视野中第一个子组件":{
+		"prefix":"FGUI:GComponent_getFirstChildInView",
+		"description":"获取组件视野中第一个子组件",
+		"body":"FGUI:GComponent_getFirstChildInView(widget)"
+	},
+	"添加全局的点击事件":{
+		"prefix":"FGUI:StageEvent_addListener",
+		"description":"添加全局的点击事件",
+		"body":"FGUI:StageEvent_addListener(eventName, listener, eventType)"
+	},
+	"移除全局点击事件":{
+		"prefix":"FGUI:StageEvent_removeListener",
+		"description":"移除全局点击事件",
+		"body":"FGUI:StageEvent_removeListener(eventName, eventType)"
+	},
+	"强制刷新FGUI布局":{
+		"prefix":"FGUI:Stage_forceUpdate",
+		"description":"强制刷新FGUI布局",
+		"body":"FGUI:Stage_forceUpdate()"
+	},
+	"播放动效":{
+		"prefix":"FGUI:Transition_play",
+		"description":"播放动效",
+		"body":"FGUI:Transition_play(widget, onCompleteCB, times, delay, startTime, endTime)"
+	},
+	"倒放动效":{
+		"prefix":"FGUI:Transition_playReverse",
+		"description":"倒放动效",
+		"body":"FGUI:Transition_playReverse(widget, onCompleteCB, times, delay)"
+	},
+	"更改动效播放次数":{
+		"prefix":"FGUI:Transition_changePlayTimes",
+		"description":"更改动效播放次数",
+		"body":"FGUI:Transition_changePlayTimes(widget, value)"
+	},
+	"设置动效自动播放":{
+		"prefix":"FGUI:Transition_setAutoPlay",
+		"description":"设置动效自动播放",
+		"body":"FGUI:Transition_setAutoPlay(widget, isAutoPlay, times, delay)"
+	},
+	"停止动效":{
+		"prefix":"FGUI:Transition_stop",
+		"description":"停止动效",
+		"body":"FGUI:Transition_stop(widget, isSetToComplete, isProcessCB)"
+	},
+	"暂停/恢复动效":{
+		"prefix":"FGUI:Transition_setPaused",
+		"description":"暂停/恢复动效",
+		"body":"FGUI:Transition_setPaused(widget, isPaused)"
+	},
+	"释放动效资源":{
+		"prefix":"FGUI:Transition_dispose",
+		"description":"释放动效资源",
+		"body":"FGUI:Transition_dispose(widget)"
+	},
+	"设置关键帧回调":{
+		"prefix":"FGUI:Transition_setHook",
+		"description":"设置关键帧回调",
+		"body":"FGUI:Transition_setHook(widget, label, hookCB)"
+	},
+	"清除所有关键帧回调":{
+		"prefix":"FGUI:Transition_clearHooks",
+		"description":"清除所有关键帧回调",
+		"body":"FGUI:Transition_clearHooks(widget)"
+	},
+	"设置动效目标对象":{
+		"prefix":"FGUI:Transition_setTarget",
+		"description":"设置动效目标对象",
+		"body":"FGUI:Transition_setTarget(widget, label, newTarget)"
+	},
+	"设置动效片段时长":{
+		"prefix":"FGUI:Transition_setDuration",
+		"description":"设置动效片段时长",
+		"body":"FGUI:Transition_setDuration(widget, label, value)"
+	},
+	"获取关键帧时间":{
+		"prefix":"FGUI:Transition_getLabelTime",
+		"description":"获取关键帧时间",
+		"body":"FGUI:Transition_getLabelTime(widget, label)"
+	},
+	"检查是否正在播放":{
+		"prefix":"FGUI:Transition_getIsPlaying",
+		"description":"检查是否正在播放",
+		"body":"FGUI:Transition_getIsPlaying(widget)"
+	},
+	"获取动效总时长":{
+		"prefix":"FGUI:Transition_getTotalDuration",
+		"description":"获取动效总时长",
+		"body":"FGUI:Transition_getTotalDuration(widget)"
+	},
+	"获取播放速度":{
+		"prefix":"FGUI:Transition_getTimeScale",
+		"description":"获取播放速度",
+		"body":"FGUI:Transition_getTimeScale(widget)"
+	},
+	"设置播放速度":{
+		"prefix":"FGUI:Transition_setTimeScale",
+		"description":"设置播放速度",
+		"body":"FGUI:Transition_setTimeScale(widget, value)"
+	},
+	"检查是否忽略引擎时间缩放":{
+		"prefix":"FGUI:Transition_getIgnoreEngineTimeScale",
+		"description":"检查是否忽略引擎时间缩放",
+		"body":"FGUI:Transition_getIgnoreEngineTimeScale(widget)"
+	},
+	"设置是否忽略引擎时间缩放":{
+		"prefix":"FGUI:Transition_setIgnoreEngineTimeScale",
+		"description":"设置是否忽略引擎时间缩放",
+		"body":"FGUI:Transition_setIgnoreEngineTimeScale(widget, value)"
+	},
+	"设置装载器资源路径":{
+		"prefix":"FGUI:GLoader_setUrl",
+		"description":"设置装载器资源路径",
+		"body":"FGUI:GLoader_setUrl(widget, url, callBack, safe)"
+	},
+	"设置装载器网络资源路径":{
+		"prefix":"FGUI:GLoader_setHttpUrl",
+		"description":"设置装载器网络资源路径",
+		"body":"FGUI:GLoader_setHttpUrl(widget, url, callBack)"
+	},
+	"设置装载器纹理":{
+		"prefix":"FGUI:GLoader_setTexture",
+		"description":"设置装载器纹理",
+		"body":"FGUI:GLoader_setTexture(widget, tex, autoDestroy)"
+	},
+	"设置装载器水平对齐方式":{
+		"prefix":"FGUI:GLoader_setAlign",
+		"description":"设置装载器水平对齐方式",
+		"body":"FGUI:GLoader_setAlign(widget, align)"
+	},
+	"获取装载器水平对齐方式":{
+		"prefix":"FGUI:GLoader_getAlign",
+		"description":"获取装载器水平对齐方式",
+		"body":"FGUI:GLoader_getAlign(widget)"
+	},
+	"设置装载器垂直对齐方式":{
+		"prefix":"FGUI:GLoader_setVertAlign",
+		"description":"设置装载器垂直对齐方式",
+		"body":"FGUI:GLoader_setVertAlign(widget, verticalAlign)"
+	},
+	"获取装载器垂直对齐方式":{
+		"prefix":"FGUI:GLoader_getVertAlign",
+		"description":"获取装载器垂直对齐方式",
+		"body":"FGUI:GLoader_getVertAlign(widget)"
+	},
+	"设置装载器填充处理方式":{
+		"prefix":"FGUI:GLoader_setFill",
+		"description":"设置装载器填充处理方式",
+		"body":"FGUI:GLoader_setFill(widget, fill)"
+	},
+	"获取装载器填充处理方式":{
+		"prefix":"FGUI:GLoader_getFill",
+		"description":"获取装载器填充处理方式",
+		"body":"FGUI:GLoader_getFill(widget)"
+	},
+	"设置装载器是否允许改变尺寸":{
+		"prefix":"FGUI:GLoader_setUseResize",
+		"description":"设置装载器是否允许改变尺寸",
+		"body":"FGUI:GLoader_setUseResize(widget, useResize)"
+	},
+	"获取装载器是否允许改变尺寸":{
+		"prefix":"FGUI:GLoader_getUseResize",
+		"description":"获取装载器是否允许改变尺寸",
+		"body":"FGUI:GLoader_getUseResize(widget)"
+	},
+	"设置装载器是否仅允许缩小":{
+		"prefix":"FGUI:GLoader_setShrinkOnly",
+		"description":"设置装载器是否仅允许缩小",
+		"body":"FGUI:GLoader_setShrinkOnly(widget, shrinkOnly)"
+	},
+	"获取装载器是否仅允许缩小":{
+		"prefix":"FGUI:GLoader_getShrinkOnly",
+		"description":"获取装载器是否仅允许缩小",
+		"body":"FGUI:GLoader_getShrinkOnly(widget)"
+	},
+	"设置装载器是否自动调整大小":{
+		"prefix":"FGUI:GLoader_setAutoSize",
+		"description":"设置装载器是否自动调整大小",
+		"body":"FGUI:GLoader_setAutoSize(widget, autoSize)"
+	},
+	"获取装载器自动调整大小状态":{
+		"prefix":"FGUI:GLoader_getAutoSize",
+		"description":"获取装载器自动调整大小状态",
+		"body":"FGUI:GLoader_getAutoSize(widget)"
+	},
+	"设置帧动画播放状态":{
+		"prefix":"FGUI:GLoader_setPlaying",
+		"description":"设置帧动画播放状态",
+		"body":"FGUI:GLoader_setPlaying(widget, playing)"
+	},
+	"获取帧动画播放状态":{
+		"prefix":"FGUI:GLoader_getPlaying",
+		"description":"获取帧动画播放状态",
+		"body":"FGUI:GLoader_getPlaying(widget)"
+	},
+	"设置动画当前帧":{
+		"prefix":"FGUI:GLoader_setFrame",
+		"description":"设置动画当前帧",
+		"body":"FGUI:GLoader_setFrame(widget, frame)"
+	},
+	"获取帧动画当前帧":{
+		"prefix":"FGUI:GLoader_getFrame",
+		"description":"获取帧动画当前帧",
+		"body":"FGUI:GLoader_getFrame(widget)"
+	},
+	"设置帧动画播放速度":{
+		"prefix":"FGUI:GLoader_setTimeScale",
+		"description":"设置帧动画播放速度",
+		"body":"FGUI:GLoader_setTimeScale(widget, timeScale)"
+	},
+	"获取帧动画播放速度":{
+		"prefix":"FGUI:GLoader_getTimeScale",
+		"description":"获取帧动画播放速度",
+		"body":"FGUI:GLoader_getTimeScale(widget)"
+	},
+	"设置是否忽略引擎时间缩放 (GLoader_setIgnoreEngineTimeScale)":{
+		"prefix":"FGUI:GLoader_setIgnoreEngineTimeScale",
+		"description":"设置是否忽略引擎时间缩放",
+		"body":"FGUI:GLoader_setIgnoreEngineTimeScale(widget, ignoreEngineTimeScale)"
+	},
+	"获取是否忽略引擎时间缩放":{
+		"prefix":"FGUI:GLoader_getIgnoreEngineTimeScale",
+		"description":"获取是否忽略引擎时间缩放",
+		"body":"FGUI:GLoader_getIgnoreEngineTimeScale(widget)"
+	},
+	"手动推进动画进度":{
+		"prefix":"FGUI:GLoader_advance",
+		"description":"手动推进动画进度",
+		"body":"FGUI:GLoader_advance(widget, time)"
+	},
+	"设置装载器自定义材质":{
+		"prefix":"FGUI:GLoader_setMaterial",
+		"description":"设置装载器自定义材质",
+		"body":"FGUI:GLoader_setMaterial(widget, material)"
+	},
+	"获取装载器当前材质":{
+		"prefix":"FGUI:GLoader_getMaterial",
+		"description":"获取装载器当前材质",
+		"body":"FGUI:GLoader_getMaterial(widget)"
+	},
+	"获取装载器颜色值":{
+		"prefix":"FGUI:GLoader_getColor",
+		"description":"获取装载器颜色值",
+		"body":"FGUI:GLoader_getColor(widget)"
+	},
+	"设置装载器颜色值":{
+		"prefix":"FGUI:GLoader_setColor",
+		"description":"设置装载器颜色值",
+		"body":"FGUI:GLoader_setColor(widget, color)"
+	},
+	"获取装载器填充方法":{
+		"prefix":"FGUI:GLoader_getFillMethod",
+		"description":"获取装载器填充方法",
+		"body":"FGUI:GLoader_getFillMethod(widget)"
+	},
+	"设置装载器填充方法":{
+		"prefix":"FGUI:GLoader_setFillMethod",
+		"description":"设置装载器填充方法",
+		"body":"FGUI:GLoader_setFillMethod(widget, fillMethod)"
+	},
+	"获取装载器填充原点":{
+		"prefix":"FGUI:GLoader_getFillOrigin",
+		"description":"获取装载器填充原点",
+		"body":"FGUI:GLoader_getFillOrigin(widget)"
+	},
+	"设置装载器填充原点":{
+		"prefix":"FGUI:GLoader_setFillOrigin",
+		"description":"设置装载器填充原点",
+		"body":"FGUI:GLoader_setFillOrigin(widget, fillOrigin)"
+	},
+	"获取装载器填充方向是否为顺时针方向":{
+		"prefix":"FGUI:GLoader_getFillClockwise",
+		"description":"获取装载器填充方向是否为顺时针方向",
+		"body":"FGUI:GLoader_getFillClockwise(widget)"
+	},
+	"设置装载器填充原点是否为顺时针方向":{
+		"prefix":"FGUI:GLoader_setFillClockwise",
+		"description":"设置装载器填充原点是否为顺时针方向",
+		"body":"FGUI:GLoader_setFillClockwise(widget, fillClockwise)"
+	},
+	"获取填充比例":{
+		"prefix":"FGUI:GLoader_getFillAmount",
+		"description":"获取填充比例",
+		"body":"FGUI:GLoader_getFillAmount(widget)"
+	},
+	"设置装载器填充比例":{
+		"prefix":"FGUI:GLoader_setFillAmount",
+		"description":"设置装载器填充比例",
+		"body":"FGUI:GLoader_setFillAmount(widget, fillAmount)"
+	},
+	"获取装载器的图片":{
+		"prefix":"FGUI:GLoader_getImage",
+		"description":"获取装载器的图片",
+		"body":"FGUI:GLoader_getImage(widget)"
+	},
+	"获取装载器帧动画组件":{
+		"prefix":"FGUI:GLoader_getMovieClip",
+		"description":"获取装载器帧动画组件",
+		"body":"FGUI:GLoader_getMovieClip(widget)"
+	},
+	"获取装载器内部组件":{
+		"prefix":"FGUI:GLoader_getComponent",
+		"description":"获取装载器内部组件",
+		"body":"FGUI:GLoader_getComponent(widget)"
+	},
+	"获取装载器颜色滤镜":{
+		"prefix":"FGUI:GLoader_getFilter",
+		"description":"获取装载器颜色滤镜",
+		"body":"FGUI:GLoader_getFilter(widget)"
+	},
+	"设置装载器颜色滤镜":{
+		"prefix":"FGUI:GLoader_setFilter",
+		"description":"设置装载器颜色滤镜",
+		"body":"FGUI:GLoader_setFilter(widget)"
+	},
+	"获取装载器混合模式":{
+		"prefix":"FGUI:GLoader_getBlendMode",
+		"description":"获取装载器混合模式",
+		"body":"FGUI:GLoader_getBlendMode(widget)"
+	},
+	"设置装载器混合模式":{
+		"prefix":"FGUI:GLoader_setBlendMode",
+		"description":"设置装载器混合模式",
+		"body":"FGUI:GLoader_setBlendMode(widget, blendMode)"
+	},
+	"获取文本内容 (GTextField_getText)":{
+		"prefix":"FGUI:GTextField_getText",
+		"description":"获取文本内容",
+		"body":"FGUI:GTextField_getText(widget)"
+	},
+	"设置文本内容 (GTextField_setText)":{
+		"prefix":"FGUI:GTextField_setText",
+		"description":"设置文本内容",
+		"body":"FGUI:GTextField_setText(widget, text)"
+	},
+	"文本设置占位变量":{
+		"prefix":"FGUI:GTextField_setVar",
+		"description":"文本设置占位变量",
+		"body":"FGUI:GTextField_setVar(widget, name, value)"
+	},
+	"刷新模板变量":{
+		"prefix":"FGUI:GTextField_flushVars",
+		"description":"刷新模板变量",
+		"body":"FGUI:GTextField_flushVars(widget)"
+	},
+	"检查字符是否存在":{
+		"prefix":"FGUI:GTextField_hasCharacter",
+		"description":"检查字符是否存在",
+		"body":"FGUI:GTextField_hasCharacter(widget, ch)"
+	},
+	"获取文本格式":{
+		"prefix":"FGUI:GTextField_getTextFormat",
+		"description":"获取文本格式",
+		"body":"FGUI:GTextField_getTextFormat(widget)"
+	},
+	"设置文本格式":{
+		"prefix":"FGUI:GTextField_setTextFormat",
+		"description":"设置文本格式",
+		"body":"FGUI:GTextField_setTextFormat(widget, textFormat)"
+	},
+	"获取文本颜色":{
+		"prefix":"FGUI:GTextField_getColor",
+		"description":"获取文本颜色",
+		"body":"FGUI:GTextField_getColor(widget)"
+	},
+	"设置文本颜色 (GTextField_setColor)":{
+		"prefix":"FGUI:GTextField_setColor",
+		"description":"设置文本颜色",
+		"body":"FGUI:GTextField_setColor(widget, color)"
+	},
+	"获取对齐方式":{
+		"prefix":"FGUI:GTextField_getAlign",
+		"description":"获取对齐方式",
+		"body":"FGUI:GTextField_getAlign(widget)"
+	},
+	"设置水平对齐方式 (GTextField_setAlign)":{
+		"prefix":"FGUI:GTextField_setAlign",
+		"description":"设置水平对齐方式",
+		"body":"FGUI:GTextField_setAlign(widget, value)"
+	},
+	"获取垂直对齐方式 (GTextField_getVerticalAlign)":{
+		"prefix":"FGUI:GTextField_getVerticalAlign",
+		"description":"获取垂直对齐方式",
+		"body":"FGUI:GTextField_getVerticalAlign(widget)"
+	},
+	"设置垂直对齐方式 (GTextField_setVerticalAlign)":{
+		"prefix":"FGUI:GTextField_setVerticalAlign",
+		"description":"设置垂直对齐方式",
+		"body":"FGUI:GTextField_setVerticalAlign(widget, value)"
+	},
+	"获取单行模式状态":{
+		"prefix":"FGUI:GTextField_getSingleLine",
+		"description":"获取单行模式状态",
+		"body":"FGUI:GTextField_getSingleLine(widget)"
+	},
+	"设置单行模式":{
+		"prefix":"FGUI:GTextField_setSingleLine",
+		"description":"设置单行模式",
+		"body":"FGUI:GTextField_setSingleLine(widget, value)"
+	},
+	"获取描边宽度 (GTextField_getStroke)":{
+		"prefix":"FGUI:GTextField_getStroke",
+		"description":"获取描边宽度",
+		"body":"FGUI:GTextField_getStroke(widget)"
+	},
+	"设置描边宽度 (GTextField_setStroke)":{
+		"prefix":"FGUI:GTextField_setStroke",
+		"description":"设置描边宽度",
+		"body":"FGUI:GTextField_setStroke(widget, value)"
+	},
+	"获取描边颜色":{
+		"prefix":"FGUI:GTextField_getStrokeColor",
+		"description":"获取描边颜色",
+		"body":"FGUI:GTextField_getStrokeColor(widget)"
+	},
+	"设置描边颜色 (GTextField_setStrokeColor)":{
+		"prefix":"FGUI:GTextField_setStrokeColor",
+		"description":"设置描边颜色",
+		"body":"FGUI:GTextField_setStrokeColor(widget, strokeColor)"
+	},
+	"获取阴影偏移量 (GTextField_getShadowOffset)":{
+		"prefix":"FGUI:GTextField_getShadowOffset",
+		"description":"获取阴影偏移量",
+		"body":"FGUI:GTextField_getShadowOffset(widget)"
+	},
+	"设置阴影偏移量 (GTextField_setShadowOffset)":{
+		"prefix":"FGUI:GTextField_setShadowOffset",
+		"description":"设置阴影偏移量",
+		"body":"FGUI:GTextField_setShadowOffset(widget, value)"
+	},
+	"获取UBB解析状态":{
+		"prefix":"FGUI:GTextField_getUBBEnabled",
+		"description":"获取UBB解析状态",
+		"body":"FGUI:GTextField_getUBBEnabled(widget)"
+	},
+	"设置UBB解析状态":{
+		"prefix":"FGUI:GTextField_setUBBEnabled",
+		"description":"设置UBB解析状态",
+		"body":"FGUI:GTextField_setUBBEnabled(widget, value)"
+	},
+	"获取自适应模式":{
+		"prefix":"FGUI:GTextField_getAutoSize",
+		"description":"获取自适应模式",
+		"body":"FGUI:GTextField_getAutoSize(widget)"
+	},
+	"设置自适应模式":{
+		"prefix":"FGUI:GTextField_setAutoSize",
+		"description":"设置自适应模式",
+		"body":"FGUI:GTextField_setAutoSize(widget, value)"
+	},
+	"获取文本宽度 (GTextField_getTextWidth)":{
+		"prefix":"FGUI:GTextField_getTextWidth",
+		"description":"获取文本宽度",
+		"body":"FGUI:GTextField_getTextWidth(widget)"
+	},
+	"获取文本高度 (GTextField_getTextHeight)":{
+		"prefix":"FGUI:GTextField_getTextHeight",
+		"description":"获取文本高度",
+		"body":"FGUI:GTextField_getTextHeight(widget)"
+	},
+	"设置文本字体":{
+		"prefix":"FGUI:GTextField_setFont",
+		"description":"设置文本字体",
+		"body":"FGUI:GTextField_setFont(widget, fontName)"
+	},
+	"设置文本字体大小":{
+		"prefix":"FGUI:GTextField_setFontSize",
+		"description":"设置文本字体大小",
+		"body":"FGUI:GTextField_setFontSize(widget, size)"
+	},
+	"获取文本字体大小":{
+		"prefix":"FGUI:GTextField_getFontSize",
+		"description":"获取文本字体大小",
+		"body":"FGUI:GTextField_getFontSize(widget)"
+	},
+	"设置文本行间距":{
+		"prefix":"FGUI:GTextField_setLineSpacing",
+		"description":"设置文本行间距",
+		"body":"FGUI:GTextField_setLineSpacing(widget, v)"
+	},
+	"获取文本行间距":{
+		"prefix":"FGUI:GTextField_getLineSpacing",
+		"description":"获取文本行间距",
+		"body":"FGUI:GTextField_getLineSpacing(widget)"
+	},
+	"设置文本下划线":{
+		"prefix":"FGUI:GTextField_setUnderline",
+		"description":"设置文本下划线",
+		"body":"FGUI:GTextField_setUnderline(widget, enable)"
+	},
+	"获取文本下划线状态":{
+		"prefix":"FGUI:GTextField_getUnderline",
+		"description":"获取文本下划线状态",
+		"body":"FGUI:GTextField_getUnderline(widget)"
+	},
+	"获取标签文本":{
+		"prefix":"FGUI:GLabel_getTitle",
+		"description":"获取标签文本",
+		"body":"FGUI:GLabel_getTitle(widget)"
+	},
+	"设置标签文本":{
+		"prefix":"FGUI:GLabel_setTitle",
+		"description":"设置标签文本",
+		"body":"FGUI:GLabel_setTitle(widget, title)"
+	},
+	"获取标签图标":{
+		"prefix":"FGUI:GLabel_getIcon",
+		"description":"获取标签图标",
+		"body":"FGUI:GLabel_getIcon(widget)"
+	},
+	"设置标签图标":{
+		"prefix":"FGUI:GLabel_setIcon",
+		"description":"设置标签图标",
+		"body":"FGUI:GLabel_setIcon(widget, url, safe)"
+	},
+	"获取是否可编辑":{
+		"prefix":"FGUI:GLabel_getEditable",
+		"description":"获取是否可编辑",
+		"body":"FGUI:GLabel_getEditable(widget)"
+	},
+	"设置是否可编辑":{
+		"prefix":"FGUI:GLabel_setEditable",
+		"description":"设置是否可编辑",
+		"body":"FGUI:GLabel_setEditable(widget, value)"
+	},
+	"设置文本颜色 (GLabel_setTitleColor)":{
+		"prefix":"FGUI:GLabel_setTitleColor",
+		"description":"设置文本颜色",
+		"body":"FGUI:GLabel_setTitleColor(widget, color)"
+	},
+	"获取文本字号":{
+		"prefix":"FGUI:GLabel_getTitleFontSize",
+		"description":"获取文本字号",
+		"body":"FGUI:GLabel_getTitleFontSize(widget)"
+	},
+	"设置文本字号":{
+		"prefix":"FGUI:GLabel_setTitleFontSize",
+		"description":"设置文本字号",
+		"body":"FGUI:GLabel_setTitleFontSize(widget, size)"
+	},
+	"获取文本框对象":{
+		"prefix":"FGUI:GLabel_getTextField",
+		"description":"获取文本框对象",
+		"body":"FGUI:GLabel_getTextField(widget)"
+	},
+	"获取布局类型 (GGroup_getLayout)":{
+		"prefix":"FGUI:GGroup_getLayout",
+		"description":"获取布局类型",
+		"body":"FGUI:GGroup_getLayout(widget)"
+	},
+	"设置布局类型 (GGroup_setLayout)":{
+		"prefix":"FGUI:GGroup_setLayout",
+		"description":"设置布局类型",
+		"body":"FGUI:GGroup_setLayout(widget, layout)"
+	},
+	"设置行间距 (GGroup_setLineGap)":{
+		"prefix":"FGUI:GGroup_setLineGap",
+		"description":"设置行间距",
+		"body":"FGUI:GGroup_setLineGap(widget, gap)"
+	},
+	"获取行间距 (GGroup_getLineGap)":{
+		"prefix":"FGUI:GGroup_getLineGap",
+		"description":"获取行间距",
+		"body":"FGUI:GGroup_getLineGap(widget)"
+	},
+	"设置列间距 (GGroup_setColumeGap)":{
+		"prefix":"FGUI:GGroup_setColumeGap",
+		"description":"设置列间距",
+		"body":"FGUI:GGroup_setColumeGap(widget, gap)"
+	},
+	"获取列间距 (GGroup_getColumnGap)":{
+		"prefix":"FGUI:GGroup_getColumnGap",
+		"description":"获取列间距",
+		"body":"FGUI:GGroup_getColumnGap(widget)"
+	},
+	"设置是否排除隐藏项":{
+		"prefix":"FGUI:GGroup_setExcludeInvisibles",
+		"description":"设置是否排除隐藏项",
+		"body":"FGUI:GGroup_setExcludeInvisibles(widget, b)"
+	},
+	"获取是否排除隐藏项":{
+		"prefix":"FGUI:GGroup_getExcludeInvisibles",
+		"description":"获取是否排除隐藏项",
+		"body":"FGUI:GGroup_getExcludeInvisibles(widget)"
+	},
+	"设置是否禁用自动尺寸":{
+		"prefix":"FGUI:GGroup_setAutoSizeDisabled",
+		"description":"设置是否禁用自动尺寸",
+		"body":"FGUI:GGroup_setAutoSizeDisabled(widget, b)"
+	},
+	"获取是否禁用自动尺寸":{
+		"prefix":"FGUI:GGroup_getAutoSizeDisabled",
+		"description":"获取是否禁用自动尺寸",
+		"body":"FGUI:GGroup_getAutoSizeDisabled(widget)"
+	},
+	"设置主网格最小尺寸":{
+		"prefix":"FGUI:GGroup_setMainGridMinSize",
+		"description":"设置主网格最小尺寸",
+		"body":"FGUI:GGroup_setMainGridMinSize(widget, size)"
+	},
+	"获取主网格最小尺寸":{
+		"prefix":"FGUI:GGroup_getMainGridMinSize",
+		"description":"获取主网格最小尺寸",
+		"body":"FGUI:GGroup_getMainGridMinSize(widget)"
+	},
+	"设置主网格索引":{
+		"prefix":"FGUI:GGroup_setMainGridIndex",
+		"description":"设置主网格索引",
+		"body":"FGUI:GGroup_setMainGridIndex(widget, idx)"
+	},
+	"获取主网格索引":{
+		"prefix":"FGUI:GGroup_getMainGridIndex",
+		"description":"获取主网格索引",
+		"body":"FGUI:GGroup_getMainGridIndex(widget)"
+	},
+	"标记边界变更":{
+		"prefix":"FGUI:GGroup_setBoundsChangedFlag",
+		"description":"标记边界变更",
+		"body":"FGUI:GGroup_setBoundsChangedFlag(widget, bPositionChangedOnly)"
+	},
+	"确保边界正确":{
+		"prefix":"FGUI:GGroup_ensureBoundsCorrect",
+		"description":"确保边界正确",
+		"body":"FGUI:GGroup_ensureBoundsCorrect(widget)"
+	},
+	"获取输入事件是否为双击":{
+		"prefix":"FGUI:InputEvent_getIsDoubleClick",
+		"description":"获取输入事件是否为双击",
+		"body":"FGUI:InputEvent_getIsDoubleClick(eventData)"
+	},
+	"获取输入事件的点击次数":{
+		"prefix":"FGUI:InputEvent_getClickCount",
+		"description":"获取输入事件的点击次数",
+		"body":"FGUI:InputEvent_getClickCount(eventData)"
+	},
+	"从输入事件数据中获取当前触摸ID":{
+		"prefix":"FGUI:InputEvent_getTouchId",
+		"description":"从输入事件数据中获取当前触摸ID",
+		"body":"FGUI:InputEvent_getTouchId(eventData)"
+	},
+	"获取长按时间":{
+		"prefix":"FGUI:InputEvent_getHoldTime",
+		"description":"获取长按时间",
+		"body":"FGUI:InputEvent_getHoldTime(eventData)"
+	},
+	"获取触摸事件坐标":{
+		"prefix":"FGUI:getTouchPosition",
+		"description":"获取触摸事件坐标",
+		"body":"FGUI:getTouchPosition(eventData)"
+	},
+	"添加组件左键点击事件（覆盖）":{
+		"prefix":"FGUI:addOnClickEvent",
+		"description":"添加组件左键点击事件（覆盖）",
+		"body":"FGUI:addOnClickEvent(component, func)"
+	},
+	"添加组件左键点击事件（覆盖） (setOnClickEvent)":{
+		"prefix":"FGUI:setOnClickEvent",
+		"description":"添加组件左键点击事件（覆盖）",
+		"body":"FGUI:setOnClickEvent(component, func)"
+	},
+	"移除左键点击事件":{
+		"prefix":"FGUI:removeOnClickEvent",
+		"description":"移除左键点击事件",
+		"body":"FGUI:removeOnClickEvent(component, func)"
+	},
+	"添加组件左键点击事件（叠加）":{
+		"prefix":"FGUI:addOnClickMultipleEvent",
+		"description":"添加组件左键点击事件（叠加）",
+		"body":"FGUI:addOnClickMultipleEvent(component, func)"
+	},
+	"添加组件右键点击事件(叠加)":{
+		"prefix":"FGUI:addOnRightClickEvent",
+		"description":"添加组件右键点击事件(叠加)",
+		"body":"FGUI:addOnRightClickEvent(component, func)"
+	},
+	"添加组件右键点击事件（覆盖）":{
+		"prefix":"FGUI:setOnRightClickEvent",
+		"description":"添加组件右键点击事件（覆盖）",
+		"body":"FGUI:setOnRightClickEvent(component, func)"
+	},
+	"添加组件触摸事件":{
+		"prefix":"FGUI:setOnTouchEvent",
+		"description":"添加组件触摸事件",
+		"body":"FGUI:setOnTouchEvent(component, beginFunc, moveFunc, endFunc)"
+	},
+	"添加组件拖拽事件":{
+		"prefix":"FGUI:setOnDragEvent",
+		"description":"添加组件拖拽事件",
+		"body":"FGUI:setOnDragEvent(component, dragStartFunc, dragMoveFunc, dragEndFunc)"
+	},
+	"添加组件触摸结束事件（叠加）":{
+		"prefix":"FGUI:addOnTouchEndEvent",
+		"description":"添加组件触摸结束事件（叠加）",
+		"body":"FGUI:addOnTouchEndEvent(component, endFunc)"
+	},
+	"设置控件位置改变回调":{
+		"prefix":"FGUI:setOnPositionChanged",
+		"description":"设置控件位置改变回调",
+		"body":"FGUI:setOnPositionChanged(component, endFunc)"
+	},
+	"添加对象被选中时触发":{
+		"prefix":"FGUI:addOnFocusIn",
+		"description":"添加对象被选中时触发",
+		"body":"FGUI:addOnFocusIn(component, func)"
+	},
+	"设置对象被选中时触发":{
+		"prefix":"FGUI:setOnFocusIn",
+		"description":"设置对象被选中时触发",
+		"body":"FGUI:setOnFocusIn(component, func)"
+	},
+	"添加对象不再被选中时触发":{
+		"prefix":"FGUI:addOnFocusOut",
+		"description":"添加对象不再被选中时触发",
+		"body":"FGUI:addOnFocusOut(component, func)"
+	},
+	"设置对象不再被选中时触发":{
+		"prefix":"FGUI:setOnFocusOut",
+		"description":"设置对象不再被选中时触发",
+		"body":"FGUI:setOnFocusOut(component, func)"
+	},
+	"开始拖拽操作":{
+		"prefix":"FGUI:DragDropManager_startDrag",
+		"description":"开始拖拽操作",
+		"body":"FGUI:DragDropManager_startDrag(source, icon, sourceData, touchId)"
+	},
+	"获取拖拽时的拖拽代理对象":{
+		"prefix":"FGUI:DragDropManager_getDragAgent",
+		"description":"获取拖拽时的拖拽代理对象",
+		"body":"FGUI:DragDropManager_getDragAgent()"
+	},
+	"阻止事件传递到父节点":{
+		"prefix":"FGUI:EventContext_stopPropagation",
+		"description":"阻止事件传递到父节点",
+		"body":"FGUI:EventContext_stopPropagation(eventData)"
+	},
+	"获得事件的发起者":{
+		"prefix":"FGUI:EventContext_getInitiator",
+		"description":"获得事件的发起者",
+		"body":"FGUI:EventContext_getInitiator(eventData)"
+	},
+	"捕获触摸事件":{
+		"prefix":"FGUI:EventContext_captureTouch",
+		"description":"捕获触摸事件",
+		"body":"FGUI:EventContext_captureTouch(eventData)"
+	},
+	"设置拖拽开始事件":{
+		"prefix":"FGUI:setOnDragStartEvent",
+		"description":"设置拖拽开始事件",
+		"body":"FGUI:setOnDragStartEvent(component, dragStartFunc, draggable)"
+	},
+	"设置拖放放置事件监听":{
+		"prefix":"FGUI:setOnDropEvent",
+		"description":"设置拖放放置事件监听",
+		"body":"FGUI:setOnDropEvent(component, dragDropFunc)"
+	},
+	"设置组件滚动事件":{
+		"prefix":"FGUI:setOnRollEvent",
+		"description":"设置组件滚动事件",
+		"body":"FGUI:setOnRollEvent(component, rollOverFunc, rollOutFunc)"
+	},
+	"创建动画对象":{
+		"prefix":"FGUI:GMovieClip_create",
+		"description":"创建动画对象",
+		"body":"FGUI:GMovieClip_create(parent, id, callback)"
+	},
+	"获取动画播放状态":{
+		"prefix":"FGUI:GMovieClip_getPlaying",
+		"description":"获取动画播放状态",
+		"body":"FGUI:GMovieClip_getPlaying(widget)"
+	},
+	"设置动画播放状态":{
+		"prefix":"FGUI:GMovieClip_setPlaying",
+		"description":"设置动画播放状态",
+		"body":"FGUI:GMovieClip_setPlaying(widget, playing)"
+	},
+	"获取动画当前帧":{
+		"prefix":"FGUI:GMovieClip_getFrame",
+		"description":"获取动画当前帧",
+		"body":"FGUI:GMovieClip_getFrame(widget)"
+	},
+	"设置动画当前帧 (GMovieClip_setFrame)":{
+		"prefix":"FGUI:GMovieClip_setFrame",
+		"description":"设置动画当前帧",
+		"body":"FGUI:GMovieClip_setFrame(widget, frame)"
+	},
+	"获取动画颜色值":{
+		"prefix":"FGUI:GMovieClip_getColor",
+		"description":"获取动画颜色值",
+		"body":"FGUI:GMovieClip_getColor(widget)"
+	},
+	"设置动画颜色":{
+		"prefix":"FGUI:GMovieClip_setColor",
+		"description":"设置动画颜色",
+		"body":"FGUI:GMovieClip_setColor(widget, color)"
+	},
+	"获取动画翻转状态":{
+		"prefix":"FGUI:GMovieClip_getFlip",
+		"description":"获取动画翻转状态",
+		"body":"FGUI:GMovieClip_getFlip(widget)"
+	},
+	"设置动画翻转状态":{
+		"prefix":"FGUI:GMovieClip_setFlip",
+		"description":"设置动画翻转状态",
+		"body":"FGUI:GMovieClip_setFlip(widget, flip)"
+	},
+	"获取动画材质":{
+		"prefix":"FGUI:GMovieClip_getMaterial",
+		"description":"获取动画材质",
+		"body":"FGUI:GMovieClip_getMaterial(widget)"
+	},
+	"设置动画材质":{
+		"prefix":"FGUI:GMovieClip_setMaterial",
+		"description":"设置动画材质",
+		"body":"FGUI:GMovieClip_setMaterial(widget, material)"
+	},
+	"获取动画播放速度":{
+		"prefix":"FGUI:GMovieClip_getTimeScale",
+		"description":"获取动画播放速度",
+		"body":"FGUI:GMovieClip_getTimeScale(widget)"
+	},
+	"设置动画播放速度 (GMovieClip_setTimeScale)":{
+		"prefix":"FGUI:GMovieClip_setTimeScale",
+		"description":"设置动画播放速度",
+		"body":"FGUI:GMovieClip_setTimeScale(widget, timeScale)"
+	},
+	"获取动画是否忽略引擎时间缩放":{
+		"prefix":"FGUI:GMovieClip_getIgnoreEngineTimeScale",
+		"description":"获取动画是否忽略引擎时间缩放",
+		"body":"FGUI:GMovieClip_getIgnoreEngineTimeScale(widget)"
+	},
+	"设置动画是否忽略引擎时间缩放":{
+		"prefix":"FGUI:GMovieClip_setIgnoreEngineTimeScale",
+		"description":"设置动画是否忽略引擎时间缩放",
+		"body":"FGUI:GMovieClip_setIgnoreEngineTimeScale(widget, ignoreEngineTimeScale)"
+	},
+	"重启动画":{
+		"prefix":"FGUI:GMovieClip_rewind",
+		"description":"重启动画",
+		"body":"FGUI:GMovieClip_rewind(widget)"
+	},
+	"同步动画状态":{
+		"prefix":"FGUI:GMovieClip_syncStatus",
+		"description":"同步动画状态",
+		"body":"FGUI:GMovieClip_syncStatus(widget, anotherMc)"
+	},
+	"手动推进动画":{
+		"prefix":"FGUI:GMovieClip_advance",
+		"description":"手动推进动画",
+		"body":"FGUI:GMovieClip_advance(widget, time)"
+	},
+	"设置播放参数":{
+		"prefix":"FGUI:GMovieClip_setPlaySettings",
+		"description":"设置播放参数",
+		"body":"FGUI:GMovieClip_setPlaySettings(widget, startFrame, endFrame, times, endAt)"
+	},
+	"设置序列帧播完回调":{
+		"prefix":"FGUI:GMovieClip_setOnPlayEnd",
+		"description":"设置序列帧播完回调",
+		"body":"FGUI:GMovieClip_setOnPlayEnd(widget, callBack)"
+	},
+	"添加序列帧播完回调":{
+		"prefix":"FGUI:GMovieClip_addOnPlayEnd",
+		"description":"添加序列帧播完回调",
+		"body":"FGUI:GMovieClip_addOnPlayEnd(widget, callBack)"
+	},
+	"获取标题类型 (GProgressBar_getTitleType)":{
+		"prefix":"FGUI:GProgressBar_getTitleType",
+		"description":"获取标题类型",
+		"body":"FGUI:GProgressBar_getTitleType(widget)"
+	},
+	"设置标题类型 (GProgressBar_setTitleType)":{
+		"prefix":"FGUI:GProgressBar_setTitleType",
+		"description":"设置标题类型",
+		"body":"FGUI:GProgressBar_setTitleType(widget, type)"
+	},
+	"获取最小值 (GProgressBar_getMin)":{
+		"prefix":"FGUI:GProgressBar_getMin",
+		"description":"获取最小值",
+		"body":"FGUI:GProgressBar_getMin(widget)"
+	},
+	"设置最小值 (GProgressBar_setMin)":{
+		"prefix":"FGUI:GProgressBar_setMin",
+		"description":"设置最小值",
+		"body":"FGUI:GProgressBar_setMin(widget, value)"
+	},
+	"获取最大值 (GProgressBar_getMax)":{
+		"prefix":"FGUI:GProgressBar_getMax",
+		"description":"获取最大值",
+		"body":"FGUI:GProgressBar_getMax(widget)"
+	},
+	"设置最大值 (GProgressBar_setMax)":{
+		"prefix":"FGUI:GProgressBar_setMax",
+		"description":"设置最大值",
+		"body":"FGUI:GProgressBar_setMax(widget, value)"
+	},
+	"获取进度条的当前值":{
+		"prefix":"FGUI:GProgressBar_getValue",
+		"description":"获取进度条的当前值",
+		"body":"FGUI:GProgressBar_getValue(widget, practial)"
+	},
+	"设置当前值 (GProgressBar_setValue)":{
+		"prefix":"FGUI:GProgressBar_setValue",
+		"description":"设置当前值",
+		"body":"FGUI:GProgressBar_setValue(widget, value)"
+	},
+	"获取是否反转":{
+		"prefix":"FGUI:GProgressBar_getReverse",
+		"description":"获取是否反转",
+		"body":"FGUI:GProgressBar_getReverse(widget)"
+	},
+	"设置是否反转":{
+		"prefix":"FGUI:GProgressBar_setReverse",
+		"description":"设置是否反转",
+		"body":"FGUI:GProgressBar_setReverse(widget, value)"
+	},
+	"修改进度条值（带动画）":{
+		"prefix":"FGUI:GProgressBar_tweenValue",
+		"description":"修改进度条值（带动画）",
+		"body":"FGUI:GProgressBar_tweenValue(widget, value, duration)"
+	},
+	"修改进度条值（无动画）":{
+		"prefix":"FGUI:GProgressBar_update",
+		"description":"修改进度条值（无动画）",
+		"body":"FGUI:GProgressBar_update(widget, newValue)"
+	},
+	"获取图片翻转类型":{
+		"prefix":"FGUI:GImage_getFilp",
+		"description":"获取图片翻转类型",
+		"body":"FGUI:GImage_getFilp(widget)"
+	},
+	"设置图片翻转类型":{
+		"prefix":"FGUI:GImage_setFlip",
+		"description":"设置图片翻转类型",
+		"body":"FGUI:GImage_setFlip(widget, type)"
+	},
+	"获取图片填充方法":{
+		"prefix":"FGUI:GImage_getFillMethod",
+		"description":"获取图片填充方法",
+		"body":"FGUI:GImage_getFillMethod(widget)"
+	},
+	"设置图片填充方法":{
+		"prefix":"FGUI:GImage_setFillMethod",
+		"description":"设置图片填充方法",
+		"body":"FGUI:GImage_setFillMethod(widget, type)"
+	},
+	"获取图片填充原点":{
+		"prefix":"FGUI:GImage_getFillOrigin",
+		"description":"获取图片填充原点",
+		"body":"FGUI:GImage_getFillOrigin(widget)"
+	},
+	"设置图片填充原点":{
+		"prefix":"FGUI:GImage_setFillOrigin",
+		"description":"设置图片填充原点",
+		"body":"FGUI:GImage_setFillOrigin(widget, type)"
+	},
+	"获取填充方向":{
+		"prefix":"FGUI:GImage_getFillClockwise",
+		"description":"获取填充方向",
+		"body":"FGUI:GImage_getFillClockwise(widget)"
+	},
+	"设置填充方向":{
+		"prefix":"FGUI:GImage_setFillClockwise",
+		"description":"设置填充方向",
+		"body":"FGUI:GImage_setFillClockwise(widget, isClockwise)"
+	},
+	"获取填充比例 (GImage_getFillAmount)":{
+		"prefix":"FGUI:GImage_getFillAmount",
+		"description":"获取填充比例",
+		"body":"FGUI:GImage_getFillAmount(widget)"
+	},
+	"设置图片填充比例":{
+		"prefix":"FGUI:GImage_setFillAmount",
+		"description":"设置图片填充比例",
+		"body":"FGUI:GImage_setFillAmount(widget, fillAmount)"
+	},
+	"设置FGUI纹理":{
+		"prefix":"FGUI:GImage_setTexture",
+		"description":"设置FGUI纹理",
+		"body":"FGUI:GImage_setTexture(widget, url, nativeSize)"
+	},
+	"加载外部纹理":{
+		"prefix":"FGUI:GImage_loadTexture",
+		"description":"加载外部纹理",
+		"body":"FGUI:GImage_loadTexture(widget, path, nativeSize, callBack)"
+	},
+	"替换图形占位对象":{
+		"prefix":"FGUI:GGraph_replaceMe",
+		"description":"替换图形占位对象",
+		"body":"FGUI:GGraph_replaceMe(widget, Gobject)"
+	},
+	"在前面插入对象":{
+		"prefix":"FGUI:GGraph_addBeforeMe",
+		"description":"在前面插入对象",
+		"body":"FGUI:GGraph_addBeforeMe(widget, Gobject)"
+	},
+	"在后面插入对象":{
+		"prefix":"FGUI:GGraph_addAfterMe",
+		"description":"在后面插入对象",
+		"body":"FGUI:GGraph_addAfterMe(widget, Gobject)"
+	},
+	"设置原生显示对象":{
+		"prefix":"FGUI:GGraph_setNativeObject",
+		"description":"设置原生显示对象",
+		"body":"FGUI:GGraph_setNativeObject(widget, DisplayObject)"
+	},
+	"设置图形颜色":{
+		"prefix":"FGUI:GGraph_setColor",
+		"description":"设置图形颜色",
+		"body":"FGUI:GGraph_setColor(widget, color)"
+	},
+	"获取图形颜色":{
+		"prefix":"FGUI:GGraph_getColor",
+		"description":"获取图形颜色",
+		"body":"FGUI:GGraph_getColor(widget)"
+	},
+	"获取原生图形对象":{
+		"prefix":"FGUI:GGraph_getShape",
+		"description":"获取原生图形对象",
+		"body":"FGUI:GGraph_getShape(widget)"
+	},
+	"绘制矩形":{
+		"prefix":"FGUI:GGraph_drawRect",
+		"description":"绘制矩形",
+		"body":"FGUI:GGraph_drawRect(widget, width, height, lineSize, lineColor, fillColor)"
+	},
+	"绘制圆角矩形":{
+		"prefix":"FGUI:GGraph_drawRoundRect",
+		"description":"绘制圆角矩形",
+		"body":"FGUI:GGraph_drawRoundRect(widget, width, height, fillColor, ...)"
+	},
+	"绘制椭圆":{
+		"prefix":"FGUI:GGraph_drawEllipse",
+		"description":"绘制椭圆",
+		"body":"FGUI:GGraph_drawEllipse(widget, width, height, fillColor)"
+	},
+	"绘制多边形":{
+		"prefix":"FGUI:GGraph_drawPolygon",
+		"description":"绘制多边形",
+		"body":"FGUI:GGraph_drawPolygon(widget, width, height, fillColor, lineSize, LineColor, ...)"
+	},
+	"绘制线条":{
+		"prefix":"FGUI:GGraph_drawLine",
+		"description":"绘制线条",
+		"body":"FGUI:GGraph_drawLine(widget, lineWidth, lineColor, roundEdge, ...)"
+	},
+	"清除线条":{
+		"prefix":"FGUI:GGraph_clearLine",
+		"description":"清除线条",
+		"body":"FGUI:GGraph_clearLine(widget)"
+	},
+	"获取点击改变值状态 (GSlider_getChangeOnClick)":{
+		"prefix":"FGUI:GSlider_getChangeOnClick",
+		"description":"获取点击改变值状态",
+		"body":"FGUI:GSlider_getChangeOnClick(widget)"
+	},
+	"设置点击改变值状态 (GSlider_setChangeOnClick)":{
+		"prefix":"FGUI:GSlider_setChangeOnClick",
+		"description":"设置点击改变值状态",
+		"body":"FGUI:GSlider_setChangeOnClick(widget, value)"
+	},
+	"获取可拖动状态 (GSlider_getCanDrag)":{
+		"prefix":"FGUI:GSlider_getCanDrag",
+		"description":"获取可拖动状态",
+		"body":"FGUI:GSlider_getCanDrag(widget)"
+	},
+	"设置可拖动状态 (GSlider_setCanDrag)":{
+		"prefix":"FGUI:GSlider_setCanDrag",
+		"description":"设置可拖动状态",
+		"body":"FGUI:GSlider_setCanDrag(widget, value)"
+	},
+	"添加值改变事件 (GSlider_addOnChanged)":{
+		"prefix":"FGUI:GSlider_addOnChanged",
+		"description":"添加值改变事件",
+		"body":"FGUI:GSlider_addOnChanged(widget, callback)"
+	},
+	"设置值改变事件 (GSlider_setOnChanged)":{
+		"prefix":"FGUI:GSlider_setOnChanged",
+		"description":"设置值改变事件",
+		"body":"FGUI:GSlider_setOnChanged(widget, callback)"
+	},
+	"添加滑块触摸结束事件 (GSlider_addOnGripTouchEnd)":{
+		"prefix":"FGUI:GSlider_addOnGripTouchEnd",
+		"description":"添加滑块触摸结束事件",
+		"body":"FGUI:GSlider_addOnGripTouchEnd(widget, callback)"
+	},
+	"设置滑块触摸结束事件 (GSlider_setOnGripTouchEnd)":{
+		"prefix":"FGUI:GSlider_setOnGripTouchEnd",
+		"description":"设置滑块触摸结束事件",
+		"body":"FGUI:GSlider_setOnGripTouchEnd(widget, callback)"
+	},
+	"获取标题类型 (GSlider_getTitleType)":{
+		"prefix":"FGUI:GSlider_getTitleType",
+		"description":"获取标题类型",
+		"body":"FGUI:GSlider_getTitleType(widget)"
+	},
+	"设置标题类型 (GSlider_setTitleType)":{
+		"prefix":"FGUI:GSlider_setTitleType",
+		"description":"设置标题类型",
+		"body":"FGUI:GSlider_setTitleType(widget, titleType)"
+	},
+	"获取最小值 (GSlider_getMin)":{
+		"prefix":"FGUI:GSlider_getMin",
+		"description":"获取最小值",
+		"body":"FGUI:GSlider_getMin(widget)"
+	},
+	"设置最小值 (GSlider_setMin)":{
+		"prefix":"FGUI:GSlider_setMin",
+		"description":"设置最小值",
+		"body":"FGUI:GSlider_setMin(widget, value)"
+	},
+	"获取最大值 (GSlider_getMax)":{
+		"prefix":"FGUI:GSlider_getMax",
+		"description":"获取最大值",
+		"body":"FGUI:GSlider_getMax(widget)"
+	},
+	"设置最大值 (GSlider_setMax)":{
+		"prefix":"FGUI:GSlider_setMax",
+		"description":"设置最大值",
+		"body":"FGUI:GSlider_setMax(widget, value)"
+	},
+	"获取当前值 (GSlider_getValue)":{
+		"prefix":"FGUI:GSlider_getValue",
+		"description":"获取当前值",
+		"body":"FGUI:GSlider_getValue(widget)"
+	},
+	"设置当前值 (GSlider_setValue)":{
+		"prefix":"FGUI:GSlider_setValue",
+		"description":"设置当前值",
+		"body":"FGUI:GSlider_setValue(widget, value)"
+	},
+	"获取整数模式 (GSlider_getWholeNumbers)":{
+		"prefix":"FGUI:GSlider_getWholeNumbers",
+		"description":"获取整数模式",
+		"body":"FGUI:GSlider_getWholeNumbers(widget)"
+	},
+	"设置整数模式 (GSlider_setWholeNumbers)":{
+		"prefix":"FGUI:GSlider_setWholeNumbers",
+		"description":"设置整数模式",
+		"body":"FGUI:GSlider_setWholeNumbers(widget, value)"
+	},
+	"请求获取邮件列表":{
+		"prefix":"SL:RequestMailList",
+		"description":"请求获取邮件列表",
+		"body":"SL:RequestMailList()"
+	},
+	"删除已读邮件":{
+		"prefix":"SL:RequestDelReadMail",
+		"description":"删除已读邮件",
+		"body":"SL:RequestDelReadMail()"
+	},
+	"读邮件":{
+		"prefix":"SL:RequestReadMail",
+		"description":"读邮件",
+		"body":"SL:RequestReadMail(mailId)"
+	},
+	"删除邮件":{
+		"prefix":"SL:RequestDelMail",
+		"description":"删除邮件",
+		"body":"SL:RequestDelMail(mailId)"
+	},
+	"邮件全部提取":{
+		"prefix":"SL:RequestGetAllMailReward",
+		"description":"邮件全部提取",
+		"body":"SL:RequestGetAllMailReward()"
+	},
+	"邮件提取":{
+		"prefix":"SL:RequestGetMailRewardByID",
+		"description":"邮件提取",
+		"body":"SL:RequestGetMailRewardByID(mailId)"
+	},
+	"切换披风":{
+		"prefix":"SL:RequestOperateIsOpenFashion",
+		"description":"切换披风",
+		"body":"SL:RequestOperateIsOpenFashion(isOpen)"
+	},
+	"请求进行交易":{
+		"prefix":"SL:RequestTrade",
+		"description":"请求进行交易",
+		"body":"SL:RequestTrade(uid)"
+	},
+	"请求取消交易申请":{
+		"prefix":"SL:CancelRequestTrade",
+		"description":"请求取消交易申请",
+		"body":"SL:CancelRequestTrade()"
+	},
+	"发送同意交易申请请求":{
+		"prefix":"SL:RequestAgreeTradeInvite",
+		"description":"发送同意交易申请请求",
+		"body":"SL:RequestAgreeTradeInvite(uid)"
+	},
+	"发送拒绝交易申请请求":{
+		"prefix":"SL:RequestRefuseTradeInvite",
+		"description":"发送拒绝交易申请请求",
+		"body":"SL:RequestRefuseTradeInvite(uid)"
+	},
+	"请求取消交易":{
+		"prefix":"SL:RequestEndTrade",
+		"description":"请求取消交易",
+		"body":"SL:RequestEndTrade()"
+	},
+	"请求改变交易锁定状态":{
+		"prefix":"SL:RequestChangeTradeLock",
+		"description":"请求改变交易锁定状态",
+		"body":"SL:RequestChangeTradeLock()"
+	},
+	"请求修改金币":{
+		"prefix":"SL:RequestChangeTradeMoney",
+		"description":"请求修改金币",
+		"body":"SL:RequestChangeTradeMoney(count)"
+	},
+	"添加道具到交易":{
+		"prefix":"SL:AddItemToTrade",
+		"description":"添加道具到交易",
+		"body":"SL:AddItemToTrade(makeIndex)"
+	},
+	"移除交易栏道具":{
+		"prefix":"SL:RemoveItemFromTrade",
+		"description":"移除交易栏道具",
+		"body":"SL:RemoveItemFromTrade(makeIndex)"
+	},
+	"显示圆圈加载界面":{
+		"prefix":"SL:ShowCircleLoading",
+		"description":"显示圆圈加载界面",
+		"body":"SL:ShowCircleLoading(autoHideTime, tipStr)"
+	},
+	"关闭圆圈加载界面":{
+		"prefix":"SL:CloseCircleLoading",
+		"description":"关闭圆圈加载界面",
+		"body":"SL:CloseCircleLoading()"
+	},
+	"打开通用弹窗":{
+		"prefix":"SL:OpenCommonDialog",
+		"description":"打开通用弹窗",
+		"body":"SL:OpenCommonDialog(data)"
+	},
+	"关闭通用弹框":{
+		"prefix":"SL:CloseCommonDialog",
+		"description":"关闭通用弹框",
+		"body":"SL:CloseCommonDialog(data)"
+	},
+	"打开通用提示框（问号提示）":{
+		"prefix":"SL:OpenCommonHelpDialog",
+		"description":"打开通用提示框（问号提示）",
+		"body":"SL:OpenCommonHelpDialog(data)"
+	},
+	"关闭通用提示框":{
+		"prefix":"SL:CloseCommonHelpDialog",
+		"description":"关闭通用提示框",
+		"body":"SL:CloseCommonHelpDialog()"
+	},
+	"打开快速使用提示框":{
+		"prefix":"SL:OpenQuickUseTips",
+		"description":"打开快速使用提示框",
+		"body":"SL:OpenQuickUseTips(data)"
+	},
+	"查看目标玩家信息":{
+		"prefix":"SL:RequestLookPlayer",
+		"description":"查看目标玩家信息",
+		"body":"SL:RequestLookPlayer(targetId, notForbid, openID, attList)"
+	},
+	"请求玩家自定义数据(头像,头像框等)":{
+		"prefix":"SL:RequestPlayerCustomData",
+		"description":"请求玩家自定义数据(头像,头像框等)",
+		"body":"SL:RequestPlayerCustomData(targetId)"
+	},
+	"预加载指定资源":{
+		"prefix":"SL:RequestPreLoad",
+		"description":"预加载指定资源",
+		"body":"SL:RequestPreLoad(key, fileTable, showLoading)"
+	},
+	"通过配置文件预加载指定资源":{
+		"prefix":"SL:RequestPreLoadByFile",
+		"description":"通过配置文件预加载指定资源",
+		"body":"SL:RequestPreLoadByFile(file, showLoading)"
+	},
+	"停止预加载资源":{
+		"prefix":"SL:PreLoadStop",
+		"description":"停止预加载资源",
+		"body":"SL:PreLoadStop(key)"
+	},
+	"暂停预加载资源":{
+		"prefix":"SL:PreLoadPause",
+		"description":"暂停预加载资源",
+		"body":"SL:PreLoadPause(key)"
+	},
+	"恢复暂停预加载资源":{
+		"prefix":"SL:PreLoadUnPause",
+		"description":"恢复暂停预加载资源",
+		"body":"SL:PreLoadUnPause(key)"
+	},
+	"查询自身店铺信息":{
+		"prefix":"SL:RequestStallSelfShop",
+		"description":"查询自身店铺信息",
+		"body":"SL:RequestStallSelfShop()"
+	},
+	"根据页数查询店铺":{
+		"prefix":"SL:RequestStallQueryShopByPage",
+		"description":"根据页数查询店铺",
+		"body":"SL:RequestStallQueryShopByPage(page)"
+	},
+	"根据摊位名查询店铺":{
+		"prefix":"SL:RequestStallQueryShopByShopName",
+		"description":"根据摊位名查询店铺",
+		"body":"SL:RequestStallQueryShopByShopName(name)"
+	},
+	"根据摊主名查询店铺":{
+		"prefix":"SL:RequestStallQueryShopByOwnerName",
+		"description":"根据摊主名查询店铺",
+		"body":"SL:RequestStallQueryShopByOwnerName(name)"
+	},
+	"创建摆摊":{
+		"prefix":"SL:RequestCreateStall",
+		"description":"创建摆摊",
+		"body":"SL:RequestCreateStall(name, pos_x, pos_y, pos_z)"
+	},
+	"关闭摊位":{
+		"prefix":"SL:RequestCloseStallShop",
+		"description":"关闭摊位",
+		"body":"SL:RequestCloseStallShop()"
+	},
+	"请求查询摊位商品信息":{
+		"prefix":"SL:RequestStallQueryItems",
+		"description":"请求查询摊位商品信息",
+		"body":"SL:RequestStallQueryItems(uid)"
+	},
+	"请求查询摊位商品信息并打开":{
+		"prefix":"SL:RequestOpenShop",
+		"description":"请求查询摊位商品信息并打开",
+		"body":"SL:RequestOpenShop(stallName)"
+	},
+	"摆摊上架物品":{
+		"prefix":"SL:RequestStallPutOnItem",
+		"description":"摆摊上架物品",
+		"body":"SL:RequestStallPutOnItem(makeindex, count, price, goldType)"
+	},
+	"摆摊下架物品":{
+		"prefix":"SL:RequestStallTakeOffItem",
+		"description":"摆摊下架物品",
+		"body":"SL:RequestStallTakeOffItem(makeindex)"
+	},
+	"摆摊购买物品":{
+		"prefix":"SL:RequestStallBuyItem",
+		"description":"摆摊购买物品",
+		"body":"SL:RequestStallBuyItem(makeindex, price, count)"
+	},
+	"在拍物品数据":{
+		"prefix":"SL:RequestAuctionInfo",
+		"description":"在拍物品数据",
+		"body":"SL:RequestAuctionInfo(page)"
+	},
+	"请求我的上架信息":{
+		"prefix":"SL:RequestAuctionMySells",
+		"description":"请求我的上架信息",
+		"body":"SL:RequestAuctionMySells()"
+	},
+	"拍卖行上架":{
+		"prefix":"SL:RequestAuctionAddSell",
+		"description":"拍卖行上架",
+		"body":"SL:RequestAuctionAddSell(makeindex, count, price, lastprice, goldType)"
+	},
+	"拍卖行下架":{
+		"prefix":"SL:RequestAuctionBackSell",
+		"description":"拍卖行下架",
+		"body":"SL:RequestAuctionBackSell(makeIndex)"
+	},
+	"请求物品信息":{
+		"prefix":"SL:RequestAuctionItemInfo",
+		"description":"请求物品信息",
+		"body":"SL:RequestAuctionItemInfo(index)"
+	},
+	"拍卖行出价":{
+		"prefix":"SL:RequestAuctionJoinAuction",
+		"description":"拍卖行出价",
+		"body":"SL:RequestAuctionJoinAuction(makeindex, price, itemCount)"
+	},
+	"领取拍品":{
+		"prefix":"SL:RequestAuctionReceiveItem",
+		"description":"领取拍品",
+		"body":"SL:RequestAuctionReceiveItem(makeindex)"
+	},
+	"请求关注列表":{
+		"prefix":"SL:RequestAuctionFavoriteList",
+		"description":"请求关注列表",
+		"body":"SL:RequestAuctionFavoriteList()"
+	},
+	"关注拍品":{
+		"prefix":"SL:RequestAuctionFavoriteItem",
+		"description":"关注拍品",
+		"body":"SL:RequestAuctionFavoriteItem(makeIndex)"
+	},
+	"取消关注拍品":{
+		"prefix":"SL:RequestAuctionCancelFavoriteItem",
+		"description":"取消关注拍品",
+		"body":"SL:RequestAuctionCancelFavoriteItem(makeIndex)"
+	},
+	"我的竞拍列表":{
+		"prefix":"SL:RequestAuctionMyJoinList",
+		"description":"我的竞拍列表",
+		"body":"SL:RequestAuctionMyJoinList()"
+	},
+	"关闭拍卖行":{
+		"prefix":"SL:RequestAuctionClose",
+		"description":"关闭拍卖行",
+		"body":"SL:RequestAuctionClose()"
+	},
+	"查询所有操作日志":{
+		"prefix":"SL:RequestAuctionAllLog",
+		"description":"查询所有操作日志",
+		"body":"SL:RequestAuctionAllLog(mode)"
+	},
+	"查询相对应条件的拍卖页":{
+		"prefix":"SL:RequestAuctionPaiMaiPageInfo",
+		"description":"查询相对应条件的拍卖页",
+		"body":"SL:RequestAuctionPaiMaiPageInfo(data, toPage)"
+	},
+	"根据搜索内容请求":{
+		"prefix":"SL:RequestAuctionSearchPaiMai",
+		"description":"根据搜索内容请求",
+		"body":"SL:RequestAuctionSearchPaiMai(page, content)"
+	},
+	"创建CD遮罩":{
+		"prefix":"SL:CreateCDMask",
+		"description":"创建CD遮罩",
+		"body":"SL:CreateCDMask(parent, time, timeTotal, kind, isShowTime, isDoCD)"
+	},
+	"显示气泡提醒":{
+		"prefix":"SL:AddBubbleTips",
+		"description":"显示气泡提醒",
+		"body":"SL:AddBubbleTips(id, type, callback)"
+	},
+	"删除气泡提醒":{
+		"prefix":"SL:DelBubbleTips",
+		"description":"删除气泡提醒",
+		"body":"SL:DelBubbleTips(id)"
+	},
+	"绑定条件显示控件":{
+		"prefix":"SL:BindConditionVisible",
+		"description":"绑定条件显示控件",
+		"body":"SL:BindConditionVisible(widget, conditionID)"
+	},
+	"请求敏感词检测":{
+		"prefix":"SL:RequestCheckSensitiveWord",
+		"description":"请求敏感词检测",
+		"body":"SL:RequestCheckSensitiveWord(str, type, callback)"
+	},
+	"批量检测敏感字":{
+		"prefix":"SL:RequestCheckSensitiveWordEx",
+		"description":"批量检测敏感字",
+		"body":"SL:RequestCheckSensitiveWordEx(strList, type, callback)"
+	},
+	"震屏":{
+		"prefix":"SL:ShakeScene",
+		"description":"震屏",
+		"body":"SL:ShakeScene(shakeTime, strength, vibrato, direction)"
+	},
+	"播放相机轨道动画":{
+		"prefix":"SL:TrackCamera",
+		"description":"播放相机轨道动画",
+		"body":"SL:TrackCamera(idx)"
+	},
+	"停止播放相机轨道动画":{
+		"prefix":"SL:StopTrackCamera",
+		"description":"停止播放相机轨道动画",
+		"body":"SL:StopTrackCamera()"
+	},
+	"聚焦屏幕":{
+		"prefix":"SL:FocusCamera",
+		"description":"聚焦屏幕",
+		"body":"SL:FocusCamera(distance, inTime, holdTime, endTime, focusOffsetX, focusOffsetY, focusOffsetZ)"
+	},
+	"场景是否显示特效":{
+		"prefix":"SL:SetCameraRendererEffect",
+		"description":"场景是否显示特效",
+		"body":"SL:SetCameraRendererEffect(visible)"
+	},
+	"场景是否显示HUD（角色头上的名字、工会、聊天等）":{
+		"prefix":"SL:SetCameraRendererHUD",
+		"description":"场景是否显示HUD（角色头上的名字、工会、聊天等）",
+		"body":"SL:SetCameraRendererHUD(visible)"
+	},
+	"相机跟随目标":{
+		"prefix":"SL:CameraFollowTarget",
+		"description":"相机跟随目标",
+		"body":"SL:CameraFollowTarget(actorID)"
+	},
+	"相机跟随主角":{
+		"prefix":"SL:CameraFollowMaiplayer",
+		"description":"相机跟随主角",
+		"body":"SL:CameraFollowMaiplayer()"
+	},
+	"初始化创角场景相机":{
+		"prefix":"SL:InitCreateSceneCamera",
+		"description":"初始化创角场景相机",
+		"body":"SL:InitCreateSceneCamera(isPlayAnim)"
+	},
+	"停止播放创角界面相机动画":{
+		"prefix":"SL:StopCreateSceneCameraAnimation",
+		"description":"停止播放创角界面相机动画",
+		"body":"SL:StopCreateSceneCameraAnimation()"
+	},
+	"设置场景灯光":{
+		"prefix":"SL:SetSceneLight",
+		"description":"设置场景灯光",
+		"body":"SL:SetSceneLight(index, time)"
+	},
+	"监听事件列表":{
+		"prefix":"SL:RequestAddListenerEventList",
+		"description":"监听事件列表",
+		"body":"SL:RequestAddListenerEventList(groupId, eventID, eventTag, eventCB)"
+	},
+	"移除事件列表监听":{
+		"prefix":"SL:RequestRemoveListenerEventList",
+		"description":"移除事件列表监听",
+		"body":"SL:RequestRemoveListenerEventList(groupId, eventID, eventTag)"
+	},
+	"请求NPC商店组数据":{
+		"prefix":"SL:RequestGroupData",
+		"description":"请求NPC商店组数据",
+		"body":"SL:RequestGroupData(group)"
+	},
+	"请求购买商品":{
+		"prefix":"SL:RequestStoreBuy",
+		"description":"请求购买商品",
+		"body":"SL:RequestStoreBuy(index, count, npcID)"
+	},
+	"请求卖出商品":{
+		"prefix":"SL:RequestNPCStoreSell",
+		"description":"请求卖出商品",
+		"body":"SL:RequestNPCStoreSell(group, sellList)"
+	},
+	"请求排行榜数据":{
+		"prefix":"SL:RequestRankListByRankID",
+		"description":"请求排行榜数据",
+		"body":"SL:RequestRankListByRankID(rankID, campID, JobID)"
+	},
+	"请求玩家排行榜数据":{
+		"prefix":"SL:RequestRankPlayerData",
+		"description":"请求玩家排行榜数据",
+		"body":"SL:RequestRankPlayerData(userID)"
+	},
+	"打开商城":{
+		"prefix":"SL:OnOpenRecharge",
+		"description":"打开商城",
+		"body":"SL:OnOpenRecharge()"
+	},
+	"引导结束":{
+		"prefix":"SL:OnGuideEnd",
+		"description":"引导结束",
+		"body":"SL:OnGuideEnd()"
+	},
+	"打开活动界面":{
+		"prefix":"SL:OnOpenActivity",
+		"description":"打开活动界面",
+		"body":"SL:OnOpenActivity()"
+	},
+	"打开客服UI":{
+		"prefix":"SL:OpenSDKKeFu",
+		"description":"打开客服UI",
+		"body":"SL:OpenSDKKeFu(data)"
+	},
+	"注销账号":{
+		"prefix":"SL:DeletaAccount",
+		"description":"注销账号",
+		"body":"SL:DeletaAccount(data)"
+	},
+	"打开ICP地址":{
+		"prefix":"SL:OpenICPURL",
+		"description":"打开ICP地址",
+		"body":"SL:OpenICPURL()"
+	},
+	"撤销隐私协议":{
+		"prefix":"SL:RevokePrivatePolicy",
+		"description":"撤销隐私协议",
+		"body":"SL:RevokePrivatePolicy()"
+	},
+	"检查是否有聊天敏感词":{
+		"prefix":"SL:CheckHaveSensitiveChat",
+		"description":"检查是否有聊天敏感词",
+		"body":"SL:CheckHaveSensitiveChat(str, func)"
+	},
+	"替换输入内容":{
+		"prefix":"SL:ReplaceChatInput",
+		"description":"替换输入内容",
+		"body":"SL:ReplaceChatInput(str)"
+	},
+	"聊天框预输入表情":{
+		"prefix":"SL:AppendChatInput",
+		"description":"聊天框预输入表情",
+		"body":"SL:AppendChatInput(config)"
+	},
+	"私聊目标":{
+		"prefix":"SL:PrivateChatWithTarget",
+		"description":"私聊目标",
+		"body":"SL:PrivateChatWithTarget(data)"
+	},
+	"删除聊天记录":{
+		"prefix":"SL:PrivateChatDelete",
+		"description":"删除聊天记录",
+		"body":"SL:PrivateChatDelete(uid)"
+	},
+	"解析聊天消息":{
+		"prefix":"SL:ChatParser_Parse",
+		"description":"解析聊天消息",
+		"body":"SL:ChatParser_Parse(msg)"
+	},
+	"打开麦克风":{
+		"prefix":"SL:StartMicrophone",
+		"description":"打开麦克风",
+		"body":"SL:StartMicrophone(maxSec, func)"
+	},
+	"关闭麦克风":{
+		"prefix":"SL:EndMicrophone",
+		"description":"关闭麦克风",
+		"body":"SL:EndMicrophone()"
+	},
+	"根据音频信息播放音频":{
+		"prefix":"SL:PlayByVoiceFile",
+		"description":"根据音频信息播放音频",
+		"body":"SL:PlayByVoiceFile(VoiceInfo, successback, finishCB)"
+	},
+	"停止播放音频":{
+		"prefix":"SL:StopPlayVoice",
+		"description":"停止播放音频",
+		"body":"SL:StopPlayVoice()"
+	},
+	"发送聊天框固定信息":{
+		"prefix":"SL:ShowChatTopTip",
+		"description":"发送聊天框固定信息",
+		"body":"SL:ShowChatTopTip(msg, fColor, bColor, time, sendName, sendId)"
+	},
+	"发送屏幕滚动信息":{
+		"prefix":"SL:ShowScreenRollTip",
+		"description":"发送屏幕滚动信息",
+		"body":"SL:ShowScreenRollTip(msg, fColor, bColor, y, count, Ext, fSize)"
+	},
+	"发送屏幕中间大字体信息":{
+		"prefix":"SL:ShowScreenCenterTip",
+		"description":"发送屏幕中间大字体信息",
+		"body":"SL:ShowScreenCenterTip(msg, fColor, bColor, y, count, time)"
+	},
+	"屏幕任意坐标发送公告信息":{
+		"prefix":"SL:ShowAnyPosTip",
+		"description":"屏幕任意坐标发送公告信息",
+		"body":"SL:ShowAnyPosTip(msg, x, y, fColor, bColor)"
+	},
+	"主屏幕弹出公告":{
+		"prefix":"SL:ShowScreenPopTip",
+		"description":"主屏幕弹出公告",
+		"body":"SL:ShowScreenPopTip(msg, x, y, fColor, bColor, time, label)"
+	},
+	"显示倒计时提示":{
+		"prefix":"SL:ShowCountDownTip",
+		"description":"显示倒计时提示",
+		"body":"SL:ShowCountDownTip(msg, fColor, bColor, time, label, x, del)"
+	},
+	"文本提示":{
+		"prefix":"SL:ShowSystemTips",
+		"description":"文本提示",
+		"body":"SL:ShowSystemTips(str)"
+	},
+	"发送到系统聊天框":{
+		"prefix":"SL:ShowSystemChat",
+		"description":"发送到系统聊天框",
+		"body":"SL:ShowSystemChat(str, FColor, BColor)"
+	},
+	"发送GM命令到聊天":{
+		"prefix":"SL:RequestSendChatGMMsg",
+		"description":"发送GM命令到聊天",
+		"body":"SL:RequestSendChatGMMsg(msg)"
+	},
+	"发送聊天":{
+		"prefix":"SL:RequestSendChatMsg",
+		"description":"发送聊天",
+		"body":"SL:RequestSendChatMsg(msg, channel)"
+	},
+	"发送坐标到聊天":{
+		"prefix":"SL:RequestSendChatPosMsg",
+		"description":"发送坐标到聊天",
+		"body":"SL:RequestSendChatPosMsg(setChannel, targetUserID, targetData)"
+	},
+	"发送装备到聊天":{
+		"prefix":"SL:RequestSendChatEquipMsg",
+		"description":"发送装备到聊天",
+		"body":"SL:RequestSendChatEquipMsg(item, setChannel, targetID)"
+	},
+	"发送私聊消息":{
+		"prefix":"SL:RequestSendChatPriavteMsg",
+		"description":"发送私聊消息",
+		"body":"SL:RequestSendChatPriavteMsg(msg, targetID, targetData)"
+	},
+	"发送语音":{
+		"prefix":"SL:RequestSendChatVoiceMsg",
+		"description":"发送语音",
+		"body":"SL:RequestSendChatVoiceMsg(setChannel)"
+	},
+	"发送自定义扩展聊天消息":{
+		"prefix":"SL:RequestSendChatExtMsg",
+		"description":"发送自定义扩展聊天消息",
+		"body":"SL:RequestSendChatExtMsg(msg, channel, param, callBack)"
+	},
+	"手机震动":{
+		"prefix":"SL:DeviceVibrate",
+		"description":"手机震动",
+		"body":"SL:DeviceVibrate()"
+	},
+	"获取安全区域":{
+		"prefix":"SL:GetSafeArea",
+		"description":"获取安全区域",
+		"body":"SL:GetSafeArea()"
+	},
+	"切换屏幕分辨率,仅Windows平台生效":{
+		"prefix":"SL:SetResolution",
+		"description":"切换屏幕分辨率,仅Windows平台生效",
+		"body":"SL:SetResolution(width, hight, fullScreen)"
+	},
+	"拉起充值面板":{
+		"prefix":"SL:RequestPay",
+		"description":"拉起充值面板",
+		"body":"SL:RequestPay(channel, currencyID, price, productIndex, exchange)"
+	},
+	"兑换激活码":{
+		"prefix":"SL:RequestCDK",
+		"description":"兑换激活码",
+		"body":"SL:RequestCDK(cdk)"
+	},
+	"输出":{
+		"prefix":"SL:Print",
+		"description":"输出",
+		"body":"SL:Print()"
+	},
+	"输出Ex":{
+		"prefix":"SL:PrintEx",
+		"description":"输出Ex",
+		"body":"SL:PrintEx()"
+	},
+	"输出错误":{
+		"prefix":"SL:PrintError",
+		"description":"输出错误",
+		"body":"SL:PrintError()"
+	},
+	"输出表类型数据":{
+		"prefix":"SL:print_t",
+		"description":"输出表类型数据",
+		"body":"SL:print_t(root)"
+	},
+	"递归输出":{
+		"prefix":"SL:dump",
+		"description":"递归输出",
+		"body":"SL:dump(value, desciption, nesting)"
+	},
+	"输出调用栈回溯":{
+		"prefix":"SL:PrintTraceback",
+		"description":"输出调用栈回溯",
+		"body":"SL:PrintTraceback()"
+	},
+	"导入模块":{
+		"prefix":"SL:Require",
+		"description":"导入模块",
+		"body":"SL:Require(file, reload)"
+	},
+	"导入文件":{
+		"prefix":"SL:RequireFile",
+		"description":"导入文件",
+		"body":"SL:RequireFile(file, reload)"
+	},
+	"判断文件是否存在":{
+		"prefix":"SL:IsFileExist",
+		"description":"判断文件是否存在",
+		"body":"SL:IsFileExist(path)"
+	},
+	"指定分隔符拆解一个文件":{
+		"prefix":"SL:LoadTxtFileAsync",
+		"description":"指定分隔符拆解一个文件",
+		"body":"SL:LoadTxtFileAsync(path, delimiter, callback)"
+	},
+	"加载文件":{
+		"prefix":"SL:LoadFileRawTextAsync",
+		"description":"加载文件",
+		"body":"SL:LoadFileRawTextAsync(path, loadCB)"
+	},
+	"是否资源包存在":{
+		"prefix":"SL:IsBundleAssetExist",
+		"description":"是否资源包存在",
+		"body":"SL:IsBundleAssetExist(path)"
+	},
+	"json字符串解密":{
+		"prefix":"SL:JsonDecode",
+		"description":"json字符串解密",
+		"body":"SL:JsonDecode(jsonStr)"
+	},
+	"json字符串加密":{
+		"prefix":"SL:JsonEncode",
+		"description":"json字符串加密",
+		"body":"SL:JsonEncode(jsonData)"
+	},
+	"哈希表转成按数组":{
+		"prefix":"SL:HashToSortArray",
+		"description":"哈希表转成按数组",
+		"body":"SL:HashToSortArray(hashTab, sortFunc)"
+	},
+	"深拷贝":{
+		"prefix":"SL:CopyData",
+		"description":"深拷贝",
+		"body":"SL:CopyData(data)"
+	},
+	"字符串分割 (取缓存数据)":{
+		"prefix":"SL:Split",
+		"description":"字符串分割 (取缓存数据)",
+		"body":"SL:Split(input, delimiter)"
+	},
+	"注册游戏事件回调":{
+		"prefix":"SL:RegisterLUAEvent",
+		"description":"注册游戏事件回调",
+		"body":"SL:RegisterLUAEvent(eventID, eventTag, eventCB)"
+	},
+	"注销游戏事件回调":{
+		"prefix":"SL:UnRegisterLUAEvent",
+		"description":"注销游戏事件回调",
+		"body":"SL:UnRegisterLUAEvent(eventID, eventTag)"
+	},
+	"发送lua事件通知":{
+		"prefix":"SL:onLUAEvent",
+		"description":"发送lua事件通知",
+		"body":"SL:onLUAEvent(name, ...)"
+	},
+	"网络请求":{
+		"prefix":"SL:HTTPRequestGet",
+		"description":"网络请求",
+		"body":"SL:HTTPRequestGet(url, callback, header)"
+	},
+	"网络提交":{
+		"prefix":"SL:HTTPRequestPost",
+		"description":"网络提交",
+		"body":"SL:HTTPRequestPost(url, callback, data, header)"
+	},
+	"向后端发消息":{
+		"prefix":"SL:SendNetMsg",
+		"description":"向后端发消息",
+		"body":"SL:SendNetMsg(msgID, p1, p2, p3, sendData)"
+	},
+	"向后端发送消息(额外参数)":{
+		"prefix":"SL:SendMsgPack",
+		"description":"向后端发送消息(额外参数)",
+		"body":"SL:SendMsgPack(msgID, p1, p2, p3, ...)"
+	},
+	"注册网络消息监听":{
+		"prefix":"SL:RegisterNetMsg",
+		"description":"注册网络消息监听",
+		"body":"SL:RegisterNetMsg(msgID, netCB, msgType)"
+	},
+	"解除网络消息监听":{
+		"prefix":"SL:UnRegisterNetMsg",
+		"description":"解除网络消息监听",
+		"body":"SL:UnRegisterNetMsg(msgID, msgType)"
+	},
+	"16进制颜色转RGB":{
+		"prefix":"SL:ConvertHexStrToColor",
+		"description":"16进制颜色转RGB",
+		"body":"SL:ConvertHexStrToColor(hexString)"
+	},
+	"RGB颜色转16进制":{
+		"prefix":"SL:ConvertColorToHexStr",
+		"description":"RGB颜色转16进制",
+		"body":"SL:ConvertColorToHexStr(r, g, b)"
+	},
+	"16进制颜色转RGB (ConvertColorFromHexString)":{
+		"prefix":"SL:ConvertColorFromHexString",
+		"description":"16进制颜色转RGB",
+		"body":"SL:ConvertColorFromHexString(hexString)"
+	},
+	"ID获取颜色":{
+		"prefix":"SL:GetColorByStyleId",
+		"description":"ID获取颜色",
+		"body":"SL:GetColorByStyleId(color)"
+	},
+	"开启一个定时器":{
+		"prefix":"SL:Schedule",
+		"description":"开启一个定时器",
+		"body":"SL:Schedule(callback, interval)"
+	},
+	"开启一个单次定时器":{
+		"prefix":"SL:ScheduleOnce",
+		"description":"开启一个单次定时器",
+		"body":"SL:ScheduleOnce(callback, time)"
+	},
+	"停止一个定时器":{
+		"prefix":"SL:UnSchedule",
+		"description":"停止一个定时器",
+		"body":"SL:UnSchedule(scheduleID)"
+	},
+	"重置定时器计时":{
+		"prefix":"SL:ScheduleReset",
+		"description":"重置定时器计时",
+		"body":"SL:ScheduleReset(scheduleID)"
+	},
+	"设置定时器标记":{
+		"prefix":"SL:SetScheduleTag",
+		"description":"设置定时器标记",
+		"body":"SL:SetScheduleTag(scheduleID, tag)"
+	},
+	"开启一个定时器, 绑定node一直循环":{
+		"prefix":"SL:schedule",
+		"description":"开启一个定时器, 绑定node一直循环",
+		"body":"SL:schedule(node, callback, delay)"
+	},
+	"开启一个定时器, 绑定node循环次数自定义":{
+		"prefix":"SL:scheduleEx",
+		"description":"开启一个定时器, 绑定node循环次数自定义",
+		"body":"SL:scheduleEx(node, callback, delay, times)"
+	},
+	"开启一个单次定时器, 绑定node循环一次":{
+		"prefix":"SL:scheduleOnce",
+		"description":"开启一个单次定时器, 绑定node循环一次",
+		"body":"SL:scheduleOnce(node, callback, delay, tag)"
+	},
+	"开启一个LateUpdate定时器":{
+		"prefix":"SL:ScheduleLateUpdate",
+		"description":"开启一个LateUpdate定时器",
+		"body":"SL:ScheduleLateUpdate(callback, interval)"
+	},
+	"停止一个LateUpdate定时器":{
+		"prefix":"SL:UnScheduleLateUpdate",
+		"description":"停止一个LateUpdate定时器",
+		"body":"SL:UnScheduleLateUpdate(scheduleID)"
+	},
+	"数字转换成万、亿单位":{
+		"prefix":"SL:GetSimpleNumber",
+		"description":"数字转换成万、亿单位",
+		"body":"SL:GetSimpleNumber(n, places)"
+	},
+	"数字转化为千分位字符串":{
+		"prefix":"SL:GetThousandSepString",
+		"description":"数字转化为千分位字符串",
+		"body":"SL:GetThousandSepString(num)"
+	},
+	"获取字符串的byte长度":{
+		"prefix":"SL:GetUTF8ByteLen",
+		"description":"获取字符串的byte长度",
+		"body":"SL:GetUTF8ByteLen(str)"
+	},
+	"时间格式化成字符串显示":{
+		"prefix":"SL:TimeFormatToStr",
+		"description":"时间格式化成字符串显示",
+		"body":"SL:TimeFormatToStr(time)"
+	},
+	"换算时间戳":{
+		"prefix":"SL:SecondToDHMS",
+		"description":"换算时间戳",
+		"body":"SL:SecondToDHMS(sec)"
+	},
+	"换算时间戳扩展":{
+		"prefix":"SL:SecondToHMS",
+		"description":"换算时间戳扩展",
+		"body":"SL:SecondToHMS(sec, isToStr, isSimple)"
+	},
+	"十六进制转十进制":{
+		"prefix":"SL:HexToInt",
+		"description":"十六进制转十进制",
+		"body":"SL:HexToInt(hexStr)"
+	},
+	"获取16高位":{
+		"prefix":"SL:GetH16Bit",
+		"description":"获取16高位",
+		"body":"SL:GetH16Bit(value)"
+	},
+	"获取16低位":{
+		"prefix":"SL:GetL16Bit",
+		"description":"获取16低位",
+		"body":"SL:GetL16Bit(value)"
+	},
+	"字符串转MD5":{
+		"prefix":"SL:GetStrMD5",
+		"description":"字符串转MD5",
+		"body":"SL:GetStrMD5(str)"
+	},
+	"table转成config配置表":{
+		"prefix":"SL:SaveTableToConfig",
+		"description":"table转成config配置表",
+		"body":"SL:SaveTableToConfig(tab, name, dirPath, sortFunc, quotKey)"
+	},
+	"获取元变量":{
+		"prefix":"SL:GetMetaValue",
+		"description":"获取元变量",
+		"body":"SL:GetMetaValue(key)"
+	},
+	"获取元变量(简)":{
+		"prefix":"SL:GetValue",
+		"description":"获取元变量(简)",
+		"body":"SL:GetValue(key)"
+	},
+	"设置元变量":{
+		"prefix":"SL:SetMetaValue",
+		"description":"设置元变量",
+		"body":"SL:SetMetaValue(key, ...)"
+	},
+	"设置元变量(简)":{
+		"prefix":"SL:SetValue",
+		"description":"设置元变量(简)",
+		"body":"SL:SetValue(key, ...)"
+	},
+	"输出所有元变量ID":{
+		"prefix":"SL:PrintMetaKey",
+		"description":"输出所有元变量ID",
+		"body":"SL:PrintMetaKey()"
+	},
+	"输出无参Get表元变量":{
+		"prefix":"SL:PrintAllMetaValue",
+		"description":"输出无参Get表元变量",
+		"body":"SL:PrintAllMetaValue()"
+	},
+	"跳转到某个超链":{
+		"prefix":"SL:JumpTo",
+		"description":"跳转到某个超链",
+		"body":"SL:JumpTo(id, param)"
+	},
+	"提交行为":{
+		"prefix":"SL:SubmitAct",
+		"description":"提交行为",
+		"body":"SL:SubmitAct(data)"
+	},
+	"退出到选角界面":{
+		"prefix":"SL:RequestLeaveWorld",
+		"description":"退出到选角界面",
+		"body":"SL:RequestLeaveWorld()"
+	},
+	"小退":{
+		"prefix":"SL:ForceLeaveWorld",
+		"description":"小退",
+		"body":"SL:ForceLeaveWorld()"
+	},
+	"大退":{
+		"prefix":"SL:RestartGame",
+		"description":"大退",
+		"body":"SL:RestartGame()"
+	},
+	"txt脚本挂载":{
+		"prefix":"SL:ComponentAttach",
+		"description":"txt脚本挂载",
+		"body":"SL:ComponentAttach(index, root)"
+	},
+	"txt脚本卸载":{
+		"prefix":"SL:ComponentDetach",
+		"description":"txt脚本卸载",
+		"body":"SL:ComponentDetach(index)"
+	},
+	"存储字符到本地":{
+		"prefix":"SL:SetLocalString",
+		"description":"存储字符到本地",
+		"body":"SL:SetLocalString(key, value)"
+	},
+	"从本地读取字符":{
+		"prefix":"SL:GetLocalString",
+		"description":"从本地读取字符",
+		"body":"SL:GetLocalString(key)"
+	},
+	"清理本地所有数据":{
+		"prefix":"SL:CleanupLocalString",
+		"description":"清理本地所有数据",
+		"body":"SL:CleanupLocalString()"
+	},
+	"获取所有本地数据":{
+		"prefix":"SL:GetAllLocalString",
+		"description":"获取所有本地数据",
+		"body":"SL:GetAllLocalString()"
+	},
+	"添加键盘监听":{
+		"prefix":"SL:AddKeyboardEvent",
+		"description":"添加键盘监听",
+		"body":"SL:AddKeyboardEvent(codeKeys, keyTag, pressedCB, releaseCB)"
+	},
+	"移除键盘监听":{
+		"prefix":"SL:RemoveKeyboardEvent",
+		"description":"移除键盘监听",
+		"body":"SL:RemoveKeyboardEvent(codeKeys, keyTag)"
+	},
+	"获取快捷键数据":{
+		"prefix":"SL:GetKeyboardData",
+		"description":"获取快捷键数据",
+		"body":"SL:GetKeyboardData()"
+	},
+	"修改快捷键":{
+		"prefix":"SL:ChangeKeyboardSetting",
+		"description":"修改快捷键",
+		"body":"SL:ChangeKeyboardSetting(id, keycode)"
+	},
+	"保存快捷键设置":{
+		"prefix":"SL:SaveUserKeyboardSetting",
+		"description":"保存快捷键设置",
+		"body":"SL:SaveUserKeyboardSetting()"
+	},
+	"重置快捷键设置":{
+		"prefix":"SL:ResetKeyboardSetting",
+		"description":"重置快捷键设置",
+		"body":"SL:ResetKeyboardSetting()"
+	},
+	"键盘释放技能":{
+		"prefix":"SL:ToLaunchSkillByKeyboard",
+		"description":"键盘释放技能",
+		"body":"SL:ToLaunchSkillByKeyboard(key)"
+	},
+	"加载音效资源":{
+		"prefix":"SL:LoadAduioClipByFileAsync",
+		"description":"加载音效资源",
+		"body":"SL:LoadAduioClipByFileAsync(path)"
+	},
+	"请求好友列表":{
+		"prefix":"SL:RequestFriendList",
+		"description":"请求好友列表",
+		"body":"SL:RequestFriendList()"
+	},
+	"搜索好友":{
+		"prefix":"SL:RequestSearchFriend",
+		"description":"搜索好友",
+		"body":"SL:RequestSearchFriend(uid)"
+	},
+	"添加好友":{
+		"prefix":"SL:RequestAddFriend",
+		"description":"添加好友",
+		"body":"SL:RequestAddFriend(uid)"
+	},
+	"删除好友":{
+		"prefix":"SL:RequestDelFriend",
+		"description":"删除好友",
+		"body":"SL:RequestDelFriend(uid)"
+	},
+	"好友加到黑名单":{
+		"prefix":"SL:RequestAddBlacklist",
+		"description":"好友加到黑名单",
+		"body":"SL:RequestAddBlacklist(uid)"
+	},
+	"移出黑名单":{
+		"prefix":"SL:RequestOutBlacklist",
+		"description":"移出黑名单",
+		"body":"SL:RequestOutBlacklist(uid)"
+	},
+	"同意好友申请":{
+		"prefix":"SL:RequestAgreeFriendApply",
+		"description":"同意好友申请",
+		"body":"SL:RequestAgreeFriendApply(uid)"
+	},
+	"拒绝好友申请":{
+		"prefix":"SL:RequestRefuseFriendApply",
+		"description":"拒绝好友申请",
+		"body":"SL:RequestRefuseFriendApply(uid)"
+	},
+	"同意全部好友申请":{
+		"prefix":"SL:RequestAgreeAllFriendApply",
+		"description":"同意全部好友申请",
+		"body":"SL:RequestAgreeAllFriendApply()"
+	},
+	"拒绝全部好友申请":{
+		"prefix":"SL:RequestDisAgreeAllFriendApply",
+		"description":"拒绝全部好友申请",
+		"body":"SL:RequestDisAgreeAllFriendApply()"
+	},
+	"删除好友申请数据":{
+		"prefix":"SL:RequestDelFriendApplyData",
+		"description":"删除好友申请数据",
+		"body":"SL:RequestDelFriendApplyData(uid)"
+	},
+	"清空好友申请列表":{
+		"prefix":"SL:RequestClearFriendApplyList",
+		"description":"清空好友申请列表",
+		"body":"SL:RequestClearFriendApplyList()"
+	},
+	"请求黑名单列表":{
+		"prefix":"SL:RequestBlackList",
+		"description":"请求黑名单列表",
+		"body":"SL:RequestBlackList()"
+	},
+	"请求随机玩家":{
+		"prefix":"SL:RequestRandomFriend",
+		"description":"请求随机玩家",
+		"body":"SL:RequestRandomFriend()"
+	},
+	"请求申请列表":{
+		"prefix":"SL:RequestFriendApplyList",
+		"description":"请求申请列表",
+		"body":"SL:RequestFriendApplyList()"
+	},
+	"请求申请列表 (RequestEnemyList)":{
+		"prefix":"SL:RequestEnemyList",
+		"description":"请求申请列表",
+		"body":"SL:RequestEnemyList()"
+	},
+	"请求最近私聊玩家列表":{
+		"prefix":"SL:RequestRecentList",
+		"description":"请求最近私聊玩家列表",
+		"body":"SL:RequestRecentList(strUID)"
+	},
+	"请求关系列表":{
+		"prefix":"SL:RequestRelationInfo",
+		"description":"请求关系列表",
+		"body":"SL:RequestRelationInfo(shipID)"
+	},
+	"请求申请列表 (RequestRelationApplyInfo)":{
+		"prefix":"SL:RequestRelationApplyInfo",
+		"description":"请求申请列表",
+		"body":"SL:RequestRelationApplyInfo(shipID)"
+	},
+	"请求建立关系":{
+		"prefix":"SL:RequestBuildRelation",
+		"description":"请求建立关系",
+		"body":"SL:RequestBuildRelation(targetID, shipID)"
+	},
+	"请求解除关系":{
+		"prefix":"SL:RequestDeleteRelation",
+		"description":"请求解除关系",
+		"body":"SL:RequestDeleteRelation(targetID, shipID)"
+	},
+	"请求同意申请":{
+		"prefix":"SL:RequestAgreeRelation",
+		"description":"请求同意申请",
+		"body":"SL:RequestAgreeRelation(targetID, shipID)"
+	},
+	"请求拒绝申请":{
+		"prefix":"SL:RequestDisagreeRelation",
+		"description":"请求拒绝申请",
+		"body":"SL:RequestDisagreeRelation(targetID, iType)"
+	},
+	"创建角色":{
+		"prefix":"SL:RequestCreateRole",
+		"description":"创建角色",
+		"body":"SL:RequestCreateRole(name, job, sex)"
+	},
+	"请求进入游戏":{
+		"prefix":"SL:RequestEnterGame",
+		"description":"请求进入游戏",
+		"body":"SL:RequestEnterGame()"
+	},
+	"请求随机名字":{
+		"prefix":"SL:RequestRandomRoleName",
+		"description":"请求随机名字",
+		"body":"SL:RequestRandomRoleName(job, sex)"
+	},
+	"请求删除角色":{
+		"prefix":"SL:RequestDeleteRole",
+		"description":"请求删除角色",
+		"body":"SL:RequestDeleteRole(uid)"
+	},
+	"请求恢复角色":{
+		"prefix":"SL:RequestRestoreRole",
+		"description":"请求恢复角色",
+		"body":"SL:RequestRestoreRole(role)"
+	},
+	"请求恢复角色列表":{
+		"prefix":"SL:RequestRestoreRoleInfo",
+		"description":"请求恢复角色列表",
+		"body":"SL:RequestRestoreRoleInfo()"
+	},
+	"检测动作是否为移动":{
+		"prefix":"SL:CheckIsMoveAction",
+		"description":"检测动作是否为移动",
+		"body":"SL:CheckIsMoveAction(act)"
+	},
+	"改变选择目标":{
+		"prefix":"SL:ChangeSelectTarget",
+		"description":"改变选择目标",
+		"body":"SL:ChangeSelectTarget()"
+	},
+	"获取所有采集物":{
+		"prefix":"SL:GetAllCollectionListInView",
+		"description":"获取所有采集物",
+		"body":"SL:GetAllCollectionListInView()"
+	},
+	"获取距离内采集物":{
+		"prefix":"SL:GetCollectionInDistance",
+		"description":"获取距离内采集物",
+		"body":"SL:GetCollectionInDistance(distance)"
+	},
+	"计算距离":{
+		"prefix":"SL:CalcDistance",
+		"description":"计算距离",
+		"body":"SL:CalcDistance(sX, sZ, dX, dZ)"
+	},
+	"角度转换（相对东）":{
+		"prefix":"SL:ConvertToEastDir",
+		"description":"角度转换（相对东）",
+		"body":"SL:ConvertToEastDir(dir)"
+	},
+	"计算方向(北)":{
+		"prefix":"SL:CalcNorthDirByPos",
+		"description":"计算方向(北)",
+		"body":"SL:CalcNorthDirByPos(sX, sZ, dX, dZ)"
+	},
+	"根据玩家id判断是否是主玩家":{
+		"prefix":"SL:CheckIsMainPlayerByID",
+		"description":"根据玩家id判断是否是主玩家",
+		"body":"SL:CheckIsMainPlayerByID(actorID)"
+	},
+	"开始射线检测Actor":{
+		"prefix":"SL:BeganRaycastActor",
+		"description":"开始射线检测Actor",
+		"body":"SL:BeganRaycastActor()"
+	},
+	"设置目标是否接受环境阴影":{
+		"prefix":"SL:EnableCharacterShadow",
+		"description":"设置目标是否接受环境阴影",
+		"body":"SL:EnableCharacterShadow(actorId, enable)"
+	},
+	"清除创角场景模型":{
+		"prefix":"SL:ClearCreateSceneModel",
+		"description":"清除创角场景模型",
+		"body":"SL:ClearCreateSceneModel(entity)"
+	},
+	"清理创角场景的角色技能特效":{
+		"prefix":"SL:ClearCreateSceneModelEffect",
+		"description":"清理创角场景的角色技能特效",
+		"body":"SL:ClearCreateSceneModelEffect()"
+	},
+	"创建创角场景模型":{
+		"prefix":"SL:CreateSceneModel",
+		"description":"创建创角场景模型",
+		"body":"SL:CreateSceneModel(data, callback)"
+	},
+	"创建玩家模型":{
+		"prefix":"SL:CreatePlayerModel",
+		"description":"创建玩家模型",
+		"body":"SL:CreatePlayerModel(parent, data, callback)"
+	},
+	"设置玩家模型":{
+		"prefix":"SL:SetPlayerModel",
+		"description":"设置玩家模型",
+		"body":"SL:SetPlayerModel(entity, data, callback)"
+	},
+	"设置通用模型":{
+		"prefix":"SL:SetCommonPlayerModel",
+		"description":"设置通用模型",
+		"body":"SL:SetCommonPlayerModel(entity, data, callback)"
+	},
+	"获取创角场景模型的旋转角度":{
+		"prefix":"SL:GetCreateSceneModelRotation",
+		"description":"获取创角场景模型的旋转角度",
+		"body":"SL:GetCreateSceneModelRotation(entity)"
+	},
+	"设置创角场景模型的旋转方向":{
+		"prefix":"SL:SetCreateSceneModelRotation",
+		"description":"设置创角场景模型的旋转方向",
+		"body":"SL:SetCreateSceneModelRotation(entity, y)"
+	},
+	"设置创角场景模型动画":{
+		"prefix":"SL:CreateSceneModelDoAnim",
+		"description":"设置创角场景模型动画",
+		"body":"SL:CreateSceneModelDoAnim(entity, animName, fadeLength)"
+	},
+	"播放角色的入场动画（选角界面）":{
+		"prefix":"SL:CreateSceneModePlayInAnim",
+		"description":"播放角色的入场动画（选角界面）",
+		"body":"SL:CreateSceneModePlayInAnim(entity, index, fadeLength)"
+	},
+	"播放角色离场动画（选角界面）":{
+		"prefix":"SL:CreateSceneModePlayOutAnim",
+		"description":"播放角色离场动画（选角界面）",
+		"body":"SL:CreateSceneModePlayOutAnim(entity, index, fadeLength)"
+	},
+	"播放角色离场待机动画（选角界面）":{
+		"prefix":"SL:CreateSceneModePlayOutIdleAnim",
+		"description":"播放角色离场待机动画（选角界面）",
+		"body":"SL:CreateSceneModePlayOutIdleAnim(entity, index, fadeLength)"
+	},
+	"播放角色入场待机动画（选角界面）":{
+		"prefix":"SL:CreateSceneModePlayInIdleAnim",
+		"description":"播放角色入场待机动画（选角界面）",
+		"body":"SL:CreateSceneModePlayInIdleAnim(entity, index, fadeLength)"
+	},
+	"设置创角场景模型变换信息":{
+		"prefix":"SL:SetCreateSceneModelTransform",
+		"description":"设置创角场景模型变换信息",
+		"body":"SL:SetCreateSceneModelTransform(entity)"
+	},
+	"创建拾取物特效":{
+		"prefix":"SL:CreatePickItemFxUI",
+		"description":"创建拾取物特效",
+		"body":"SL:CreatePickItemFxUI()"
+	},
+	"回收拾取物特效":{
+		"prefix":"SL:RecyclePickItemFxUI",
+		"description":"回收拾取物特效",
+		"body":"SL:RecyclePickItemFxUI(fxObj)"
+	},
+	"拾取特效数据":{
+		"prefix":"SL:GetPickFxData",
+		"description":"拾取特效数据",
+		"body":"SL:GetPickFxData()"
+	},
+	"获取拾取物特效持续时间":{
+		"prefix":"SL:GetPickItemFxDuration",
+		"description":"获取拾取物特效持续时间",
+		"body":"SL:GetPickItemFxDuration()"
+	},
+	"找到距离内最近的传送点":{
+		"prefix":"SL:FindNearestLinkPoint",
+		"description":"找到距离内最近的传送点",
+		"body":"SL:FindNearestLinkPoint()"
+	},
+	"鼠标点击移动":{
+		"prefix":"SL:CheckMouseMove",
+		"description":"鼠标点击移动",
+		"body":"SL:CheckMouseMove()"
+	},
+	"是否是空闲的动作":{
+		"prefix":"SL:ActionIsIdle",
+		"description":"是否是空闲的动作",
+		"body":"SL:ActionIsIdle(action)"
+	},
+	"初始化微信小游戏的appid和secret":{
+		"prefix":"SL:WX_InitLogin",
+		"description":"初始化微信小游戏的appid和secret",
+		"body":"SL:WX_InitLogin(appId, appSecret)"
+	},
+	"调用接口获取登录凭证（code）":{
+		"prefix":"SL:WX_Login",
+		"description":"调用接口获取登录凭证（code）",
+		"body":"SL:WX_Login(successCallback, failCallback, completeCallback)"
+	},
+	"检查登录态是否过期":{
+		"prefix":"SL:WX_CheckSession",
+		"description":"检查登录态是否过期",
+		"body":"SL:WX_CheckSession(successCallback, failCallback, completeCallback)"
+	},
+	"模拟隐私接口调用，并触发隐私弹窗逻辑":{
+		"prefix":"SL:WX_RequirePrivacyAuthorize",
+		"description":"模拟隐私接口调用，并触发隐私弹窗逻辑",
+		"body":"SL:WX_RequirePrivacyAuthorize(successCallback, failCallback, completeCallback)"
+	},
+	"获取游戏圈数据":{
+		"prefix":"SL:WX_GetGameClubData",
+		"description":"获取游戏圈数据",
+		"body":"SL:WX_GetGameClubData(successCallback, failCallback, completeCallback, topicId)"
+	},
+	"解码游戏俱乐部数据":{
+		"prefix":"SL:WX_DecodeGameClubData",
+		"description":"解码游戏俱乐部数据",
+		"body":"SL:WX_DecodeGameClubData(jsonObj, typeId)"
+	},
+	"创建广告组件":{
+		"prefix":"SL:WX_CreateBannerAd",
+		"description":"创建广告组件",
+		"body":"SL:WX_CreateBannerAd(adUnitId, top, width, left, height, adIntervals)"
+	},
+	"创建固定下方居中广告":{
+		"prefix":"SL:WX_CreateFixedBottomMiddleBannerAd",
+		"description":"创建固定下方居中广告",
+		"body":"SL:WX_CreateFixedBottomMiddleBannerAd(adUnitId, height, adIntervals)"
+	},
+	"创建激励视频广告":{
+		"prefix":"SL:WX_CreateRewardedVideoAd",
+		"description":"创建激励视频广告",
+		"body":"SL:WX_CreateRewardedVideoAd(adUnitId, succeedCB, closeCB, bShowAD)"
+	},
+	"显示激励视频广告":{
+		"prefix":"SL:WX_ShowRewardedVideoAd",
+		"description":"显示激励视频广告",
+		"body":"SL:WX_ShowRewardedVideoAd(ad)"
+	},
+	"创建插排广告组件":{
+		"prefix":"SL:WX_CreateInterstitialAd",
+		"description":"创建插排广告组件",
+		"body":"SL:WX_CreateInterstitialAd(adUnitId)"
+	},
+	"创建原生模板广告组件":{
+		"prefix":"SL:WX_CreateCustomAd",
+		"description":"创建原生模板广告组件",
+		"body":"SL:WX_CreateCustomAd(adUnitId, top, width, left, adIntervals)"
+	},
+	"打开客服":{
+		"prefix":"SL:WX_OpenCustomerServiceChat",
+		"description":"打开客服",
+		"body":"SL:WX_OpenCustomerServiceChat(url, corpId, succeedCallback, failCallback, completeCallback, bShowMessageCard, sendMessageTitle, sendMessagePath, sendMessageImg)"
+	},
+	"显示分享菜单":{
+		"prefix":"SL:WX_ShowShareMenu",
+		"description":"显示分享菜单",
+		"body":"SL:WX_ShowShareMenu(succeedCallback, failCallback, completeCallback)"
+	},
+	"主动拉起转发，进入选择通讯录界面":{
+		"prefix":"SL:WX_InviteNewFriend",
+		"description":"主动拉起转发，进入选择通讯录界面",
+		"body":"SL:WX_InviteNewFriend(shareSucceedCB, title)"
+	},
+	"调起客户端小游戏订阅消息界面":{
+		"prefix":"SL:WX_RequestSubscribeMessage",
+		"description":"调起客户端小游戏订阅消息界面",
+		"body":"SL:WX_RequestSubscribeMessage(succeedCB, failCB)"
+	},
+	"聚合分享":{
+		"prefix":"SL:JuHeWXShare",
+		"description":"聚合分享",
+		"body":"SL:JuHeWXShare(path, type)"
+	},
+	"微信分享":{
+		"prefix":"SL:WXShare",
+		"description":"微信分享",
+		"body":"SL:WXShare(title, imageUrl, imageUrlId, path, query, toCurrentGroup)"
+	},
+	"请求创建队伍":{
+		"prefix":"SL:RequestCreateTeam",
+		"description":"请求创建队伍",
+		"body":"SL:RequestCreateTeam(pickType, isAutoJoin, teamName)"
+	},
+	"邀请玩家入队":{
+		"prefix":"SL:RequestInviteJoinTeam",
+		"description":"邀请玩家入队",
+		"body":"SL:RequestInviteJoinTeam(uid)"
+	},
+	"拒绝组队邀请":{
+		"prefix":"SL:RequestRefuseTeamInvite",
+		"description":"拒绝组队邀请",
+		"body":"SL:RequestRefuseTeamInvite(uid)"
+	},
+	"同意组队邀请":{
+		"prefix":"SL:RequestAgreeTeamInvite",
+		"description":"同意组队邀请",
+		"body":"SL:RequestAgreeTeamInvite(uid)"
+	},
+	"同意申请入队":{
+		"prefix":"SL:RequestApplyAgree",
+		"description":"同意申请入队",
+		"body":"SL:RequestApplyAgree(memberUID)"
+	},
+	"同意全部申请入队":{
+		"prefix":"SL:RequestTeamAllApplyAgree",
+		"description":"同意全部申请入队",
+		"body":"SL:RequestTeamAllApplyAgree()"
+	},
+	"拒绝申请入队":{
+		"prefix":"SL:RequestApplyRefuse",
+		"description":"拒绝申请入队",
+		"body":"SL:RequestApplyRefuse(memberUID)"
+	},
+	"拒绝全部申请入队":{
+		"prefix":"SL:RequestTeamAllApplyRefuse",
+		"description":"拒绝全部申请入队",
+		"body":"SL:RequestTeamAllApplyRefuse()"
+	},
+	"请求入队申请列表":{
+		"prefix":"SL:RequestApplyData",
+		"description":"请求入队申请列表",
+		"body":"SL:RequestApplyData()"
+	},
+	"请求附近队伍":{
+		"prefix":"SL:RequestNearTeam",
+		"description":"请求附近队伍",
+		"body":"SL:RequestNearTeam()"
+	},
+	"请求随机队伍":{
+		"prefix":"SL:RequestRandomTeam",
+		"description":"请求随机队伍",
+		"body":"SL:RequestRandomTeam()"
+	},
+	"请求加入队伍":{
+		"prefix":"SL:RequestApplyJoinTeam",
+		"description":"请求加入队伍",
+		"body":"SL:RequestApplyJoinTeam(uid)"
+	},
+	"召集队友":{
+		"prefix":"SL:RequestCallTeamMember",
+		"description":"召集队友",
+		"body":"SL:RequestCallTeamMember()"
+	},
+	"离开队伍":{
+		"prefix":"SL:RequestLeaveTeam",
+		"description":"离开队伍",
+		"body":"SL:RequestLeaveTeam()"
+	},
+	"踢出队伍":{
+		"prefix":"SL:RequestSubTeamMember",
+		"description":"踢出队伍",
+		"body":"SL:RequestSubTeamMember(uid)"
+	},
+	"移交队长":{
+		"prefix":"SL:RequestTransferTeamLeader",
+		"description":"移交队长",
+		"body":"SL:RequestTransferTeamLeader(uid)"
+	},
+	"请求成员详细数据":{
+		"prefix":"SL:RequestTeamMemberData",
+		"description":"请求成员详细数据",
+		"body":"SL:RequestTeamMemberData()"
+	},
+	"请求保存队伍设置":{
+		"prefix":"SL:RequestSaveTeamSetting",
+		"description":"请求保存队伍设置",
+		"body":"SL:RequestSaveTeamSetting(data, saveCB)"
+	},
+	"请求世界行会信息":{
+		"prefix":"SL:RequestGuildInfo",
+		"description":"请求世界行会信息",
+		"body":"SL:RequestGuildInfo()"
+	},
+	"请求行会成员列表":{
+		"prefix":"SL:RequestGuildMemberList",
+		"description":"请求行会成员列表",
+		"body":"SL:RequestGuildMemberList()"
+	},
+	"请求世界行会列表":{
+		"prefix":"SL:RequestGuildList",
+		"description":"请求世界行会列表",
+		"body":"SL:RequestGuildList(type, isAll)"
+	},
+	"请求世界行会的公告":{
+		"prefix":"SL:RequestGuildNotice",
+		"description":"请求世界行会的公告",
+		"body":"SL:RequestGuildNotice(guildID)"
+	},
+	"邀请玩家入会":{
+		"prefix":"SL:RequestGuildInviteMember",
+		"description":"邀请玩家入会",
+		"body":"SL:RequestGuildInviteMember(uid)"
+	},
+	"踢出行会":{
+		"prefix":"SL:RequestGuildRemoveMember",
+		"description":"踢出行会",
+		"body":"SL:RequestGuildRemoveMember(uid)"
+	},
+	"同意申请入会":{
+		"prefix":"SL:RequestGuildApproveUserApply",
+		"description":"同意申请入会",
+		"body":"SL:RequestGuildApproveUserApply(uid)"
+	},
+	"批量同意申请":{
+		"prefix":"SL:RequestGuildApproveUserApplys",
+		"description":"批量同意申请",
+		"body":"SL:RequestGuildApproveUserApplys(uidArray)"
+	},
+	"拒绝申请入会":{
+		"prefix":"SL:RequestGuildRejectUserApply",
+		"description":"拒绝申请入会",
+		"body":"SL:RequestGuildRejectUserApply(uid)"
+	},
+	"批量拒绝申请":{
+		"prefix":"SL:RequestGuildRejectUserApplys",
+		"description":"批量拒绝申请",
+		"body":"SL:RequestGuildRejectUserApplys(uidArray)"
+	},
+	"勾选自动审批":{
+		"prefix":"SL:RequestGuildApproveAutoApply",
+		"description":"勾选自动审批",
+		"body":"SL:RequestGuildApproveAutoApply(level)"
+	},
+	"取消勾选自动审批":{
+		"prefix":"SL:RequestGuildRejectAutoApply",
+		"description":"取消勾选自动审批",
+		"body":"SL:RequestGuildRejectAutoApply(level)"
+	},
+	"同意邀请":{
+		"prefix":"SL:RequestGuildApproveUserInvite",
+		"description":"同意邀请",
+		"body":"SL:RequestGuildApproveUserInvite(uid)"
+	},
+	"拒绝邀请":{
+		"prefix":"SL:RequestGuildRejectUserInvite",
+		"description":"拒绝邀请",
+		"body":"SL:RequestGuildRejectUserInvite(uid)"
+	},
+	"设置行会职位":{
+		"prefix":"SL:RequestGuildAppointRank",
+		"description":"设置行会职位",
+		"body":"SL:RequestGuildAppointRank(uid, rank)"
+	},
+	"获取职位权限信息":{
+		"prefix":"SL:RequestPermissionInfo",
+		"description":"获取职位权限信息",
+		"body":"SL:RequestPermissionInfo()"
+	},
+	"请求改变职位权限":{
+		"prefix":"SL:RequestGuildSetPermissionByID",
+		"description":"请求改变职位权限",
+		"body":"SL:RequestGuildSetPermissionByID(rankId, permission)"
+	},
+	"重置某个职位的职位权限(恢复为配表默认值)":{
+		"prefix":"SL:RequestGuildRankPermission",
+		"description":"重置某个职位的职位权限(恢复为配表默认值)",
+		"body":"SL:RequestGuildRankPermission(rankId)"
+	},
+	"设置职位名称":{
+		"prefix":"SL:RequestSetGuildTitle",
+		"description":"设置职位名称",
+		"body":"SL:RequestSetGuildTitle(rankId, title)"
+	},
+	"请求自动加入行会":{
+		"prefix":"SL:RequestGuildAutoJoin",
+		"description":"请求自动加入行会",
+		"body":"SL:RequestGuildAutoJoin()"
+	},
+	"请求加入行会":{
+		"prefix":"SL:RequestGuildApply",
+		"description":"请求加入行会",
+		"body":"SL:RequestGuildApply(guildID, conditionID)"
+	},
+	"请求申请列表 (RequestGuildApplydList)":{
+		"prefix":"SL:RequestGuildApplydList",
+		"description":"请求申请列表",
+		"body":"SL:RequestGuildApplydList()"
+	},
+	"请求创建行会":{
+		"prefix":"SL:RequestGuildCreate",
+		"description":"请求创建行会",
+		"body":"SL:RequestGuildCreate(guildName)"
+	},
+	"请求退出行会":{
+		"prefix":"SL:RequestGuildLeave",
+		"description":"请求退出行会",
+		"body":"SL:RequestGuildLeave()"
+	},
+	"请求解散行会":{
+		"prefix":"SL:RequestGuildDissolve",
+		"description":"请求解散行会",
+		"body":"SL:RequestGuildDissolve()"
+	},
+	"请求修改公告":{
+		"prefix":"SL:RequestGuildEditNotice",
+		"description":"请求修改公告",
+		"body":"SL:RequestGuildEditNotice(notice)"
+	},
+	"设置申请等级限制":{
+		"prefix":"SL:RequestSetGuildLevelLimit",
+		"description":"设置申请等级限制",
+		"body":"SL:RequestSetGuildLevelLimit(level)"
+	},
+	"请求随机行会名":{
+		"prefix":"SL:RequestRandGuildName",
+		"description":"请求随机行会名",
+		"body":"SL:RequestRandGuildName(requestCB)"
+	},
+	"行会捐赠":{
+		"prefix":"SL:RequestDonation",
+		"description":"行会捐赠",
+		"body":"SL:RequestDonation(type)"
+	},
+	"查询行会事件列表":{
+		"prefix":"SL:RequestQueryGuildEventList",
+		"description":"查询行会事件列表",
+		"body":"SL:RequestQueryGuildEventList()"
+	},
+	"创建场景3D特效":{
+		"prefix":"SL:Fx3D_Create",
+		"description":"创建场景3D特效",
+		"body":"SL:Fx3D_Create(actorID, fxID, speed, loadCB)"
+	},
+	"回收场景3D特效":{
+		"prefix":"SL:Fx3D_Recycle",
+		"description":"回收场景3D特效",
+		"body":"SL:Fx3D_Recycle(refID)"
+	},
+	"设置3D特效父物体":{
+		"prefix":"SL:Fx3D_SetParent",
+		"description":"设置3D特效父物体",
+		"body":"SL:Fx3D_SetParent(refID, actorID)"
+	},
+	"设置3D特效位置":{
+		"prefix":"SL:Fx3D_SetPosition",
+		"description":"设置3D特效位置",
+		"body":"SL:Fx3D_SetPosition(refID, x, y, z)"
+	},
+	"设置3D特效大小":{
+		"prefix":"SL:Fx3D_SetScale",
+		"description":"设置3D特效大小",
+		"body":"SL:Fx3D_SetScale(refID, x, y, z)"
+	},
+	"设置3D特效欧拉角":{
+		"prefix":"SL:Fx3D_SetEulerAngles",
+		"description":"设置3D特效欧拉角",
+		"body":"SL:Fx3D_SetEulerAngles(refID, x, y, z)"
+	},
+	"播放3D特效":{
+		"prefix":"SL:Fx3D_Play",
+		"description":"播放3D特效",
+		"body":"SL:Fx3D_Play(refID)"
+	},
+	"停止播放3D特效":{
+		"prefix":"SL:Fx3D_Stop",
+		"description":"停止播放3D特效",
+		"body":"SL:Fx3D_Stop(refID)"
+	},
+	"设置是否启用拖尾":{
+		"prefix":"SL:Fx3D_SetEmittingTrail",
+		"description":"设置是否启用拖尾",
+		"body":"SL:Fx3D_SetEmittingTrail(refID, v)"
+	},
+	"设置3D特效循环次数":{
+		"prefix":"SL:Fx3D_SetLoopCount",
+		"description":"设置3D特效循环次数",
+		"body":"SL:Fx3D_SetLoopCount(refID, loop)"
+	},
+	"设置3D特效播放完成回调（每次循环播放完毕都会触发）":{
+		"prefix":"SL:Fx3D_AddOnComplete",
+		"description":"设置3D特效播放完成回调（每次循环播放完毕都会触发）",
+		"body":"SL:Fx3D_AddOnComplete(refID, event)"
+	},
+	"设置3D特效播放完成回调（有循环次数，所有循环播放完毕触发）":{
+		"prefix":"SL:Fx3D_AddOnPlayOver",
+		"description":"设置3D特效播放完成回调（有循环次数，所有循环播放完毕触发）",
+		"body":"SL:Fx3D_AddOnPlayOver(refID, event)"
+	},
+	"请求改变PK模式":{
+		"prefix":"SL:RequestChangePKMode",
+		"description":"请求改变PK模式",
+		"body":"SL:RequestChangePKMode(pkmode)"
+	},
+	"通知服务端隐藏主界面聊天框":{
+		"prefix":"SL:NoticeChatVisible",
+		"description":"通知服务端隐藏主界面聊天框",
+		"body":"SL:NoticeChatVisible(state)"
+	},
+	"请求上马":{
+		"prefix":"SL:RequestMountHorse",
+		"description":"请求上马",
+		"body":"SL:RequestMountHorse()"
+	},
+	"请求下马":{
+		"prefix":"SL:RequestDismountHorse",
+		"description":"请求下马",
+		"body":"SL:RequestDismountHorse()"
+	},
+	"请求重连":{
+		"prefix":"SL:RequestGameReconnect",
+		"description":"请求重连",
+		"body":"SL:RequestGameReconnect()"
+	},
+	"游戏内重登录":{
+		"prefix":"SL:RequestGameReLogin",
+		"description":"游戏内重登录",
+		"body":"SL:RequestGameReLogin()"
+	},
+	"丢弃物品":{
+		"prefix":"SL:RequestDropItem",
+		"description":"丢弃物品",
+		"body":"SL:RequestDropItem(itemData, dropNum)"
+	},
+	"请求仓库数据":{
+		"prefix":"SL:RequestStorageData",
+		"description":"请求仓库数据",
+		"body":"SL:RequestStorageData()"
+	},
+	"请求从仓库取出道具":{
+		"prefix":"SL:RequestPutOutStorageData",
+		"description":"请求从仓库取出道具",
+		"body":"SL:RequestPutOutStorageData(data, posData)"
+	},
+	"请求仓库存储":{
+		"prefix":"SL:RequestSaveItemToNpcStorage",
+		"description":"请求仓库存储",
+		"body":"SL:RequestSaveItemToNpcStorage(data, posData)"
+	},
+	"请求整理仓库":{
+		"prefix":"SL:RequestRefreshStoragePos",
+		"description":"请求整理仓库",
+		"body":"SL:RequestRefreshStoragePos(page)"
+	},
+	"请求解锁仓库格子":{
+		"prefix":"SL:RequestUnlockStorage",
+		"description":"请求解锁仓库格子",
+		"body":"SL:RequestUnlockStorage()"
+	},
+	"查询附加仓库物品信息":{
+		"prefix":"SL:RequestQueryStorageExItems",
+		"description":"查询附加仓库物品信息",
+		"body":"SL:RequestQueryStorageExItems()"
+	},
+	"放入物品到附加仓库":{
+		"prefix":"SL:RequestAddItemToStorageEx",
+		"description":"放入物品到附加仓库",
+		"body":"SL:RequestAddItemToStorageEx(makeindex, count)"
+	},
+	"从附加仓库取出物品":{
+		"prefix":"SL:RequestRemoveItemFromStorageEx",
+		"description":"从附加仓库取出物品",
+		"body":"SL:RequestRemoveItemFromStorageEx(itemId, count, bind, layer)"
+	},
+	"请求回收":{
+		"prefix":"SL:RequestRecycleItems",
+		"description":"请求回收",
+		"body":"SL:RequestRecycleItems(data)"
+	},
+	"请求丢弃道具 直接请求服务":{
+		"prefix":"SL:RequestSendDropBagItem",
+		"description":"请求丢弃道具 直接请求服务",
+		"body":"SL:RequestSendDropBagItem(itemData, num)"
+	},
+	"请求使用道具":{
+		"prefix":"SL:RequestUseItem",
+		"description":"请求使用道具",
+		"body":"SL:RequestUseItem(itemData, autoUse, choosePos, itemUseNum)"
+	},
+	"请求使用道具 直接请求服务":{
+		"prefix":"SL:RequestSendUseItem",
+		"description":"请求使用道具 直接请求服务",
+		"body":"SL:RequestSendUseItem(itemData, num)"
+	},
+	"请求拆分道具":{
+		"prefix":"SL:RequestSplitItem",
+		"description":"请求拆分道具",
+		"body":"SL:RequestSplitItem(data, num)"
+	},
+	"请求解锁背包格子":{
+		"prefix":"SL:RequestUnlockBag",
+		"description":"请求解锁背包格子",
+		"body":"SL:RequestUnlockBag()"
+	},
+	"背包刷新":{
+		"prefix":"SL:RequestRefreshBagPos",
+		"description":"背包刷新",
+		"body":"SL:RequestRefreshBagPos()"
+	},
+	"使用背包物品":{
+		"prefix":"SL:RequestUseItemByIndex",
+		"description":"使用背包物品",
+		"body":"SL:RequestUseItemByIndex(index, autoUse, count)"
+	},
+	"人物装备穿戴":{
+		"prefix":"SL:TakeOnPlayerEquip",
+		"description":"人物装备穿戴",
+		"body":"SL:TakeOnPlayerEquip(itemData, pos)"
+	},
+	"人物装备脱下":{
+		"prefix":"SL:TakeOffPlayerEquip",
+		"description":"人物装备脱下",
+		"body":"SL:TakeOffPlayerEquip(itemData)"
+	},
+	"提交任务":{
+		"prefix":"SL:RequestSubmitMission",
+		"description":"提交任务",
+		"body":"SL:RequestSubmitMission(missionID)"
+	},
+	"检测道具使用需要的条件":{
+		"prefix":"SL:CheckItemUseNeed",
+		"description":"检测道具使用需要的条件",
+		"body":"SL:CheckItemUseNeed(itemData)"
+	},
+	"与NPC对话":{
+		"prefix":"SL:RequestTalkToNPC",
+		"description":"与NPC对话",
+		"body":"SL:RequestTalkToNPC(npcID)"
+	},
+	"播放背景音":{
+		"prefix":"SL:PlayBGM",
+		"description":"播放背景音",
+		"body":"SL:PlayBGM(id)"
+	},
+	"关闭背景音乐":{
+		"prefix":"SL:StopBGM",
+		"description":"关闭背景音乐",
+		"body":"SL:StopBGM()"
+	},
+	"播放音效":{
+		"prefix":"SL:PlaySound",
+		"description":"播放音效",
+		"body":"SL:PlaySound(id, target, volume, audioBase)"
+	},
+	"获取音频唯一ID":{
+		"prefix":"SL:PlaySoundGetRefID",
+		"description":"获取音频唯一ID",
+		"body":"SL:PlaySoundGetRefID(id, target, volume, audioBase)"
+	},
+	"通过唯一ID关闭音频":{
+		"prefix":"SL:StopSoundByRefID",
+		"description":"通过唯一ID关闭音频",
+		"body":"SL:StopSoundByRefID(refID)"
+	},
+	"通过唯一ID暂停音频":{
+		"prefix":"SL:PauseSoundByRefID",
+		"description":"通过唯一ID暂停音频",
+		"body":"SL:PauseSoundByRefID(refID)"
+	},
+	"通过唯一ID还原音频":{
+		"prefix":"SL:ResumeSoundByRefID",
+		"description":"通过唯一ID还原音频",
+		"body":"SL:ResumeSoundByRefID(refID)"
+	},
+	"停止所有音效":{
+		"prefix":"SL:StopAllSound",
+		"description":"停止所有音效",
+		"body":"SL:StopAllSound()"
+	},
+	"播放对话":{
+		"prefix":"SL:PlaySoundDialog",
+		"description":"播放对话",
+		"body":"SL:PlaySoundDialog(id, sex, target)"
+	},
+	"请求组队成员数据":{
+		"prefix":"SL:RequestMiniMapTeam",
+		"description":"请求组队成员数据",
+		"body":"SL:RequestMiniMapTeam()"
+	},
+	"请求地图怪物数据":{
+		"prefix":"SL:RequestMiniMapMonsters",
+		"description":"请求地图怪物数据",
+		"body":"SL:RequestMiniMapMonsters(mapID)"
+	},
+	"请求地图传送":{
+		"prefix":"SL:RequestTransferMap",
+		"description":"请求地图传送",
+		"body":"SL:RequestTransferMap(protalId)"
+	},
+	"脱离卡死开始":{
+		"prefix":"SL:RequestOutBlockStart",
+		"description":"脱离卡死开始",
+		"body":"SL:RequestOutBlockStart()"
+	},
+	"中断脱离卡死":{
+		"prefix":"SL:RequestOutBlockBreak",
+		"description":"中断脱离卡死",
+		"body":"SL:RequestOutBlockBreak()"
+	},
+	"请求切换地图线路":{
+		"prefix":"SL:RequestMapRouteSwitch",
+		"description":"请求切换地图线路",
+		"body":"SL:RequestMapRouteSwitch(idx)"
+	},
+	"请求使用传送符":{
+		"prefix":"SL:RequestUseTransfer",
+		"description":"请求使用传送符",
+		"body":"SL:RequestUseTransfer(mapID, x, z)"
+	},
+	"将传入的loader设置为主相机当前帧":{
+		"prefix":"SL:SetECOTexture",
+		"description":"将传入的loader设置为主相机当前帧",
+		"body":"SL:SetECOTexture(loader)"
+	},
+	"释放RT":{
+		"prefix":"SL:ReleaseRT",
+		"description":"释放RT",
+		"body":"SL:ReleaseRT(rt)"
+	},
+	"退出省电模式":{
+		"prefix":"SL:QuitECOMode",
+		"description":"退出省电模式",
+		"body":"SL:QuitECOMode()"
+	},
+	"进入省电模式":{
+		"prefix":"SL:SetECOMode",
+		"description":"进入省电模式",
+		"body":"SL:SetECOMode()"
+	},
+	"降低质量":{
+		"prefix":"SL:ReduceQuality",
+		"description":"降低质量",
+		"body":"SL:ReduceQuality()"
+	},
+	"恢复质量":{
+		"prefix":"SL:RestoreQuality",
+		"description":"恢复质量",
+		"body":"SL:RestoreQuality()"
+	},
+	"获取场景中指定坐标点的高度":{
+		"prefix":"SL:GetScenePointHeight",
+		"description":"获取场景中指定坐标点的高度",
+		"body":"SL:GetScenePointHeight(x, y, z)"
+	},
+	"释放技能":{
+		"prefix":"SL:RequestLaunchSkill",
+		"description":"释放技能",
+		"body":"SL:RequestLaunchSkill(skillID, launchDir, launchPos)"
+	},
+	"保存技能位置":{
+		"prefix":"SL:RequestSaveSkillKeys",
+		"description":"保存技能位置",
+		"body":"SL:RequestSaveSkillKeys()"
+	},
+	"武功学习":{
+		"prefix":"SL:RequestWuGongLevelUp",
+		"description":"武功学习",
+		"body":"SL:RequestWuGongLevelUp(skillID)"
+	},
+	"气功升级":{
+		"prefix":"SL:RequestQiGongLevelUp",
+		"description":"气功升级",
+		"body":"SL:RequestQiGongLevelUp(skillID)"
+	},
+	"气功重置":{
+		"prefix":"SL:RequestQiGongReset",
+		"description":"气功重置",
+		"body":"SL:RequestQiGongReset(skillID)"
+	},
+	"气功自定义":{
+		"prefix":"SL:RequestQiGongCustom",
+		"description":"气功自定义",
+		"body":"SL:RequestQiGongCustom(p0, p1, p2, p3, jsonStr)"
+	},
+	"请求转职":{
+		"prefix":"SL:RequestTransfer",
+		"description":"请求转职",
+		"body":"SL:RequestTransfer()"
+	},
+	"设置技能快捷键":{
+		"prefix":"SL:SetSkillKeyToLocal",
+		"description":"设置技能快捷键",
+		"body":"SL:SetSkillKeyToLocal(skillId, key)"
+	},
+	"删除技能快捷键":{
+		"prefix":"SL:DeleteSkillKeyToLocal",
+		"description":"删除技能快捷键",
+		"body":"SL:DeleteSkillKeyToLocal(skillId)"
+	},
+	"客户端技能进入cd":{
+		"prefix":"SL:SkillEnterCD",
+		"description":"客户端技能进入cd",
+		"body":"SL:SkillEnterCD(skillID)"
+	},
+	"客户端技能退出cd":{
+		"prefix":"SL:SkillExitCD",
+		"description":"客户端技能退出cd",
+		"body":"SL:SkillExitCD(skillID)"
+	},
+	"请求采集":{
+		"prefix":"SL:RequestCollect",
+		"description":"请求采集",
+		"body":"SL:RequestCollect(targetID)"
+	}
+}

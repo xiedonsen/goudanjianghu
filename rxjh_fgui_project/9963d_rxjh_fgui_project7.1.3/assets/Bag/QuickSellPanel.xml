@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750">
+  <displayList>
+    <graph id="n57_qsell" name="mask" xy="0,0" size="1334,750" alpha="0.3" touchable="false" type="rect" lineSize="0" fillColor="#ff000000">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <component id="n56_qsell" name="bg" src="kra4vor" fileName="common/CommonBg.xml" pkg="st7dgeqq" xy="167,50">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n3_qsell" name="TitleText" xy="667,78" pivot="0.5,0.5" anchor="true" size="197,34" fontSize="24" color="#9aafbb" align="center" autoSize="none" text="随身出售">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n12_qsell" name="BtnClose" src="kxj1v4c" fileName="ScaleButton.xml" pkg="o8ixb2zy" xy="1144,78" pivot="0.5,0.5" anchor="true" size="45,45">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button icon="ui://st7dgeqqje63v3b"/>
+    </component>
+    <image id="n26_qsell" name="LeftBg" src="orj1vo4" fileName="image/di_2.png" pkg="st7dgeqq" xy="201,158" size="476,420">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n27_qsell" name="TipLeftTitle" xy="220,168" size="114,32" fontSize="22" color="#ffff00" strokeColor="#000000" text="预售可获得">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n28_qsell" name="TipLeftDesc" xy="220,200" size="440,26" fontSize="18" color="#e1e0c6" autoSize="height" strokeColor="#000000" text="左侧为出售可获得预览；右侧背包点选增删"/>
+    <list id="n29_qsell" name="list_resGet" xy="215,255" size="448,300" layout="flow_hz" overflow="scroll" lineGap="12" colGap="12" lineItemCount="6" defaultItem="ui://dak5wnw9uaxwvpv" align="center" vAlign="middle" autoClearItems="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <image id="n16_qsell" name="MoneyBg1" src="lxrgv52" fileName="image/bg_tips.png" pkg="st7dgeqq" xy="250,568" size="389,46">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n17_qsell" name="MoneyBg2" src="lxrgv52" fileName="image/bg_tips.png" pkg="st7dgeqq" xy="250,618" size="389,46" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <component id="n51_qsell" name="MoneyIcon1" src="u13q2" fileName="Icons/CommonItem.xml" pkg="st7dgeqq" xy="253,570" size="40,40">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n52_qsell" name="MoneyIcon2" src="u13q2" fileName="Icons/CommonItem.xml" pkg="st7dgeqq" xy="253,620" size="40,40" visible="false">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <richtext id="n58_qsell" name="MoneyText1" xy="376,574" size="250,34" touchable="false" fontSize="22" color="#ffffff" align="right" vAlign="middle" ubb="true" autoSize="none" text="0">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </richtext>
+    <richtext id="n59_qsell" name="MoneyText2" xy="376,624" size="250,34" visible="false" touchable="false" fontSize="22" color="#ffffff" align="right" vAlign="middle" ubb="true" autoSize="none" text="0">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </richtext>
+    <component id="n53_qsell" name="BagPanel" src="uaxwvpq" fileName="Components/bag_old/BagPanel.xml" xy="689,113" size="430,550">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n60_qsell" name="BtnSellOnly" src="ighbkvp6" fileName="common/btn_first_green.xml" pkg="st7dgeqq" xy="474,633" size="156,46">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="仅卖出" titleColor="#fced00" titleFontSize="22"/>
+    </component>
+    <component id="n61_qsell" name="BtnSellAndStore" src="ighbkvp6" fileName="common/btn_first_green.xml" pkg="st7dgeqq" xy="251,633" size="156,46">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="卖出+存仓" titleColor="#fced00" titleFontSize="22"/>
+    </component>
+    <component id="n62_qsell" name="btn_quick_sell_help" src="fbc0v4p" fileName="common/btn_help.xml" pkg="st7dgeqq" xy="368,184" size="30,30">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+  </displayList>
+</component>

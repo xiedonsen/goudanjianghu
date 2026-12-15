@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="70,26">
+  <displayList>
+    <graph id="n0_izrx" name="skill_mask" xy="0,0" size="72,26" type="rect" fillColor="#ff000000">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n1_izrx" name="n1" xy="0,0" size="70,26" fontSize="18" color="#ff0000" align="center" vAlign="middle" autoSize="none" text="取消">
+      <relation target="" sidePair="width-width,height-height"/>
+    </text>
+  </displayList>
+</component>

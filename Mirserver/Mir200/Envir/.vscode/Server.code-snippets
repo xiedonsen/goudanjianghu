@@ -1,0 +1,2288 @@
+{
+	"加载excel表返回table": {
+	  "prefix": "loadexcel",
+	  "description": "加载excel表返回table",
+	  "body": "loadexcel(file)"
+	},
+	"获取指定长度字符串": {
+	  "prefix": "leftstr",
+	  "description": "获取指定长度字符串",
+	  "body": "leftstr(actor, param)"
+	},
+	"充值触发": {
+	  "prefix": "recharge",
+	  "description": "充值触发",
+	  "body": "recharge(actor)"
+	},
+	"邀请组队前触发": {
+	  "prefix": "invitegroup",
+	  "description": "邀请组队前触发",
+	  "body": "invitegroup(actor, target)"
+	},
+	"设置buff自定义字符串值": {
+	  "prefix": "setbuffcustdata",
+	  "description": "设置buff自定义字符串值",
+	  "body": "setbuffcustdata(actor, buffid, str)"
+	},
+	"设置门派信息": {
+	  "prefix": "setguildinfo",
+	  "description": "设置门派信息",
+	  "body": "setguildinfo(id, type, param3, param4, param5)"
+	},
+	"跨天登录触发": {
+	  "prefix": "resetday",
+	  "description": "跨天登录触发",
+	  "body": "resetday(actor)"
+	},
+	"修改角色外观效果": {
+	  "prefix": "changescriptappear",
+	  "description": "修改角色外观效果",
+	  "body": "changescriptappear(actor, pos, resID)"
+	},
+	"拍卖道具结束触发": {
+	  "prefix": "auctionitemend",
+	  "description": "拍卖道具结束触发",
+	  "body": "auctionitemend(auctionKey, itemKey, itemIdx)"
+	},
+	"获取排序后指定下标主键": {
+	  "prefix": "getstrkeybyidx",
+	  "description": "获取排序后指定下标主键",
+	  "body": "getstrkeybyidx(map, index)"
+	},
+	"获取上下马状态": {
+	  "prefix": "horsestate",
+	  "description": "获取上下马状态",
+	  "body": "horsestate(actor)"
+	},
+	"添加组队成员触发": {
+	  "prefix": "groupaddmember",
+	  "description": "添加组队成员触发",
+	  "body": "groupaddmember(actor, targetId)"
+	},
+	"刷新物品信息到前端": {
+	  "prefix": "refreshitem",
+	  "description": "刷新物品信息到前端",
+	  "body": "refreshitem(actor, item)"
+	},
+	"获取自定义属性的值": {
+	  "prefix": "custitemattidvalue",
+	  "description": "获取自定义属性的值",
+	  "body": "custitemattidvalue(param1, param2)"
+	},
+	"获取玩家战斗力（对应后台功能）": {
+	  "prefix": "getgightpower",
+	  "description": "获取玩家战斗力（对应后台功能）",
+	  "body": "getgightpower(actor)"
+	},
+	"判断对象是否为怪物": {
+	  "prefix": "ismon",
+	  "description": "判断对象是否为怪物",
+	  "body": "ismon(actor)"
+	},
+	"加入队伍前触发": {
+	  "prefix": "groupuseraddmember",
+	  "description": "加入队伍前触发",
+	  "body": "groupuseraddmember(actor, targetId)"
+	},
+	"获取背包格子未使用数量(空格子)": {
+	  "prefix": "bagnilcount",
+	  "description": "获取背包格子未使用数量(空格子)",
+	  "body": "bagnilcount(actor)"
+	},
+	"一键同意好友成功触发": {
+	  "prefix": "addfriendselfex",
+	  "description": "一键同意好友成功触发",
+	  "body": "addfriendselfex(actor, count, objectid)"
+	},
+	"解散门派前触发": {
+	  "prefix": "guildclosebefore",
+	  "description": "解散门派前触发",
+	  "body": "guildclosebefore(actor, guildid)"
+	},
+	"获取排序后最大下标": {
+	  "prefix": "getstrvaluemaxindex",
+	  "description": "获取排序后最大下标",
+	  "body": "getstrvaluemaxindex(map)"
+	},
+	"删除BUFF": {
+	  "prefix": "delbuff",
+	  "description": "删除BUFF",
+	  "body": "delbuff(actor, buffid)"
+	},
+	"发送消息": {
+	  "prefix": "sendmymsg",
+	  "description": "发送消息",
+	  "body": "sendmymsg(actor, msgid, param1, param2, param3, sMsg)"
+	},
+	"进入场景地图时触发": {
+	  "prefix": "entermap",
+	  "description": "进入场景地图时触发",
+	  "body": "entermap(actor, mapid)"
+	},
+	"检查文本中是否包含当前字符串": {
+	  "prefix": "checkcontainstextlist",
+	  "description": "检查文本中是否包含当前字符串",
+	  "body": "checkcontainstextlist(file, str)"
+	},
+	"发送邮件": {
+	  "prefix": "sendmail",
+	  "description": "发送邮件",
+	  "body": "sendmail(actor, id, title, str, rewards, time)"
+	},
+	"获取变量": {
+	  "prefix": "gethumvar",
+	  "description": "获取变量",
+	  "body": "gethumvar(actor, varName)"
+	},
+	"穿戴任意装备前触发": {
+	  "prefix": "takeonbeforeex",
+	  "description": "穿戴任意装备前触发",
+	  "body": "takeonbeforeex(actor, itemid, pos)"
+	},
+	"获取全身宝石镶嵌数量": {
+	  "prefix": "getinlaycount",
+	  "description": "获取全身宝石镶嵌数量",
+	  "body": "getinlaycount(actor)"
+	},
+	"发送聊天框消息": {
+	  "prefix": "sendmsg",
+	  "description": "发送聊天框消息",
+	  "body": "sendmsg(player, model, sMsg)"
+	},
+	"修改掉落物品归属": {
+	  "prefix": "setdropitemofcreate",
+	  "description": "修改掉落物品归属",
+	  "body": "setdropitemofcreate(actor, p1, p2)"
+	},
+	"清理地图怪物": {
+	  "prefix": "clearmapmon",
+	  "description": "清理地图怪物",
+	  "body": "clearmapmon(map, x, y, range, name, isdrop, isclear)"
+	},
+	"获取对象所有属性": {
+	  "prefix": "getattrtab",
+	  "description": "获取对象所有属性",
+	  "body": "getattrtab(actor)"
+	},
+	"获取对象相关信息": {
+	  "prefix": "targetinfo",
+	  "description": "获取对象相关信息",
+	  "body": "targetinfo(actor, param)"
+	},
+	"人物获得当前经验触发": {
+	  "prefix": "getexp",
+	  "description": "人物获得当前经验触发",
+	  "body": "getexp(actor)"
+	},
+	"气功重置前触发": {
+	  "prefix": "resetqigongbefore",
+	  "description": "气功重置前触发",
+	  "body": "resetqigongbefore(actor, id, lv)"
+	},
+	"设置攻击对象": {
+	  "prefix": "sethitter",
+	  "description": "设置攻击对象",
+	  "body": "sethitter(actor, hiter, damage)"
+	},
+	"获取属性最大值": {
+	  "prefix": "abil",
+	  "description": "获取属性最大值",
+	  "body": "abil(actor, attrID)"
+	},
+	"获取装备信息": {
+	  "prefix": "bodyiteminfo",
+	  "description": "获取装备信息",
+	  "body": "bodyiteminfo(actor, posinfo)"
+	},
+	"检测坐标是否阻挡点": {
+	  "prefix": "checkxycanwalk",
+	  "description": "检测坐标是否阻挡点",
+	  "body": "checkxycanwalk(mapid, x, y, param)"
+	},
+	"寻路移动到指定NPC附近": {
+	  "prefix": "opennpcshowex",
+	  "description": "寻路移动到指定NPC附近",
+	  "body": "opennpcshowex(play, NPCIndex, nRange, nRange2, isMapMove)"
+	},
+	"向拍卖会添加人员": {
+	  "prefix": "addauctionuser",
+	  "description": "向拍卖会添加人员",
+	  "body": "addauctionuser(auctionKey, playerId)"
+	},
+	"当前拾取物品唯一ID常量": {
+	  "prefix": "pickitemmakeindex",
+	  "description": "当前拾取物品唯一ID常量",
+	  "body": "pickitemmakeindex(actor)"
+	},
+	"角色登录帐号ID": {
+	  "prefix": "useraccount",
+	  "description": "角色登录帐号ID",
+	  "body": "useraccount(actor)"
+	},
+	"获取背包格子使用数量": {
+	  "prefix": "bagusercount",
+	  "description": "获取背包格子使用数量",
+	  "body": "bagusercount(actor)"
+	},
+	"获取背包物品列表": {
+	  "prefix": "getbagitems",
+	  "description": "获取背包物品列表",
+	  "body": "getbagitems(actor)"
+	},
+	"人物大退触发": {
+	  "prefix": "playoffline",
+	  "description": "人物大退触发",
+	  "body": "playoffline(actor)"
+	},
+	"组队杀怪触发": {
+	  "prefix": "groupkillmon",
+	  "description": "组队杀怪触发",
+	  "body": "groupkillmon(actor)"
+	},
+	"获取背包物品数量": {
+	  "prefix": "bagitemcount",
+	  "description": "获取背包物品数量",
+	  "body": "bagitemcount(player, param)"
+	},
+	"判定指定标识宠物是否存在": {
+	  "prefix": "checkpetexists",
+	  "description": "判定指定标识宠物是否存在",
+	  "body": "checkpetexists(actor, petMark)"
+	},
+	"改名存在非法字符": {
+	  "prefix": "humnamefilter",
+	  "description": "改名存在非法字符",
+	  "body": "humnamefilter(actor)"
+	},
+	"获取技能设置信息": {
+	  "prefix": "getskillsetinfo",
+	  "description": "获取技能设置信息",
+	  "body": "getskillsetinfo(actor, skillID, skillLevel, param)"
+	},
+	"删除地图定时器": {
+	  "prefix": "setenvirofftimer",
+	  "description": "删除地图定时器",
+	  "body": "setenvirofftimer(mapID, timerid)"
+	},
+	"时间戳（毫秒）": {
+	  "prefix": "utcint64now",
+	  "description": "时间戳（毫秒）",
+	  "body": "utcint64now()"
+	},
+	"技能效果前触发": {
+	  "prefix": "beforeeffecttriger",
+	  "description": "技能效果前触发",
+	  "body": "beforeeffecttriger(actor, effectID, targetID)"
+	},
+	"创建门派成功触发": {
+	  "prefix": "createguild",
+	  "description": "创建门派成功触发",
+	  "body": "createguild(actor, guildid, guildName)"
+	},
+	"关联宠物装备": {
+	  "prefix": "linkpetitem",
+	  "description": "关联宠物装备",
+	  "body": "linkpetitem(actor, makeIndex, petMark)"
+	},
+	"设置宝宝状态": {
+	  "prefix": "setslavestate",
+	  "description": "设置宝宝状态",
+	  "body": "setslavestate(actor, state, id)"
+	},
+	"返回宠物列表 (所有宠物唯一标识)": {
+	  "prefix": "getpetlist",
+	  "description": "返回宠物列表 (所有宠物唯一标识)",
+	  "body": "getpetlist(actor)"
+	},
+	"删除临时NPC": {
+	  "prefix": "delnpc",
+	  "description": "删除临时NPC",
+	  "body": "delnpc(actor, name)"
+	},
+	"拍卖会开始触发": {
+	  "prefix": "auctionstart",
+	  "description": "拍卖会开始触发",
+	  "body": "auctionstart(auctionKey)"
+	},
+	"完成任务": {
+	  "prefix": "newcompletetask",
+	  "description": "完成任务",
+	  "body": "newcompletetask(play, nId)"
+	},
+	"客户端操作武功修炼前触发": {
+	  "prefix": "clientupwugongsuccess",
+	  "description": "客户端操作武功修炼前触发",
+	  "body": "clientupwugongsuccess(actor, skillid, skilllv)"
+	},
+	"剔除全部机器人": {
+	  "prefix": "kickdummy",
+	  "description": "剔除全部机器人",
+	  "body": "kickdummy()"
+	},
+	"退出门派前触发": {
+	  "prefix": "guilddelmemberbefore",
+	  "description": "退出门派前触发",
+	  "body": "guilddelmemberbefore(actor, guild)"
+	},
+	"添加技能": {
+	  "prefix": "addskill",
+	  "description": "添加技能",
+	  "body": "addskill(actor, skillid, level)"
+	},
+	"设置对象善恶值": {
+	  "prefix": "changepkpoint",
+	  "description": "设置对象善恶值",
+	  "body": "changepkpoint(actor, char, value)"
+	},
+	"增加机器人技能池技能": {
+	  "prefix": "dummyaddorsetskill",
+	  "description": "增加机器人技能池技能",
+	  "body": "dummyaddorsetskill(actor, skillID, skillLv)"
+	},
+	"拍卖会结束触发": {
+	  "prefix": "auctionend",
+	  "description": "拍卖会结束触发",
+	  "body": "auctionend(auctionKey)"
+	},
+	"客户端操作气功修炼成功触发": {
+	  "prefix": "clientupqigongsuccess",
+	  "description": "客户端操作气功修炼成功触发",
+	  "body": "clientupqigongsuccess(actor, qiId, maxLv, clientLv, scripLv, equipLv)"
+	},
+	"货币改变时触发": {
+	  "prefix": "moneychange",
+	  "description": "货币改变时触发",
+	  "body": "moneychange(actor, moneyID, lastCount)"
+	},
+	"跳转地图（随机坐标）": {
+	  "prefix": "map",
+	  "description": "跳转地图（随机坐标）",
+	  "body": "map(actor, mapID)"
+	},
+	"获取玩家宝宝列表": {
+	  "prefix": "getslaveid",
+	  "description": "获取玩家宝宝列表",
+	  "body": "getslaveid(actor)"
+	},
+	"检查字符串是否在当前文本中": {
+	  "prefix": "checktextlist",
+	  "description": "检查字符串是否在当前文本中",
+	  "body": "checktextlist(file, str)"
+	},
+	"加入门派前触发": {
+	  "prefix": "guildaddmember",
+	  "description": "加入门派前触发",
+	  "body": "guildaddmember(actor, guildId, guildName)"
+	},
+	"目标从仇恨列表中删除": {
+	  "prefix": "deltargetlist",
+	  "description": "目标从仇恨列表中删除",
+	  "body": "deltargetlist(actor, target)"
+	},
+	"阅读邮件触发": {
+	  "prefix": "readmail",
+	  "description": "阅读邮件触发",
+	  "body": "readmail(actor, mailid, mailtype, itemJson)"
+	},
+	"提取邮件触发": {
+	  "prefix": "getmailitem",
+	  "description": "提取邮件触发",
+	  "body": "getmailitem(actor, mailid, mailtype, json)"
+	},
+	"创建队伍": {
+	  "prefix": "creategroup",
+	  "description": "创建队伍",
+	  "body": "creategroup(actor)"
+	},
+	"获取自定义变量": {
+	  "prefix": "getcustvar",
+	  "description": "获取自定义变量",
+	  "body": "getcustvar(str)"
+	},
+	"获取成员列表": {
+	  "prefix": "getauctionuser",
+	  "description": "获取成员列表",
+	  "body": "getauctionuser(auctionKey)"
+	},
+	"字符串转换成表格": {
+	  "prefix": "json2tbl",
+	  "description": "字符串转换成表格",
+	  "body": "json2tbl(str)"
+	},
+	"获取关联物品信息": {
+	  "prefix": "linkitem",
+	  "description": "获取关联物品信息",
+	  "body": "linkitem(actor, value)"
+	},
+	"获取背包指定类型的物品列表": {
+	  "prefix": "getbagitembytype",
+	  "description": "获取背包指定类型的物品列表",
+	  "body": "getbagitembytype(actor, itemType)"
+	},
+	"删除文本指定内容": {
+	  "prefix": "deltextlist",
+	  "description": "删除文本指定内容",
+	  "body": "deltextlist(system, file, str)"
+	},
+	"获取属性值": {
+	  "prefix": "scriptabil",
+	  "description": "获取属性值",
+	  "body": "scriptabil(actor, attrID)"
+	},
+	"点击npc触发": {
+	  "prefix": "clicknpc",
+	  "description": "点击npc触发",
+	  "body": "clicknpc(actor, npcid)"
+	},
+	"人物死亡触发": {
+	  "prefix": "die",
+	  "description": "人物死亡触发",
+	  "body": "die(actor, play)"
+	},
+	"获取仓库所有物品": {
+	  "prefix": "getstorageitem",
+	  "description": "获取仓库所有物品",
+	  "body": "getstorageitem(actor)"
+	},
+	"刷新进行中任务状态": {
+	  "prefix": "newchangetask",
+	  "description": "刷新进行中任务状态",
+	  "body": "newchangetask(play, nId, param1, param2, param3, param4, param5, param6, param7, param8, param9, param10)"
+	},
+	"设置杀怪爆率倍数": {
+	  "prefix": "killmonburstrate",
+	  "description": "设置杀怪爆率倍数",
+	  "body": "killmonburstrate(actor, drop, time)"
+	},
+	"声明自定义变量": {
+	  "prefix": "defcustvar",
+	  "description": "声明自定义变量",
+	  "body": "defcustvar(type, varKey, varName, isSave)"
+	},
+	"指定人物身上掉落装备": {
+	  "prefix": "humandropuseitem",
+	  "description": "指定人物身上掉落装备",
+	  "body": "humandropuseitem(actor, pos)"
+	},
+	"技能伤害公式触发": {
+	  "prefix": "funcname_xxx",
+	  "description": "技能伤害公式触发",
+	  "body": "funcname_xxx(actor, target, effectid, skillid, skilllv)"
+	},
+	"创建门派前触发": {
+	  "prefix": "checkbuildguild",
+	  "description": "创建门派前触发",
+	  "body": "checkbuildguild(actor, guildName)"
+	},
+	"修改属性值": {
+	  "prefix": "setscriptabilvalue",
+	  "description": "修改属性值",
+	  "body": "setscriptabilvalue(actor, attrID, char, value)"
+	},
+	"刷新包裹": {
+	  "prefix": "refreshbag",
+	  "description": "刷新包裹",
+	  "body": "refreshbag(actor)"
+	},
+	"设置物品绑定状态": {
+	  "prefix": "setitembindstate",
+	  "description": "设置物品绑定状态",
+	  "body": "setitembindstate(player, where, bind)"
+	},
+	"在地图上创建虚拟体": {
+	  "prefix": "mobenvent",
+	  "description": "在地图上创建虚拟体",
+	  "body": "mobenvent(map, x, y, id, time, delSignal, damage, host, target, dir)"
+	},
+	"检测角色是否有该物品": {
+	  "prefix": "hasitem",
+	  "description": "检测角色是否有该物品",
+	  "body": "hasitem(actor, itemMakeIndex)"
+	},
+	"获取排序后指定下标主键的值": {
+	  "prefix": "getstrvaluebyidx",
+	  "description": "获取排序后指定下标主键的值",
+	  "body": "getstrvaluebyidx(map, index)"
+	},
+	"人物属性改变时触发": {
+	  "prefix": "abilchange",
+	  "description": "人物属性改变时触发",
+	  "body": "abilchange(actor, param)"
+	},
+	"修改物品来源信息": {
+	  "prefix": "setitemfrom",
+	  "description": "修改物品来源信息",
+	  "body": "setitemfrom(actor, pos, type, value)"
+	},
+	"界面引导": {
+	  "prefix": "navigation",
+	  "description": "界面引导",
+	  "body": "navigation(player, winIdx, btnIdx, sMsg)"
+	},
+	"获取所有技能ID": {
+	  "prefix": "getallskillid",
+	  "description": "获取所有技能ID",
+	  "body": "getallskillid(actor, skillid, num)"
+	},
+	"删除拍卖会": {
+	  "prefix": "delauction",
+	  "description": "删除拍卖会",
+	  "body": "delauction(auctionKey)"
+	},
+	"设置人物经验值": {
+	  "prefix": "setexp",
+	  "description": "设置人物经验值",
+	  "body": "setexp(actor, exp)"
+	},
+	"获取角色名称": {
+	  "prefix": "username",
+	  "description": "获取角色名称",
+	  "body": "username(actor)"
+	},
+	"自动拾取": {
+	  "prefix": "pickupitems",
+	  "description": "自动拾取",
+	  "body": "pickupitems(actor, access, range, time, count)"
+	},
+	"设置攻击模式": {
+	  "prefix": "sethumattackmode",
+	  "description": "设置攻击模式",
+	  "body": "sethumattackmode(actor, mode, time)"
+	},
+	"客户端操作气功升级前触发": {
+	  "prefix": "clientupqigongbefore",
+	  "description": "客户端操作气功升级前触发",
+	  "body": "clientupqigongbefore(actor, qiId, maxLv, clientLv, scripLv, equipLv)"
+	},
+	"清空机器人技能池技能": {
+	  "prefix": "dummyclearskill",
+	  "description": "清空机器人技能池技能",
+	  "body": "dummyclearskill(actor)"
+	},
+	"镶嵌宝石": {
+	  "prefix": "setinlay",
+	  "description": "镶嵌宝石",
+	  "body": "setinlay(actor, equipPos, holPos, char, IDX, value, value_fj)"
+	},
+	"设置人物封号": {
+	  "prefix": "setranklevelname",
+	  "description": "设置人物封号",
+	  "body": "setranklevelname(actor, value)"
+	},
+	"获取全身对应宝石镶嵌数量": {
+	  "prefix": "getinlaycountbyidx",
+	  "description": "获取全身对应宝石镶嵌数量",
+	  "body": "getinlaycountbyidx(actor, IDX)"
+	},
+	"buff信息": {
+	  "prefix": "buffinfo",
+	  "description": "buff信息",
+	  "body": "buffinfo(actor, buffid)"
+	},
+	"完成任务触发": {
+	  "prefix": "completetask",
+	  "description": "完成任务触发",
+	  "body": "completetask(play, taskID)"
+	},
+	"获取排行榜玩家信息": {
+	  "prefix": "sortinfo",
+	  "description": "获取排行榜玩家信息",
+	  "body": "sortinfo(str)"
+	},
+	"发送屏幕中间大字体信息": {
+	  "prefix": "sendcentermsg",
+	  "description": "发送屏幕中间大字体信息",
+	  "body": "sendcentermsg(player, frontcolor, backcolor, msg, model, time, callbackstr, x, y)"
+	},
+	"复活人物": {
+	  "prefix": "realive",
+	  "description": "复活人物",
+	  "body": "realive(actor)"
+	},
+	"获取角色性别": {
+	  "prefix": "gender",
+	  "description": "获取角色性别",
+	  "body": "gender(actor)"
+	},
+	"挂机配置": {
+	  "prefix": "autoplaygame",
+	  "description": "挂机配置",
+	  "body": "autoplaygame(play, isAuto)"
+	},
+	"修改属性（buff方式修改 非动态属性和动态属性最大值）": {
+	  "prefix": "adddynbuff",
+	  "description": "修改属性（buff方式修改 非动态属性和动态属性最大值）",
+	  "body": "adddynbuff(actor, buffid, template, time, lap, objOwner, attrtable)"
+	},
+	"设置NPC商店折扣": {
+	  "prefix": "setnpcshopratio",
+	  "description": "设置NPC商店折扣",
+	  "body": "setnpcshopratio(actor, itemId, ratio)"
+	},
+	"获取地图对象状态": {
+	  "prefix": "getmapstate",
+	  "description": "获取地图对象状态",
+	  "body": "getmapstate(map, type, name, fliter)"
+	},
+	"停止移动怪物到指定位置": {
+	  "prefix": "movemontoposstop",
+	  "description": "停止移动怪物到指定位置",
+	  "body": "movemontoposstop(mon, x, y, moveType)"
+	},
+	"停止全局定时器": {
+	  "prefix": "setofftimerex",
+	  "description": "停止全局定时器",
+	  "body": "setofftimerex(system, id)"
+	},
+	"登录离线人物": {
+	  "prefix": "loadofflineplayer",
+	  "description": "登录离线人物",
+	  "body": "loadofflineplayer(actor)"
+	},
+	"打印脚本总耗时(微秒)": {
+	  "prefix": "printusetime",
+	  "description": "打印脚本总耗时(微秒)",
+	  "body": "printusetime(play, on/off)"
+	},
+	"物品进背包前触发": {
+	  "prefix": "beforeaddbag",
+	  "description": "物品进背包前触发",
+	  "body": "beforeaddbag(actor, onlyid, id)"
+	},
+	"重算属性": {
+	  "prefix": "recalcabilitys",
+	  "description": "重算属性",
+	  "body": "recalcabilitys(actor)"
+	},
+	"全局定时器": {
+	  "prefix": "setontimerex",
+	  "description": "全局定时器",
+	  "body": "setontimerex(id, tick, RunTime)"
+	},
+	"添加气功": {
+	  "prefix": "addqigong",
+	  "description": "添加气功",
+	  "body": "addqigong(actor, qiId, qiLv)"
+	},
+	"按权重获取分割字符串": {
+	  "prefix": "ransjstr",
+	  "description": "按权重获取分割字符串",
+	  "body": "ransjstr(sMsg, param1, param2)"
+	},
+	"个人定时器": {
+	  "prefix": "setontimer",
+	  "description": "个人定时器",
+	  "body": "setontimer(play, id, RunTick, RunTime)"
+	},
+	"删除装备所有自定义属性": {
+	  "prefix": "clearcustomitemabil",
+	  "description": "删除装备所有自定义属性",
+	  "body": "clearcustomitemabil(actor, pos, index)"
+	},
+	"设置事件日志": {
+	  "prefix": "seteventlog",
+	  "description": "设置事件日志",
+	  "body": "seteventlog(objId, eventId, str1, str2, str3, ...)"
+	},
+	"添加好友前触发": {
+	  "prefix": "beforeaddfriend",
+	  "description": "添加好友前触发",
+	  "body": "beforeaddfriend(actor, count)"
+	},
+	"设置角色状态": {
+	  "prefix": "setstate",
+	  "description": "设置角色状态",
+	  "body": "setstate(actor, mode, switch)"
+	},
+	"添加BUFF": {
+	  "prefix": "addbuff",
+	  "description": "添加BUFF",
+	  "body": "addbuff(actor, buffid, time, OverLap, objOwner, Abil)"
+	},
+	"检测人物是否在指定范围": {
+	  "prefix": "checkhuminrange",
+	  "description": "检测人物是否在指定范围",
+	  "body": "checkhuminrange(actor, map, x, y, range)"
+	},
+	"增加和修改自定义属性分组名称": {
+	  "prefix": "changecustomitemtext",
+	  "description": "增加和修改自定义属性分组名称",
+	  "body": "changecustomitemtext(actor, param2, param3, param4)"
+	},
+	"打开指定NPC面板": {
+	  "prefix": "opennpcshow",
+	  "description": "打开指定NPC面板",
+	  "body": "opennpcshow(play, NPCIndex, nRange)"
+	},
+	"自定义临时变量排序": {
+	  "prefix": "sorthumvar",
+	  "description": "自定义临时变量排序",
+	  "body": "sorthumvar(str, player, sort, range)"
+	},
+	"获取地图对象id列表": {
+	  "prefix": "getmaprangeobjectid",
+	  "description": "获取地图对象id列表",
+	  "body": "getmaprangeobjectid(map, x, y, range, type)"
+	},
+	"获取装备中宝石属性": {
+	  "prefix": "getinlayinfo",
+	  "description": "获取装备中宝石属性",
+	  "body": "getinlayinfo(actor, equipPos, holPos, type)"
+	},
+	"队长将队员踢出队伍": {
+	  "prefix": "deletegroupmember",
+	  "description": "队长将队员踢出队伍",
+	  "body": "deletegroupmember(actor, id)"
+	},
+	"击飞击退前触发": {
+	  "prefix": "beforepushtaget",
+	  "description": "击飞击退前触发",
+	  "body": "beforepushtaget(actor, target, effectID)"
+	},
+	"人物脱下任意装备触发": {
+	  "prefix": "takeoffex",
+	  "description": "人物脱下任意装备触发",
+	  "body": "takeoffex(actor, makeindex, pos, itmename, itemid)"
+	},
+	"获取装备的标记值": {
+	  "prefix": "itematt",
+	  "description": "获取装备的标记值",
+	  "body": "itematt(actor, value)"
+	},
+	"同意好友成功触发": {
+	  "prefix": "addfriendself",
+	  "description": "同意好友成功触发",
+	  "body": "addfriendself(actor, actor2)"
+	},
+	"将给予的物品放到指定位置": {
+	  "prefix": "giveonitem",
+	  "description": "将给予的物品放到指定位置",
+	  "body": "giveonitem(actor, pos, name)"
+	},
+	"上马触发": {
+	  "prefix": "horseup",
+	  "description": "上马触发",
+	  "body": "horseup(actor)"
+	},
+	"停止挂机触发": {
+	  "prefix": "stopautoplaygame",
+	  "description": "停止挂机触发",
+	  "body": "stopautoplaygame(actor)"
+	},
+	"切换上下马状态": {
+	  "prefix": "updownhorser",
+	  "description": "切换上下马状态",
+	  "body": "updownhorser(actor, mode)"
+	},
+	"点击任务触发": {
+	  "prefix": "clicknewtask",
+	  "description": "点击任务触发",
+	  "body": "clicknewtask(play, taskID)"
+	},
+	"人物在线改名": {
+	  "prefix": "changename",
+	  "description": "人物在线改名",
+	  "body": "changename(actor, newname)"
+	},
+	"退出队伍前触发": {
+	  "prefix": "exitmygroup",
+	  "description": "退出队伍前触发",
+	  "body": "exitmygroup(actor)"
+	},
+	"收回宠物": {
+	  "prefix": "unrecallpet",
+	  "description": "收回宠物",
+	  "body": "unrecallpet(actor, petMark)"
+	},
+	"设置装备中宝石属性": {
+	  "prefix": "setinlayinfo",
+	  "description": "设置装备中宝石属性",
+	  "body": "setinlayinfo(actor, equipPos, holPos, type, value)"
+	},
+	"移动触发": {
+	  "prefix": "walk",
+	  "description": "移动触发",
+	  "body": "walk(actor)"
+	},
+	"屏幕播放特效": {
+	  "prefix": "screffects",
+	  "description": "屏幕播放特效",
+	  "body": "screffects(actor, type, id, effectid, x, y, speed, count, mode)"
+	},
+	"通过物品唯一ID删除身上物品": {
+	  "prefix": "delbodybymakeindex",
+	  "description": "通过物品唯一ID删除身上物品",
+	  "body": "delbodybymakeindex(play, makeindex)"
+	},
+	"角色登录时长": {
+	  "prefix": "loginlong",
+	  "description": "角色登录时长",
+	  "body": "loginlong(actor)"
+	},
+	"设置BUFF剩余时间": {
+	  "prefix": "setbufftime",
+	  "description": "设置BUFF剩余时间",
+	  "body": "setbufftime(actor, buffid, operator, value)"
+	},
+	"从文本中获取一组不重行字符串": {
+	  "prefix": "getrandomtexts",
+	  "description": "从文本中获取一组不重行字符串",
+	  "body": "getrandomtexts(url)"
+	},
+	"聊天触发": {
+	  "prefix": "triggerchat",
+	  "description": "聊天触发",
+	  "body": "triggerchat(actor, sMsg, chat, target)"
+	},
+	"获取自定义属性 绑定的属性ID，属性值，和绑定的ItemTipsCaption ID": {
+	  "prefix": "custitemattinfo",
+	  "description": "获取自定义属性 绑定的属性ID，属性值，和绑定的ItemTipsCaption ID",
+	  "body": "custitemattinfo(param1, param2)"
+	},
+	"人物修改名字触发": {
+	  "prefix": "changenameret",
+	  "description": "人物修改名字触发",
+	  "body": "changenameret(actor, param1)"
+	},
+	"修改物品基础信息": {
+	  "prefix": "changeiteminfo",
+	  "description": "修改物品基础信息",
+	  "body": "changeiteminfo(play, pos, attrpos, attrvalue)"
+	},
+	"查看别人装备触发": {
+	  "prefix": "lookhuminfo",
+	  "description": "查看别人装备触发",
+	  "body": "lookhuminfo(actor)"
+	},
+	"穿套装触发": {
+	  "prefix": "groupitemon",
+	  "description": "穿套装触发",
+	  "body": "groupitemon(actor, id)"
+	},
+	"双击使用道具前触发": {
+	  "prefix": "beforeeatitem",
+	  "description": "双击使用道具前触发",
+	  "body": "beforeeatitem(actor, itemid, itemmakeid, num, curdura, maxdura)"
+	},
+	"修改变量": {
+	  "prefix": "sethumvar",
+	  "description": "修改变量",
+	  "body": "sethumvar(actor, varName, varValue)"
+	},
+	"删除属性组": {
+	  "prefix": "delattlist",
+	  "description": "删除属性组",
+	  "body": "delattlist(actor, id)"
+	},
+	"获取地图范围内虚拟体对象": {
+	  "prefix": "getmaprangeeventmon",
+	  "description": "获取地图范围内虚拟体对象",
+	  "body": "getmaprangeeventmon(mapid, X, Y, range)"
+	},
+	"获取装备中宝石IDX": {
+	  "prefix": "socketitem",
+	  "description": "获取装备中宝石IDX",
+	  "body": "socketitem(actor, equipPos_holPos)"
+	},
+	"脱套装触发": {
+	  "prefix": "groupitemoff",
+	  "description": "脱套装触发",
+	  "body": "groupitemoff(actor, id)"
+	},
+	"检测人物状态": {
+	  "prefix": "checkstate",
+	  "description": "检测人物状态",
+	  "body": "checkstate(actor, id)"
+	},
+	"获取宠物忠诚度": {
+	  "prefix": "getpetloylty",
+	  "description": "获取宠物忠诚度",
+	  "body": "getpetloylty(actor, petMark)"
+	},
+	"修理身上全部装备 (废弃接口)": {
+	  "prefix": "repairall",
+	  "description": "修理身上全部装备 (废弃接口)",
+	  "body": "repairall(actor)"
+	},
+	"修改门派成员职位": {
+	  "prefix": "guildsetrank",
+	  "description": "修改门派成员职位",
+	  "body": "guildsetrank(id, actor, param)"
+	},
+	"获取对象唯一UID(合区不变)": {
+	  "prefix": "userid",
+	  "description": "获取对象唯一UID(合区不变)",
+	  "body": "userid(actor)"
+	},
+	"发送视野内广播消息": {
+	  "prefix": "sendrefmsg",
+	  "description": "发送视野内广播消息",
+	  "body": "sendrefmsg(actor, msgid, param1, param2, param3, sMsg)"
+	},
+	"未提供说明：settargetinfo": {
+	  "prefix": "settargetinfo",
+	  "description": "未提供说明：settargetinfo",
+	  "body": "settargetinfo(actor, strParam, param)"
+	},
+	"获取刷怪表的剩余刷新时间": {
+	  "prefix": "getmongentime",
+	  "description": "获取刷怪表的剩余刷新时间",
+	  "body": "getmongentime(map, name, param)"
+	},
+	"创建队伍触发": {
+	  "prefix": "groupcreate",
+	  "description": "创建队伍触发",
+	  "body": "groupcreate(actor, roleName)"
+	},
+	"机器人寻路到当前地图坐标": {
+	  "prefix": "dummygotoxy",
+	  "description": "机器人寻路到当前地图坐标",
+	  "body": "dummygotoxy(actor, x, y)"
+	},
+	"获取背包已开启格子数量": {
+	  "prefix": "advbagsize",
+	  "description": "获取背包已开启格子数量",
+	  "body": "advbagsize(actor)"
+	},
+	"检测背包物品数量": {
+	  "prefix": "checkitem",
+	  "description": "检测背包物品数量",
+	  "body": "checkitem(actor, strname)"
+	},
+	"主屏幕弹出公告": {
+	  "prefix": "sendmsgnew",
+	  "description": "主屏幕弹出公告",
+	  "body": "sendmsgnew(player, frontcolor, backcolor, msg, model, time)"
+	},
+	"删除人员": {
+	  "prefix": "delauctionuser",
+	  "description": "删除人员",
+	  "body": "delauctionuser(auctionKey, playerId)"
+	},
+	"获取开服天数": {
+	  "prefix": "kfday",
+	  "description": "获取开服天数",
+	  "body": "kfday()"
+	},
+	"任务置顶显示": {
+	  "prefix": "tasktopshow",
+	  "description": "任务置顶显示",
+	  "body": "tasktopshow(play, nId)"
+	},
+	"获取动态地图连接坐标": {
+	  "prefix": "delmapgate",
+	  "description": "获取动态地图连接坐标",
+	  "body": "delmapgate(connectName, mapID)"
+	},
+	"根据角色名字获取角色唯一ID": {
+	  "prefix": "uniqueid",
+	  "description": "根据角色名字获取角色唯一ID",
+	  "body": "uniqueid(name)"
+	},
+	"设置宠物状态": {
+	  "prefix": "setpetrelax",
+	  "description": "设置宠物状态",
+	  "body": "setpetrelax(actor, petMark, state)"
+	},
+	"移除碰撞检测": {
+	  "prefix": "removecrashcheck",
+	  "description": "移除碰撞检测",
+	  "body": "removecrashcheck(actor, distance)"
+	},
+	"离开队伍": {
+	  "prefix": "exitgroup",
+	  "description": "离开队伍",
+	  "body": "exitgroup(actor)"
+	},
+	"脚本删除单个气功": {
+	  "prefix": "delqigong",
+	  "description": "脚本删除单个气功",
+	  "body": "delqigong(actor, qiLd)"
+	},
+	"脚本删除全部气功": {
+	  "prefix": "clearqigong",
+	  "description": "脚本删除全部气功",
+	  "body": "clearqigong(actor)"
+	},
+	"调整等级": {
+	  "prefix": "changelevel",
+	  "description": "调整等级",
+	  "body": "changelevel(actor, char, level)"
+	},
+	"获取背包指定类型的道具数量": {
+	  "prefix": "itemtypecnt",
+	  "description": "获取背包指定类型的道具数量",
+	  "body": "itemtypecnt(actor, itemType)"
+	},
+	"设置机器人攻击目标": {
+	  "prefix": "settarget",
+	  "description": "设置机器人攻击目标",
+	  "body": "settarget(actor, target, distance)"
+	},
+	"播放飘血/飘字效果": {
+	  "prefix": "sendattackeffectnum",
+	  "description": "播放飘血/飘字效果",
+	  "body": "sendattackeffectnum(player, id, num, effid, role, target)"
+	},
+	"获取分线人数": {
+	  "prefix": "getmaplinehumcnt",
+	  "description": "获取分线人数",
+	  "body": "getmaplinehumcnt(actor, mapId)"
+	},
+	"获取服务器在线人数": {
+	  "prefix": "usercount",
+	  "description": "获取服务器在线人数",
+	  "body": "usercount()"
+	},
+	"脚本更新气功等级": {
+	  "prefix": "updateqigong",
+	  "description": "脚本更新气功等级",
+	  "body": "updateqigong(actor, qiGongId, qiGongLv, char, type)"
+	},
+	"buff变化时触发": {
+	  "prefix": "buffchange",
+	  "description": "buff变化时触发",
+	  "body": "buffchange(actor, buffid, bufftype, lis, actorid)"
+	},
+	"获取属性值（buff方式）": {
+	  "prefix": "buffabil",
+	  "description": "获取属性值（buff方式）",
+	  "body": "buffabil(actor, attrID)"
+	},
+	"返回宠物装备列表": {
+	  "prefix": "getpetitemlist",
+	  "description": "返回宠物装备列表",
+	  "body": "getpetitemlist(actor, petMark)"
+	},
+	"获取宝宝触发": {
+	  "prefix": "slavebb",
+	  "description": "获取宝宝触发",
+	  "body": "slavebb(actor)"
+	},
+	"立即杀死角色": {
+	  "prefix": "kill",
+	  "description": "立即杀死角色",
+	  "body": "kill(killerActor, isDrop, targetID, hide)"
+	},
+	"通过装备位置刷新物品信息到前端": {
+	  "prefix": "updateitemtoclient",
+	  "description": "通过装备位置刷新物品信息到前端",
+	  "body": "updateitemtoclient(actor, pos)"
+	},
+	"目标添加碰撞体": {
+	  "prefix": "addcrash",
+	  "description": "目标添加碰撞体",
+	  "body": "addcrash(actor, distance)"
+	},
+	"修改宠物忠诚度": {
+	  "prefix": "changepetloylty",
+	  "description": "修改宠物忠诚度",
+	  "body": "changepetloylty(actor, petMark, opt, value)"
+	},
+	"获取门派信息": {
+	  "prefix": "getguildinfo",
+	  "description": "获取门派信息",
+	  "body": "getguildinfo(param)"
+	},
+	"商城购买前触发": {
+	  "prefix": "canbuyshopitem",
+	  "description": "商城购买前触发",
+	  "body": "canbuyshopitem(actor, param)"
+	},
+	"向拍卖会添加道具": {
+	  "prefix": "addauctionitem",
+	  "description": "向拍卖会添加道具",
+	  "body": "addauctionitem(auctionKey, itemIdx, quantity, currencyType, duration, basePrice, buyoutPrice, minBidIncrease, source)"
+	},
+	"离开队伍时触发": {
+	  "prefix": "leavegroup",
+	  "description": "离开队伍时触发",
+	  "body": "leavegroup(actor)"
+	},
+	"进入连接点前触发": {
+	  "prefix": "enterroute",
+	  "description": "进入连接点前触发",
+	  "body": "enterroute(actor, pointID)"
+	},
+	"创建镜像地图触发": {
+	  "prefix": "g_mirrormapcreate",
+	  "description": "创建镜像地图触发",
+	  "body": "g_mirrormapcreate(actor, id)"
+	},
+	"打开NPC商店": {
+	  "prefix": "opennpcshop",
+	  "description": "打开NPC商店",
+	  "body": "opennpcshop(actor, type, buyGroup, sellGroup, shopName)"
+	},
+	"拉取客户端充值接口": {
+	  "prefix": "pullpay",
+	  "description": "拉取客户端充值接口",
+	  "body": "pullpay(actor, money, type, moneyId, productId)"
+	},
+	"获取文本中行数内容及所在行数": {
+	  "prefix": "getlinetext",
+	  "description": "获取文本中行数内容及所在行数",
+	  "body": "getlinetext(system, file, hang)"
+	},
+	"检测目标对象的距离": {
+	  "prefix": "checkdis",
+	  "description": "检测目标对象的距离",
+	  "body": "checkdis(actor, target, distance)"
+	},
+	"移动怪物到指定位置": {
+	  "prefix": "movemontopos",
+	  "description": "移动怪物到指定位置",
+	  "body": "movemontopos(mon, x, y, moveType)"
+	},
+	"添加地图定时器": {
+	  "prefix": "setenvirontimer",
+	  "description": "添加地图定时器",
+	  "body": "setenvirontimer(mapID, timerid, time, func, param)"
+	},
+	"怪物掉落物品(杀死怪物触发)": {
+	  "prefix": "addmondrop",
+	  "description": "怪物掉落物品(杀死怪物触发)",
+	  "body": "addmondrop(monster, itemid)"
+	},
+	"客户端操仓库存取物品触发": {
+	  "prefix": "clientstorageitem",
+	  "description": "客户端操仓库存取物品触发",
+	  "body": "clientstorageitem(actor, itemidx, itemid, tab)"
+	},
+	"删除道具": {
+	  "prefix": "delauctionitem",
+	  "description": "删除道具",
+	  "body": "delauctionitem(auctionKey, itemKey)"
+	},
+	"检测当前名字是否存在": {
+	  "prefix": "ishavename",
+	  "description": "检测当前名字是否存在",
+	  "body": "ishavename(actor, name)"
+	},
+	"关联仓库物品": {
+	  "prefix": "linkstorageitem",
+	  "description": "关联仓库物品",
+	  "body": "linkstorageitem(actor, itemID)"
+	},
+	"获取宠物指定装备位装备唯一ID": {
+	  "prefix": "getpetitem",
+	  "description": "获取宠物指定装备位装备唯一ID",
+	  "body": "getpetitem(actor, petMark, itemPos)"
+	},
+	"删除仓库物品": {
+	  "prefix": "delstorageitem",
+	  "description": "删除仓库物品",
+	  "body": "delstorageitem(actor, item)"
+	},
+	"播放音乐声音": {
+	  "prefix": "playsound",
+	  "description": "播放音乐声音",
+	  "body": "playsound(play, index, times, flag)"
+	},
+	"释放技能效果": {
+	  "prefix": "launcheffect",
+	  "description": "释放技能效果",
+	  "body": "launcheffect(actor, effectid, x, y, target)"
+	},
+	"移除个人定时器": {
+	  "prefix": "setofftimer",
+	  "description": "移除个人定时器",
+	  "body": "setofftimer(play, id)"
+	},
+	"怪物死亡触发": {
+	  "prefix": "m_die",
+	  "description": "怪物死亡触发",
+	  "body": "m_die(mon, target)"
+	},
+	"在指定位置优先打指定打怪": {
+	  "prefix": "killmobappoint",
+	  "description": "在指定位置优先打指定打怪",
+	  "body": "killmobappoint(player, map, X, Y, range, MonIdx)"
+	},
+	"角色等级": {
+	  "prefix": "level",
+	  "description": "角色等级",
+	  "body": "level(actor)"
+	},
+	"设置对象攻击标记值": {
+	  "prefix": "attackmode",
+	  "description": "设置对象攻击标记值",
+	  "body": "attackmode(actor, key, value, type)"
+	},
+	"设置对象攻击标记值 (attackmode)": {
+	  "prefix": "attackmode",
+	  "description": "设置对象攻击标记值",
+	  "body": "attackmode(actor, key, value, type)"
+	},
+	"邀请玩家加入队伍": {
+	  "prefix": "invitegroupmember",
+	  "description": "邀请玩家加入队伍",
+	  "body": "invitegroupmember(actor, id)"
+	},
+	"技能效果后触发": {
+	  "prefix": "oneffecttrigered",
+	  "description": "技能效果后触发",
+	  "body": "oneffecttrigered(actor, effectID, targetID)"
+	},
+	"获取拍卖会列表": {
+	  "prefix": "getauction",
+	  "description": "获取拍卖会列表",
+	  "body": "getauction()"
+	},
+	"命令刷怪": {
+	  "prefix": "mongenex",
+	  "description": "命令刷怪",
+	  "body": "mongenex(map, x, y, range, mon, num, dir, buff, func)"
+	},
+	"设置BUFF堆叠层数": {
+	  "prefix": "setbuffoverlap",
+	  "description": "设置BUFF堆叠层数",
+	  "body": "setbuffoverlap(actor, buffid, operator, count, resetTime)"
+	},
+	"移动端复制内容": {
+	  "prefix": "mircopy",
+	  "description": "移动端复制内容",
+	  "body": "mircopy(string)"
+	},
+	"召唤宠物": {
+	  "prefix": "recallpet",
+	  "description": "召唤宠物",
+	  "body": "recallpet(actor, petMark)"
+	},
+	"人物升级触发": {
+	  "prefix": "playlevelup",
+	  "description": "人物升级触发",
+	  "body": "playlevelup(actor)"
+	},
+	"获取对象攻击列表标记值": {
+	  "prefix": "attacktargetvalue",
+	  "description": "获取对象攻击列表标记值",
+	  "body": "attacktargetvalue(actor, key)"
+	},
+	"获取所有气功": {
+	  "prefix": "getallqigong",
+	  "description": "获取所有气功",
+	  "body": "getallqigong(actor, type)"
+	},
+	"设置玩家战斗力（对应后台功能）": {
+	  "prefix": "setfightpower",
+	  "description": "设置玩家战斗力（对应后台功能）",
+	  "body": "setfightpower(actor, value)"
+	},
+	"获取门派成员列表": {
+	  "prefix": "getguildmemberlist",
+	  "description": "获取门派成员列表",
+	  "body": "getguildmemberlist(id)"
+	},
+	"设置门派等级经验": {
+	  "prefix": "setguildexp",
+	  "description": "设置门派等级经验",
+	  "body": "setguildexp(guild, char, value, actor)"
+	},
+	"拉黑玩家触发": {
+	  "prefix": "addblacksuccess",
+	  "description": "拉黑玩家触发",
+	  "body": "addblacksuccess(actor)"
+	},
+	"自定义数据": {
+	  "prefix": "setrefdata",
+	  "description": "自定义数据",
+	  "body": "setrefdata(actor, ID, value)"
+	},
+	"将指定范围目标集中在一起（暂时移除）": {
+	  "prefix": "monmove",
+	  "description": "将指定范围目标集中在一起（暂时移除）",
+	  "body": "monmove(maxRange, minRange, level, target, perf, mode)"
+	},
+	"技能结束触发": {
+	  "prefix": "onskillend",
+	  "description": "技能结束触发",
+	  "body": "onskillend(actor, skillID)"
+	},
+	"写入文本内容": {
+	  "prefix": "addtextlist",
+	  "description": "写入文本内容",
+	  "body": "addtextlist(system, path, str, line)"
+	},
+	"设置自定义属性显示": {
+	  "prefix": "changecustomitemcaption",
+	  "description": "设置自定义属性显示",
+	  "body": "changecustomitemcaption(actor, itemPos, group, attrPos, captionId, pos)"
+	},
+	"敏感词检测": {
+	  "prefix": "exisitssensitiveword",
+	  "description": "敏感词检测",
+	  "body": "exisitssensitiveword(strings, param)"
+	},
+	"获取地图对象数量": {
+	  "prefix": "getmap",
+	  "description": "获取地图对象数量",
+	  "body": "getmap(map, x, y, range, type, name)"
+	},
+	"摆摊购买触发": {
+	  "prefix": "stallbuyitem",
+	  "description": "摆摊购买触发",
+	  "body": "stallbuyitem(actor, idx, makeIndex, moneyId, price, num, seller)"
+	},
+	"显示倒计时信息提示": {
+	  "prefix": "senddelaymsg",
+	  "description": "显示倒计时信息提示",
+	  "body": "senddelaymsg(player, msg, time, color, changeMapDel, callbackFunc, x)"
+	},
+	"批量增加属性组": {
+	  "prefix": "addattlist",
+	  "description": "批量增加属性组",
+	  "body": "addattlist(actor, id, char, attr)"
+	},
+	"人物穿戴任意装备触发": {
+	  "prefix": "takeonex",
+	  "description": "人物穿戴任意装备触发",
+	  "body": "takeonex(actor, makeindex, pos, itmename, itemid)"
+	},
+	"召唤宝宝": {
+	  "prefix": "recallmob",
+	  "description": "召唤宝宝",
+	  "body": "recallmob(actor, name, X, Y, count, buff)"
+	},
+	"镜像地图到期触发": {
+	  "prefix": "g_mirrormapend",
+	  "description": "镜像地图到期触发",
+	  "body": "g_mirrormapend(actor, id)"
+	},
+	"获取物品来源信息": {
+	  "prefix": "getitemfrom",
+	  "description": "获取物品来源信息",
+	  "body": "getitemfrom(actor, pos, type, value)"
+	},
+	"角色离线时间": {
+	  "prefix": "offlinedays",
+	  "description": "角色离线时间",
+	  "body": "offlinedays(actor)"
+	},
+	"人物小退触发": {
+	  "prefix": "playreconnection",
+	  "description": "人物小退触发",
+	  "body": "playreconnection(actor)"
+	},
+	"跳转标签函数": {
+	  "prefix": "gotolabel",
+	  "description": "跳转标签函数",
+	  "body": "gotolabel(player, funcName, time, model, range)"
+	},
+	"检测地图相同怪物数量": {
+	  "prefix": "checkmapsamemoncount",
+	  "description": "检测地图相同怪物数量",
+	  "body": "checkmapsamemoncount(map, name, opt, num)"
+	},
+	"获取邮件数量": {
+	  "prefix": "querymailstate",
+	  "description": "获取邮件数量",
+	  "body": "querymailstate(actor)"
+	},
+	"设置称号显示": {
+	  "prefix": "seticonid",
+	  "description": "设置称号显示",
+	  "body": "seticonid(actor, pos, iconId)"
+	},
+	"回到最近经过的城市安全区": {
+	  "prefix": "gohome",
+	  "description": "回到最近经过的城市安全区",
+	  "body": "gohome(actor)"
+	},
+	"重置怪物刷新计时器": {
+	  "prefix": "resetmongentick",
+	  "description": "重置怪物刷新计时器",
+	  "body": "resetmongentick(map, x, y, monster)"
+	},
+	"根据背包物品序号获取物品数据": {
+	  "prefix": "bagiteminfo",
+	  "description": "根据背包物品序号获取物品数据",
+	  "body": "bagiteminfo(player, itemIndex)"
+	},
+	"获取动态属性当前值": {
+	  "prefix": "currabil",
+	  "description": "获取动态属性当前值",
+	  "body": "currabil(actor, attrID)"
+	},
+	"获取队员列表": {
+	  "prefix": "getgroupmembers",
+	  "description": "获取队员列表",
+	  "body": "getgroupmembers(player)"
+	},
+	"获取道具列表": {
+	  "prefix": "getauctionitem",
+	  "description": "获取道具列表",
+	  "body": "getauctionitem(auctionKey)"
+	},
+	"增加动态地图连接命令": {
+	  "prefix": "addmapgate",
+	  "description": "增加动态地图连接命令",
+	  "body": "addmapgate(connectName, mapID, x, y, range, toMapID, toX, toY, limitTime)"
+	},
+	"商城购买触发": {
+	  "prefix": "buyshopitem",
+	  "description": "商城购买触发",
+	  "body": "buyshopitem(actor, id, name, price, num)"
+	},
+	"添加碰撞检测": {
+	  "prefix": "addcrashcheck",
+	  "description": "添加碰撞检测",
+	  "body": "addcrashcheck(actor, distance, funcName)"
+	},
+	"获取对象当前朝向": {
+	  "prefix": "userid",
+	  "description": "获取对象当前朝向",
+	  "body": "userid(actor)"
+	},
+	"检测镜像地图是否存在": {
+	  "prefix": "checkmirrormap",
+	  "description": "检测镜像地图是否存在",
+	  "body": "checkmirrormap(MapId)"
+	},
+	"获取自定义属性标题": {
+	  "prefix": "custitemattgroupinfo",
+	  "description": "获取自定义属性标题",
+	  "body": "custitemattgroupinfo(param1, param2)"
+	},
+	"获取所有技能": {
+	  "prefix": "getallskillid",
+	  "description": "获取所有技能",
+	  "body": "getallskillid(actor)"
+	},
+	"修改角色外观model": {
+	  "prefix": "changeappear",
+	  "description": "修改角色外观model",
+	  "body": "changeappear(actor, size, appear)"
+	},
+	"添加镜像地图": {
+	  "prefix": "addmirrormap",
+	  "description": "添加镜像地图",
+	  "body": "addmirrormap(oldMap, newMap, newName, time, backMap, miniMapID, posmX, posmY)"
+	},
+	"设置邮件物品 邮件附件": {
+	  "prefix": "mailgive",
+	  "description": "设置邮件物品 邮件附件",
+	  "body": "mailgive(actor, item, count, bind)"
+	},
+	"检测个人标识变量": {
+	  "prefix": "check",
+	  "description": "检测个人标识变量",
+	  "body": "check(actor, flags, value)"
+	},
+	"修改装备的附加属性值": {
+	  "prefix": "changeitemaddvalueex",
+	  "description": "修改装备的附加属性值",
+	  "body": "changeitemaddvalueex(actor, equipPosID, flagID, attrID, char, value)"
+	},
+	"条件判断": {
+	  "prefix": "condition",
+	  "description": "条件判断",
+	  "body": "condition(actor, param)"
+	},
+	"设置技能剩余冷却时间": {
+	  "prefix": "restskillcd",
+	  "description": "设置技能剩余冷却时间",
+	  "body": "restskillcd(actor, skillid, param, ms)"
+	},
+	"修改动态属性当前值": {
+	  "prefix": "changeabil",
+	  "description": "修改动态属性当前值",
+	  "body": "changeabil(actor, attrID, char, value)"
+	},
+	"buff触发血量改变时": {
+	  "prefix": "bufftriggerhpchange",
+	  "description": "buff触发血量改变时",
+	  "body": "bufftriggerhpchange(actor, buffID, buffGroup, hp, buffHost)"
+	},
+	"获取角色IP地址": {
+	  "prefix": "ipaddr",
+	  "description": "获取角色IP地址",
+	  "body": "ipaddr(actor)"
+	},
+	"设置技能等级": {
+	  "prefix": "chgskilllv",
+	  "description": "设置技能等级",
+	  "body": "chgskilllv(actor, skillID, level)"
+	},
+	"怪物掉落任意物品前触发": {
+	  "prefix": "mondropitemex",
+	  "description": "怪物掉落任意物品前触发",
+	  "body": "mondropitemex(itemIDX, targetID, x, y, itemID)"
+	},
+	"引擎启动时": {
+	  "prefix": "startup",
+	  "description": "引擎启动时",
+	  "body": "startup()"
+	},
+	"目标增加到仇恨列表": {
+	  "prefix": "addtargetlist",
+	  "description": "目标增加到仇恨列表",
+	  "body": "addtargetlist(actor, target)"
+	},
+	"检测穿戴道具": {
+	  "prefix": "checkitemw",
+	  "description": "检测穿戴道具",
+	  "body": "checkitemw(actor, strname)"
+	},
+	"下马触发": {
+	  "prefix": "horsedown",
+	  "description": "下马触发",
+	  "body": "horsedown(actor)"
+	},
+	"编辑门派公告前触发": {
+	  "prefix": "updateguildnotice",
+	  "description": "编辑门派公告前触发",
+	  "body": "updateguildnotice(actor)"
+	},
+	"玩家捡取任意物品后触发": {
+	  "prefix": "pickupitemex",
+	  "description": "玩家捡取任意物品后触发",
+	  "body": "pickupitemex(actor, itemidx, itemindex)"
+	},
+	"设置当前攻飘血/飘字ID": {
+	  "prefix": "setattackeffid",
+	  "description": "设置当前攻飘血/飘字ID",
+	  "body": "setattackeffid(player, id)"
+	},
+	"删除宠物": {
+	  "prefix": "delpet",
+	  "description": "删除宠物",
+	  "body": "delpet(actor, petMark)"
+	},
+	"新建任务": {
+	  "prefix": "newpicktask",
+	  "description": "新建任务",
+	  "body": "newpicktask(play, nId, param1, param2, param3, param4, param5, param6, param7, param8, param9, param10)"
+	},
+	"获取宝宝唯一id": {
+	  "prefix": "slaveid",
+	  "description": "获取宝宝唯一id",
+	  "body": "slaveid(actor, num)"
+	},
+	"地图范围内限制骑乘触发": {
+	  "prefix": "nohorsearea",
+	  "description": "地图范围内限制骑乘触发",
+	  "body": "nohorsearea(actor)"
+	},
+	"获取货币数量": {
+	  "prefix": "money",
+	  "description": "获取货币数量",
+	  "body": "money(actor, id)"
+	},
+	"获取全身自定义属性的值": {
+	  "prefix": "custitemattidallvalue",
+	  "description": "获取全身自定义属性的值",
+	  "body": "custitemattidallvalue(param1, param2)"
+	},
+	"开始挂机触发": {
+	  "prefix": "startautoplaygame",
+	  "description": "开始挂机触发",
+	  "body": "startautoplaygame(actor)"
+	},
+	"获取邮件数量 (querymailsatatecall)": {
+	  "prefix": "querymailsatatecall",
+	  "description": "获取邮件数量",
+	  "body": "querymailsatatecall(p1, p2, p3)"
+	},
+	"修改技能CD冷却时间": {
+	  "prefix": "chgskillcd",
+	  "description": "修改技能CD冷却时间",
+	  "body": "chgskillcd(actor, skillid, char, time)"
+	},
+	"开启拍卖会": {
+	  "prefix": "addauction",
+	  "description": "开启拍卖会",
+	  "body": "addauction(name, startTime, duration, players)"
+	},
+	"根据ID获取NPC对象唯一ID": {
+	  "prefix": "npcuniqueid",
+	  "description": "根据ID获取NPC对象唯一ID",
+	  "body": "npcuniqueid(npcID)"
+	},
+	"获取文本内容总行数": {
+	  "prefix": "gettextcount",
+	  "description": "获取文本内容总行数",
+	  "body": "gettextcount(file)"
+	},
+	"获取对象友善列表标记值": {
+	  "prefix": "attackfriendvalue",
+	  "description": "获取对象友善列表标记值",
+	  "body": "attackfriendvalue(actor, key)"
+	},
+	"踢出队伍前触发": {
+	  "prefix": "groupdelmember",
+	  "description": "踢出队伍前触发",
+	  "body": "groupdelmember(actor, targetId)"
+	},
+	"双击使用物品触发": {
+	  "prefix": "stdmodefunc",
+	  "description": "双击使用物品触发",
+	  "body": "stdmodefunc(actor, itemid, makeIndex, useNum, param1, param2)"
+	},
+	"设置自定义玩家数据（字符串格式）": {
+	  "prefix": "setplayercustdata",
+	  "description": "设置自定义玩家数据（字符串格式）",
+	  "body": "setplayercustdata(actor, value)"
+	},
+	"获取全部门派ID": {
+	  "prefix": "getallguildid",
+	  "description": "获取全部门派ID",
+	  "body": "getallguildid()"
+	},
+	"竞拍触发": {
+	  "prefix": "doauction",
+	  "description": "竞拍触发",
+	  "body": "doauction(actor, auctionKey, itemKey, price)"
+	},
+	"获取队长ID": {
+	  "prefix": "groupmasterid",
+	  "description": "获取队长ID",
+	  "body": "groupmasterid(player)"
+	},
+	"获取仓库扩展格子数量": {
+	  "prefix": "storagesize",
+	  "description": "获取仓库扩展格子数量",
+	  "body": "storagesize(actor)"
+	},
+	"飞地图（指定坐标）": {
+	  "prefix": "mapmove",
+	  "description": "飞地图（指定坐标）",
+	  "body": "mapmove(actor, mapID, nX, nY, nRange)"
+	},
+	"气功修炼成功触发": {
+	  "prefix": "qigongupdate",
+	  "description": "气功修炼成功触发",
+	  "body": "qigongupdate(actor, qiId, maxlv, clientLv, scripLv, equipLv)"
+	},
+	"屏幕震动": {
+	  "prefix": "scenevibration",
+	  "description": "屏幕震动",
+	  "body": "scenevibration(player, type, level, num, mapid)"
+	},
+	"加入门派触发": {
+	  "prefix": "guildaddmemberafter",
+	  "description": "加入门派触发",
+	  "body": "guildaddmemberafter(actor, guildId, guildName)"
+	},
+	"获取身上所有buffID": {
+	  "prefix": "getallbuffid",
+	  "description": "获取身上所有buffID",
+	  "body": "getallbuffid(actor)"
+	},
+	"判断对象是否为玩家": {
+	  "prefix": "isplayer",
+	  "description": "判断对象是否为玩家",
+	  "body": "isplayer(actor)"
+	},
+	"发送邮件通知": {
+	  "prefix": "sendmailnew",
+	  "description": "发送邮件通知",
+	  "body": "sendmailnew(actor)"
+	},
+	"加入队伍": {
+	  "prefix": "joingroup",
+	  "description": "加入队伍",
+	  "body": "joingroup(actor, teamLeader, param)"
+	},
+	"脱下装备进入背包前触发": {
+	  "prefix": "takeoffexchange",
+	  "description": "脱下装备进入背包前触发",
+	  "body": "takeoffexchange(actor)"
+	},
+	"键值对排序": {
+	  "prefix": "json2tbl",
+	  "description": "键值对排序",
+	  "body": "json2tbl(map)"
+	},
+	"通过物品ID直接穿装备到身上": {
+	  "prefix": "newbodyitem",
+	  "description": "通过物品ID直接穿装备到身上",
+	  "body": "newbodyitem(actor, itemId, pos)"
+	},
+	"获取属性（buff方式修改的 非动态属性和动态属性最大值）": {
+	  "prefix": "buffabil",
+	  "description": "获取属性（buff方式修改的 非动态属性和动态属性最大值）",
+	  "body": "buffabil(actor, attrID)"
+	},
+	"设置个人标识变量": {
+	  "prefix": "set",
+	  "description": "设置个人标识变量",
+	  "body": "set(actor, flags, value)"
+	},
+	"修改装备的标记值": {
+	  "prefix": "changeitemaddvalue",
+	  "description": "修改装备的标记值",
+	  "body": "changeitemaddvalue(actor, equipPosID, flagID, char, value)"
+	},
+	"设置机器人模式": {
+	  "prefix": "dummysetstate",
+	  "description": "设置机器人模式",
+	  "body": "dummysetstate(actor, module, param)"
+	},
+	"检测所在地图当前区域类型": {
+	  "prefix": "checkarea",
+	  "description": "检测所在地图当前区域类型",
+	  "body": "checkarea(actor, typeid)"
+	},
+	"点击小地图怪物NPC列表触发": {
+	  "prefix": "minimapcall",
+	  "description": "点击小地图怪物NPC列表触发",
+	  "body": "minimapcall(actor, mapid, x, y)"
+	},
+	"通过标识获取宠物对象id": {
+	  "prefix": "getpetidx",
+	  "description": "通过标识获取宠物对象id",
+	  "body": "getpetidx(actor, petMark)"
+	},
+	"人物自定义经验触发": {
+	  "prefix": "custcalexp",
+	  "description": "人物自定义经验触发",
+	  "body": "custcalexp(actor, monId, exp)"
+	},
+	"修改属性值（buff方式）": {
+	  "prefix": "setbuffabil",
+	  "description": "修改属性值（buff方式）",
+	  "body": "setbuffabil(actor, buffID, attrID, char, value, time)"
+	},
+	"建立临时NPC": {
+	  "prefix": "createnpc",
+	  "description": "建立临时NPC",
+	  "body": "createnpc(actor, name, map, x, y, id, dir, script, ismapname, idx, flag)"
+	},
+	"离开场景地图时触发": {
+	  "prefix": "leavemap",
+	  "description": "离开场景地图时触发",
+	  "body": "leavemap(actor, mapid)"
+	},
+	"设置玩家跟随": {
+	  "prefix": "setfollowplayer",
+	  "description": "设置玩家跟随",
+	  "body": "setfollowplayer(actor, targetid, distance)"
+	},
+	"设置装备自定义属性": {
+	  "prefix": "changecustomitemabil",
+	  "description": "设置装备自定义属性",
+	  "body": "changecustomitemabil(actor, itemPos, group, attrPos, attrID, attrValue)"
+	},
+	"发送自定义颜色的文字信息": {
+	  "prefix": "sendnoticemsg",
+	  "description": "发送自定义颜色的文字信息",
+	  "body": "sendnoticemsg(player, fontcolor, backcolor, msg, model)"
+	},
+	"根据怪物ID获取怪物模板数据": {
+	  "prefix": "moninfo",
+	  "description": "根据怪物ID获取怪物模板数据",
+	  "body": "moninfo(id)"
+	},
+	"技能前触发": {
+	  "prefix": "onskillbegin",
+	  "description": "技能前触发",
+	  "body": "onskillbegin(actor, target, skillID, skillLV)"
+	},
+	"创建宠物": {
+	  "prefix": "addpet",
+	  "description": "创建宠物",
+	  "body": "addpet(actor, id)"
+	},
+	"在地图上放置物品": {
+	  "prefix": "throwitem",
+	  "description": "在地图上放置物品",
+	  "body": "throwitem(mapID, x, y, range, name, counttime, condition, superposition)"
+	},
+	"发送屏幕滚动信息": {
+	  "prefix": "sendmovemsg",
+	  "description": "发送屏幕滚动信息",
+	  "body": "sendmovemsg(player, model, fontcolor, outline, y, num, msg)"
+	},
+	"关联背包物品": {
+	  "prefix": "linkitembymakeindex",
+	  "description": "关联背包物品",
+	  "body": "linkitembymakeindex(actor, makeid)"
+	},
+	"删除文本指定行内容": {
+	  "prefix": "dellinetext",
+	  "description": "删除文本指定行内容",
+	  "body": "dellinetext(system, file, hang, type)"
+	},
+	"人物死亡装备掉落前触发": {
+	  "prefix": "checkdropuseitems",
+	  "description": "人物死亡装备掉落前触发",
+	  "body": "checkdropuseitems(actor, itempos, itemid)"
+	},
+	"获取地图范围内组队成员数量": {
+	  "prefix": "getmaprangegroupmember",
+	  "description": "获取地图范围内组队成员数量",
+	  "body": "getmaprangegroupmember(groupId, mapId, x, y, range)"
+	},
+	"获取物品/装备表中其他字段参数信息": {
+	  "prefix": "fieldvalue",
+	  "description": "获取物品/装备表中其他字段参数信息",
+	  "body": "fieldvalue(actor, sMsg)"
+	},
+	"释放技能": {
+	  "prefix": "castskill",
+	  "description": "释放技能",
+	  "body": "castskill(actor, skillid, skilllv, boMust, x, y, targetid, action)"
+	},
+	"遍历所有在线玩家": {
+	  "prefix": "getplaylist",
+	  "description": "遍历所有在线玩家",
+	  "body": "getplaylist()"
+	},
+	"设置角色性别": {
+	  "prefix": "changegender",
+	  "description": "设置角色性别",
+	  "body": "changegender(actor, sex)"
+	},
+	"获取buff自定义字符串值": {
+	  "prefix": "getbuffcustdata",
+	  "description": "获取buff自定义字符串值",
+	  "body": "getbuffcustdata(actor, buffid)"
+	},
+	"物品进背包触发": {
+	  "prefix": "addbag",
+	  "description": "物品进背包触发",
+	  "body": "addbag(actor, makeindex, itemid, count)"
+	},
+	"寻路到指定坐标": {
+	  "prefix": "gotonow",
+	  "description": "寻路到指定坐标",
+	  "body": "gotonow(actor, x, y, mapid, breakAutoFight)"
+	},
+	"玩家捡取任意物品前触发": {
+	  "prefix": "pickupitemfrontex",
+	  "description": "玩家捡取任意物品前触发",
+	  "body": "pickupitemfrontex(actor, itemID)"
+	},
+	"玩家扔掉任意物品后触发": {
+	  "prefix": "dropitemex",
+	  "description": "玩家扔掉任意物品后触发",
+	  "body": "dropitemex(actor, itemID, itemName)"
+	},
+	"获取/设置镜像地图剩余时间": {
+	  "prefix": "mirrormaptime",
+	  "description": "获取/设置镜像地图剩余时间",
+	  "body": "mirrormaptime(MapId, time)"
+	},
+	"获取机器人技能池技能": {
+	  "prefix": "dummyskillpool",
+	  "description": "获取机器人技能池技能",
+	  "body": "dummyskillpool(actor)"
+	},
+	"获取组队信息": {
+	  "prefix": "groupinfo",
+	  "description": "获取组队信息",
+	  "body": "groupinfo(info)"
+	},
+	"批量使用叠加消耗类型物品(只支持叠加物品)": {
+	  "prefix": "eatitem",
+	  "description": "批量使用叠加消耗类型物品(只支持叠加物品)",
+	  "body": "eatitem(player, name, count)"
+	},
+	"目标移除碰撞体": {
+	  "prefix": "removecrash",
+	  "description": "目标移除碰撞体",
+	  "body": "removecrash(actor, distance)"
+	},
+	"设置货币数量": {
+	  "prefix": "changemoney",
+	  "description": "设置货币数量",
+	  "body": "changemoney(actor, id, char, num)"
+	},
+	"邀请加入门派前触发": {
+	  "prefix": "inivitguild",
+	  "description": "邀请加入门派前触发",
+	  "body": "inivitguild(actor, guildId, guildName, targetId)"
+	},
+	"发送聊天框固顶信息": {
+	  "prefix": "sendtopchatboardmsg",
+	  "description": "发送聊天框固顶信息",
+	  "body": "sendtopchatboardmsg(player, model, fontcolor, backcolor, time, msg)"
+	},
+	"修改宝宝名字": {
+	  "prefix": "changeslavename",
+	  "description": "修改宝宝名字",
+	  "body": "changeslavename(actor, uid, newName, param)"
+	},
+	"设置虚拟体参数": {
+	  "prefix": "setmobenventinfo",
+	  "description": "设置虚拟体参数",
+	  "body": "setmobenventinfo(mapID, virtualObjID, operationType, param1, param2)"
+	},
+	"获取全部队伍ID": {
+	  "prefix": "getallgroupid",
+	  "description": "获取全部队伍ID",
+	  "body": "getallgroupid(param)"
+	},
+	"技能施法速度": {
+	  "prefix": "chgskillspeed",
+	  "description": "技能施法速度",
+	  "body": "chgskillspeed(player, skill, opt, speed)"
+	},
+	"获取装备对应宝石镶嵌数量": {
+	  "prefix": "getinlaycntbyidx",
+	  "description": "获取装备对应宝石镶嵌数量",
+	  "body": "getinlaycntbyidx(actor, equipPos_IDX)"
+	},
+	"通过物品唯一id删除物品": {
+	  "prefix": "delitembymakeindex",
+	  "description": "通过物品唯一id删除物品",
+	  "body": "delitembymakeindex(actor, makeindex, num)"
+	},
+	"设置角色职业": {
+	  "prefix": "changejob",
+	  "description": "设置角色职业",
+	  "body": "changejob(actor, job)"
+	},
+	"设置仓库扩展格子数": {
+	  "prefix": "changestorage",
+	  "description": "设置仓库扩展格子数",
+	  "body": "changestorage(actor, opt, value)"
+	},
+	"删除动态地图连接命令": {
+	  "prefix": "delmapgate",
+	  "description": "删除动态地图连接命令",
+	  "body": "delmapgate(connectName, mapID)"
+	},
+	"删除机器人技能池技能": {
+	  "prefix": "dummydelskill",
+	  "description": "删除机器人技能池技能",
+	  "body": "dummydelskill(actor, skillID)"
+	},
+	"检测地图定时器": {
+	  "prefix": "checkenvirtimer",
+	  "description": "检测地图定时器",
+	  "body": "checkenvirtimer(mapID, timerid, time, func)"
+	},
+	"删除任务触发": {
+	  "prefix": "deletetask",
+	  "description": "删除任务触发",
+	  "body": "deletetask(play, taskID)"
+	},
+	"清理地图上物品": {
+	  "prefix": "clearitemmap",
+	  "description": "清理地图上物品",
+	  "body": "clearitemmap(actor, map, x, y, range, name)"
+	},
+	"设置地图杀怪经验倍数": {
+	  "prefix": "mapkillmonexprate",
+	  "description": "设置地图杀怪经验倍数",
+	  "body": "mapkillmonexprate(play, MapId, much, time)"
+	},
+	"表格转换成字符串": {
+	  "prefix": "tbl2json",
+	  "description": "表格转换成字符串",
+	  "body": "tbl2json(tbl)"
+	},
+	"客户端显示提示框": {
+	  "prefix": "messagebox",
+	  "description": "客户端显示提示框",
+	  "body": "messagebox(actor, str, strFunc1, strFunc2)"
+	},
+	"获取角色职业": {
+	  "prefix": "job",
+	  "description": "获取角色职业",
+	  "body": "job(actor)"
+	},
+	"客户端操作气功修炼失败触发": {
+	  "prefix": "clientupqigongfailed",
+	  "description": "客户端操作气功修炼失败触发",
+	  "body": "clientupqigongfailed(actor, qiId, maxlv, clientLv, scripLv, equipLv)"
+	},
+	"设置足迹": {
+	  "prefix": "setmoveeff",
+	  "description": "设置足迹",
+	  "body": "setmoveeff(actor, effectID)"
+	},
+	"接取任务触发": {
+	  "prefix": "picktask",
+	  "description": "接取任务触发",
+	  "body": "picktask(play, taskID)"
+	},
+	"删除镜像地图": {
+	  "prefix": "delmirrormap",
+	  "description": "删除镜像地图",
+	  "body": "delmirrormap(MapId)"
+	},
+	"复活宠物": {
+	  "prefix": "realivepet",
+	  "description": "复活宠物",
+	  "body": "realivepet(actor, petMark)"
+	},
+	"穿戴装备": {
+	  "prefix": "takeon",
+	  "description": "穿戴装备",
+	  "body": "takeon(actor, type, name, pos)"
+	},
+	"获取好友列表": {
+	  "prefix": "getallfriendid",
+	  "description": "获取好友列表",
+	  "body": "getallfriendid(actor)"
+	},
+	"操作自定义变量": {
+	  "prefix": "sefcustvar",
+	  "description": "操作自定义变量",
+	  "body": "sefcustvar(type, varKey, varName, value)"
+	},
+	"宠物脱下装备": {
+	  "prefix": "pettakeoff",
+	  "description": "宠物脱下装备",
+	  "body": "pettakeoff(actor, petMark, itemPos)"
+	},
+	"设置门派成员贡献值": {
+	  "prefix": "setguildmemberexp",
+	  "description": "设置门派成员贡献值",
+	  "body": "setguildmemberexp(guild, actor, char, value)"
+	},
+	"获取背包未开启的格子数量": {
+	  "prefix": "extbagcloseitemcount",
+	  "description": "获取背包未开启的格子数量",
+	  "body": "extbagcloseitemcount(actor)"
+	},
+	"角色登录时间": {
+	  "prefix": "logintime",
+	  "description": "角色登录时间",
+	  "body": "logintime(actor)"
+	},
+	"气功重置后触发": {
+	  "prefix": "resetqigong",
+	  "description": "气功重置后触发",
+	  "body": "resetqigong(actor, id, lv)"
+	},
+	"掌门踢出门派成员前触发": {
+	  "prefix": "guildchiefdelmember",
+	  "description": "掌门踢出门派成员前触发",
+	  "body": "guildchiefdelmember(actor, target)"
+	},
+	"强制掉线/返回角色": {
+	  "prefix": "kick",
+	  "description": "强制掉线/返回角色",
+	  "body": "kick(actor)"
+	},
+	"获取技能信息": {
+	  "prefix": "getmagicinfo",
+	  "description": "获取技能信息",
+	  "body": "getmagicinfo(actor, skillid, type)"
+	},
+	"将物品唯一ID转换成道具表里对应的IDX物品": {
+	  "prefix": "changeitemindex",
+	  "description": "将物品唯一ID转换成道具表里对应的IDX物品",
+	  "body": "changeitemindex(actor, makeid, idx)"
+	},
+	"返回宠物状态": {
+	  "prefix": "getpetstatus",
+	  "description": "返回宠物状态",
+	  "body": "getpetstatus(actor, petMark)"
+	},
+	"删除技能": {
+	  "prefix": "delskill",
+	  "description": "删除技能",
+	  "body": "delskill(actor, skillid)"
+	},
+	"游戏面板调用": {
+	  "prefix": "openhyperlink",
+	  "description": "游戏面板调用",
+	  "body": "openhyperlink(actor, winIDX, wState)"
+	},
+	"设置物品剩余限时时间 位置 时间（秒）": {
+	  "prefix": "setitemcutdowntime",
+	  "description": "设置物品剩余限时时间 位置 时间（秒）",
+	  "body": "setitemcutdowntime(actor, pos, time)"
+	},
+	"每天第一次登录触发": {
+	  "prefix": "setday",
+	  "description": "每天第一次登录触发",
+	  "body": "setday(actor)"
+	},
+	"脱下装备": {
+	  "prefix": "takeoff",
+	  "description": "脱下装备",
+	  "body": "takeoff(actor, pos)"
+	},
+	"停止打killmobappoint指定的怪物": {
+	  "prefix": "stopautoattack",
+	  "description": "停止打killmobappoint指定的怪物",
+	  "body": "stopautoattack(player)"
+	},
+	"获取仇恨列表": {
+	  "prefix": "gettargetlist",
+	  "description": "获取仇恨列表",
+	  "body": "gettargetlist(actor)"
+	},
+	"将离线挂机角色踢下线": {
+	  "prefix": "tdummy",
+	  "description": "将离线挂机角色踢下线",
+	  "body": "tdummy(actor, mapID, level, num)"
+	},
+	" 删除好友成功触发": {
+	  "prefix": "delfriendself",
+	  "description": " 删除好友成功触发",
+	  "body": "delfriendself(actor, actor2)"
+	},
+	"商城显示触发(商城物品是否满足指定条件显示功能)": {
+	  "prefix": "canshowshopitem",
+	  "description": "商城显示触发(商城物品是否满足指定条件显示功能)",
+	  "body": "canshowshopitem(actor, param)"
+	},
+	"设置物品/宝石强化层数": {
+	  "prefix": "setuseritemstar",
+	  "description": "设置物品/宝石强化层数",
+	  "body": "setuseritemstar(actor, equipPos, char, value)"
+	},
+	"设置属性转换": {
+	  "prefix": "setattrconv",
+	  "description": "设置属性转换",
+	  "body": "setattrconv(actor, attrId, convAttrId, ratio)"
+	},
+	"游戏中打开网页": {
+	  "prefix": "openwebsite",
+	  "description": "游戏中打开网页",
+	  "body": "openwebsite(actor, url)"
+	},
+	"全服玩家提问触发": {
+	  "prefix": "sendquestmsg",
+	  "description": "全服玩家提问触发",
+	  "body": "sendquestmsg(func)"
+	},
+	"扣除物品": {
+	  "prefix": "takeitem",
+	  "description": "扣除物品",
+	  "body": "takeitem(play, itemData, ignoreJP)"
+	},
+	"设置对象相关信息": {
+	  "prefix": "settargetinfo",
+	  "description": "设置对象相关信息",
+	  "body": "settargetinfo(actor, strParam, param)"
+	},
+	"设置背包格子数量": {
+	  "prefix": "setbagcell",
+	  "description": "设置背包格子数量",
+	  "body": "setbagcell(actor, char, num)"
+	},
+	"刷新任务触发": {
+	  "prefix": "changetask",
+	  "description": "刷新任务触发",
+	  "body": "changetask(play, taskID)"
+	},
+	"人物自定义杀怪奖励计算触发": {
+	  "prefix": "custcalcgain",
+	  "description": "人物自定义杀怪奖励计算触发",
+	  "body": "custcalcgain(actor, monsterId, monsterIdx, exp, liLian, gold)"
+	},
+	"玩家登录触发": {
+	  "prefix": "login",
+	  "description": "玩家登录触发",
+	  "body": "login(actor)"
+	},
+	"脱下任意装备前触发": {
+	  "prefix": "takeoffbeforeex",
+	  "description": "脱下任意装备前触发",
+	  "body": "takeoffbeforeex(actor, itemid, pos)"
+	},
+	"保存自定义临时变量": {
+	  "prefix": "savehumvar",
+	  "description": "保存自定义临时变量",
+	  "body": "savehumvar(actor, str)"
+	},
+	"清空文本": {
+	  "prefix": "cleartextlist",
+	  "description": "清空文本",
+	  "body": "cleartextlist(system, file)"
+	},
+	"创建文本": {
+	  "prefix": "createfile",
+	  "description": "创建文本",
+	  "body": "createfile(path)"
+	},
+	"删除任务": {
+	  "prefix": "newdeletetask",
+	  "description": "删除任务",
+	  "body": "newdeletetask(play, nId)"
+	},
+	"指定技能替换": {
+	  "prefix": "scriptspellskill",
+	  "description": "指定技能替换",
+	  "body": "scriptspellskill(actor, skillId, newSkillId, time, count)"
+	},
+	"退出门派触发": {
+	  "prefix": "guilddelmember",
+	  "description": "退出门派触发",
+	  "body": "guilddelmember(actor)"
+	},
+	"删除虚拟体": {
+	  "prefix": "delenvent",
+	  "description": "删除虚拟体",
+	  "body": "delenvent(map, delSignal)"
+	},
+	"屏幕任意坐标发送公告信息": {
+	  "prefix": "sendcustommsg",
+	  "description": "屏幕任意坐标发送公告信息",
+	  "body": "sendcustommsg(player, model, msg, frontcolor, backcolor, x, y)"
+	},
+	"玩家仍掉任意物品前触发": {
+	  "prefix": "dropitemfrontex",
+	  "description": "玩家仍掉任意物品前触发",
+	  "body": "dropitemfrontex(actor, itemID)"
+	},
+	"获取属性位置(0-29)绑定的属性ID或值": {
+	  "prefix": "itemattex",
+	  "description": "获取属性位置(0-29)绑定的属性ID或值",
+	  "body": "itemattex(actor, str)"
+	},
+	"创建门派": {
+	  "prefix": "addguild",
+	  "description": "创建门派",
+	  "body": "addguild(actor, name, notice, sysobj)"
+	},
+	"设置自定义玩家数据（JSON格式）": {
+	  "prefix": "setplayercustjosndata",
+	  "description": "设置自定义玩家数据（JSON格式）",
+	  "body": "setplayercustjosndata(actor, key, value)"
+	},
+	"宠物穿戴装备": {
+	  "prefix": "pettakeon",
+	  "description": "宠物穿戴装备",
+	  "body": "pettakeon(actor, petMark, itemPos, makeIndex)"
+	},
+	"删除宝石": {
+	  "prefix": "clearinlay",
+	  "description": "删除宝石",
+	  "body": "clearinlay(actor, pos)"
+	},
+	"创建机器人": {
+	  "prefix": "createdummyobj",
+	  "description": "创建机器人",
+	  "body": "createdummyobj(mapID, name, nX, nY, actor)"
+	},
+	"摆摊前触发": {
+	  "prefix": "canstallitem",
+	  "description": "摆摊前触发",
+	  "body": "canstallitem(actor, idx, makeIndex, moneyId, price, num)"
+	},
+	"创建队伍前触发": {
+	  "prefix": "startgroup",
+	  "description": "创建队伍前触发",
+	  "body": "startgroup(actor)"
+	},
+	"检测BUFF": {
+	  "prefix": "hasbuff",
+	  "description": "检测BUFF",
+	  "body": "hasbuff(actor, buffid)"
+	},
+	"获取服务器名字": {
+	  "prefix": "servername",
+	  "description": "获取服务器名字",
+	  "body": "servername(actor)"
+	},
+	"给物品": {
+	  "prefix": "giveitem",
+	  "description": "给物品",
+	  "body": "giveitem(actor, item)"
+	},
+	"获取背包指定类型的道具格子数": {
+	  "prefix": "itemtypecell",
+	  "description": "获取背包指定类型的道具格子数",
+	  "body": "itemtypecell(actor, itemType)"
+	}
+  }
+  

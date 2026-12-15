@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="500,580">
+  <controller name="additem" exported="true" pages="0,关闭选择框,1,打开选择装备框,2,打开选择幸运符框,3,打开选择提升道具框" selected="0"/>
+  <displayList>
+    <image id="n40_8v8x" name="n40" src="izp3d" fileName="Images/04duanzao/03.png" xy="77,31"/>
+    <image id="n41_8v8x" name="n41" src="izp3e" fileName="Images/04duanzao/012.png" xy="146,91"/>
+    <component id="n42_8v8x" name="xzequip" src="s04x13" fileName="Components/duanzao/item_select3.xml" xy="208,156" controller="c1,9,c3,0"/>
+    <component id="n43_8v8x" name="xzqhitem1" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="208,20" controller="c1,8,c3,3">
+      <gearDisplay controller="additem" pages="0,1,2,3"/>
+    </component>
+    <component id="n44_8v8x" name="xzitem1" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="211,323" controller="c3,1">
+      <gearDisplay controller="additem" pages="0,1,2,3"/>
+    </component>
+    <text id="n46_8v8x" name="costfont2" xy="153,458" pivot="0,1" size="226,26" fontSize="18" color="#fcf1bf" autoSize="none" text="消耗：             1000"/>
+    <component id="n47_8v8x" name="costitem1" src="u13q2" fileName="Icons/CommonItem.xml" pkg="st7dgeqq" xy="210,460" size="27,27" visible="false"/>
+    <text id="n49_8v8x" name="costfont3" xy="140,243" pivot="0,1" size="226,26" fontSize="18" color="#00ff00" align="center" autoSize="none" strokeColor="#000000" text="成功率加成：0%"/>
+    <text id="n50_8v8x" name="costfont4" xy="115,276" pivot="0,1" size="277,26" fontSize="18" color="#ff0000" align="center" autoSize="none" strokeColor="#000000" text=""/>
+    <text id="n53_8v8x" name="costfont1" xy="157,426" pivot="0,1" size="227,26" fontSize="18" color="#fcf1bf" autoSize="none" text="使用50元宝提升成功率"/>
+    <component id="n54_8v8x" name="ischeck" src="izp3j" fileName="Components/tongyong/checkBox.xml" xy="114,422"/>
+    <component id="n57_qhre" name="chk_reinsert" src="izp3j" fileName="Components/tongyong/checkBox.xml" xy="17,332"/>
+    <text id="n58_qhre" name="font_reinsert" xy="53,335" size="100,26" fontSize="16" color="#fcf1bf" autoSize="none" text="重新放入"/>
+    <component id="n55_8v8x" name="qhbtn" src="izp3l" fileName="Components/tongyong/fangbtn.xml" xy="272,510" size="159,53">
+      <Button title="合 成"/>
+    </component>
+    <component id="n56_8v8x" name="btn_clear" src="izp3n" fileName="Components/tongyong/Bbtnlv.xml" xy="80,510">
+      <Button title="取 消"/>
+    </component>
+  </displayList>
+</component>

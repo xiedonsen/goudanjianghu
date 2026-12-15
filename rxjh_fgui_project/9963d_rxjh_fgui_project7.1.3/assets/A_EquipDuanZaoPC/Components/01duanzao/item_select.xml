@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="40,40">
+  <controller name="c2" exported="true" pages="0,未选择装备,1,已选择装备" selected="0"/>
+  <controller name="c1" exported="true" pages="0,装备选择器,3,幸运符选择器,5,提升材料,6,材料左,7,材料右,8,材料上" selected="3"/>
+  <controller name="c3" autoRadioGroupDepth="true" exported="true" pages="0,,1,,2,,5,,6,,9,,10," selected="4">
+    <remark page="0" value="默认空"/>
+    <remark page="1" value="合成石"/>
+    <remark page="2" value="赋予石"/>
+    <remark page="3" value="装备"/>
+    <remark page="4" value="强化石"/>
+    <remark page="5" value="幸运符"/>
+    <remark page="6" value="提升"/>
+  </controller>
+  <displayList>
+    <image id="n12_8v8x" name="n12" src="8v8xz" fileName="Images/01duanzao/08.png" xy="-9,-9">
+      <gearDisplay controller="c1" pages="5"/>
+    </image>
+    <image id="n13_8v8x" name="n13" src="8v8xz" fileName="Images/01duanzao/08.png" xy="-5,-9" flip="hz">
+      <gearDisplay controller="c1" pages="3"/>
+    </image>
+    <image id="n14_8v8x" name="n14" src="8v8x1c" fileName="Images/01duanzao/06.png" xy="-7,-6">
+      <gearDisplay controller="c1" pages="6"/>
+    </image>
+    <image id="n15_8v8x" name="n15" src="8v8x1c" fileName="Images/01duanzao/06.png" xy="-15,-5" flip="hz">
+      <gearDisplay controller="c1" pages="7"/>
+    </image>
+    <image id="n16_8v8x" name="n16" src="8v8x1c" fileName="Images/01duanzao/06.png" xy="49,-6" rotation="90">
+      <gearDisplay controller="c1" pages="8"/>
+    </image>
+    <image id="n17_s04x" name="n17" src="nph5t" fileName="Images/newimg/010.png" xy="-11,-12">
+      <gearDisplay controller="c1" pages="0"/>
+    </image>
+    <text id="n9_ix5u" name="n9" xy="-4,5" size="49,22" font="SimHei" fontSize="14" color="#ddc463" align="center" vAlign="middle" strokeColor="#080601" strokeSize="2" text="强化石">
+      <gearXY controller="c1" pages="0,3,5,6,7,8" values="-4,4|-4,6|-4,6|-4,5|-3,5|0,8"/>
+      <gearSize controller="c1" pages="0,3,6,7,8" values="46,22,1,1|50,22,1,1|49,22,1,1|47,22,1,1|48,22,1,1" default="40,19,1,1"/>
+      <gearColor controller="c3" pages="1,2,5,6" values="#ddc463,#080601|#ddc463,#080601|#ffffff,#4b524a|#ddc463,#080601" default="#dd9763,#080400"/>
+      <gearText controller="c3" pages="0,1,2,5,9,10" values="|合成石|赋予石|装备|幸运符|提升" default="强化石"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n5_o4l6" name="itemRoot" src="ix5u1" fileName="Components/01duanzao/itemRoot.xml" xy="19,18" pivot="0.5,0.5" anchor="true" size="30,30">
+      <gearXY controller="c1" pages="0,6,7,8" values="19,16|19,18|19,18|22,19" default="20,20"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </component>
+    <graph id="n7_li7p" name="shan_di" xy="0,-1" size="40,40" visible="false" alpha="0.72" type="rect" fillColor="#ff724cdd">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n8_vles" name="num" xy="1,23" size="37,16" fontSize="10" color="#00ff00" align="right" autoSize="none" autoClearText="true" text="">
+      <relation target="" sidePair="right-right,bottom-bottom"/>
+    </text>
+  </displayList>
+</component>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="17,31" extention="Label">
+  <displayList>
+    <image id="n2_udpo" name="n2" src="udpo7" fileName="Images/05.png" xy="0,0"/>
+    <loader id="n1_udpo" name="icon" xy="0,0" size="17,31" url="ui://np2le5vgudpog" clearOnPublish="true">
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+  </displayList>
+</component>

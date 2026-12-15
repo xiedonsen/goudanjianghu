@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="fgihxfye">
+  <resources>
+    <image id="ler347" name="close_yuan.png" path="/Images/0tongyong/" exported="true"/>
+    <component id="ler348" name="closebtn_yuan.xml" path="/Components/tongyong/" exported="true"/>
+    <image id="ler34b" name="page_lv2.png" path="/Images/0tongyong/" exported="true" scale="9grid" scale9grid="19,10,38,20"/>
+    <image id="ler34j" name="rightbg.png" path="/Images/04duanzao/" exported="true"/>
+    <image id="ler34k" name="kuangdi1.png" path="/Images/04duanzao/" exported="true"/>
+    <image id="ler34p" name="jia2.png" path="/Images/04duanzao/" exported="true"/>
+    <image id="ler34q" name="kuangdi2.png" path="/Images/04duanzao/" exported="true" scale="9grid" scale9grid="8,8,16,16" duplicatePadding="true"/>
+    <image id="ih0u1s" name="btn_zong.png" path="/Images/0tongyong/" exported="true"/>
+    <image id="ih0u2l" name="srbbg.png" path="/Images/0tongyong/" exported="true" scale="9grid" scale9grid="28,20,56,40" duplicatePadding="true"/>
+    <component id="ijnx4w" name="tybtn1.xml" path="/Components/tongyong/" exported="true"/>
+    <image id="ijnx4x" name="pagerilv2.png" path="/Images/0tongyong/" exported="true"/>
+    <image id="ijnx4y" name="pagerilv1.png" path="/Images/0tongyong/" exported="true"/>
+    <component id="ijnx4z" name="page_rightlv.xml" path="/Components/tongyong/" exported="true"/>
+    <component id="ger552" name="itemkuang2.xml" path="/Components/tongyong/" exported="true"/>
+    <component id="ger553" name="itemRoot.xml" path="/Components/tongyong/" exported="true"/>
+    <image id="o4l657" name="wenhao.png" path="/Images/0tongyong/" exported="true"/>
+    <component id="o4l658" name="btn_wenhao.xml" path="/Components/tongyong/" exported="true"/>
+    <component id="o4l659" name="additempanl.xml" path="/Components/zhizhao/" exported="true"/>
+    <image id="o4l65a" name="pzkuang_zi.png" path="/Images/0tongyong/" exported="true"/>
+    <image id="o4l65c" name="xxdi2.png" path="/Images/0tongyong/" exported="true" scale="9grid" scale9grid="59,22,118,44" duplicatePadding="true"/>
+    <image id="o4l65e" name="tipsdi.png" path="/Images/0tongyong/" exported="true" scale="9grid" scale9grid="13,13,26,26" duplicatePadding="true"/>
+    <image id="o4l65h" name="xzkuang9.png" path="/Images/0tongyong/" exported="true" scale="9grid" scale9grid="16,16,32,32" duplicatePadding="true"/>
+    <component id="l4xxak" name="tips.xml" path="/Components/duanzao/" exported="true"/>
+    <component id="ngzbbp" name="infoScro.xml" path="/Components/duanzao/" exported="true"/>
+    <image id="fovl62" name="zshuawen.png" path="/Images/zhizhao/" exported="true"/>
+    <image id="fovl63" name="jiantou.png" path="/Images/zhizhao/" exported="true"/>
+    <image id="fovl64" name="huawen.png" path="/Images/zhizhao/" exported="true"/>
+    <image id="fovl66" name="xiaanniu.png" path="/Images/zhizhao/" exported="true"/>
+    <image id="fovl69" name="di.png" path="/Images/zhizhao/" exported="true" scale="9grid" scale9grid="6,10,12,20"/>
+    <image id="fovl6j" name="anniu.png" path="/Images/zhizhao/" exported="true" scale="9grid" scale9grid="29,14,58,28" duplicatePadding="true" disableTrim="true"/>
+    <component id="fovl6k" name="pagebtn_lv.xml" path="/Components/zhizhao/" exported="true"/>
+    <component id="fovl6l" name="MakeSystem.xml" path="/" exported="true"/>
+    <component id="fovl6m" name="dazhao.xml" path="/Components/zhizhao/" exported="true"/>
+    <image id="fovl6n" name="xldi.png" path="/Images/zhizhao/" exported="true" scale="9grid" scale9grid="11,20,22,40"/>
+    <component id="fovl6o" name="additembtn.xml" path="/Components/zhizhao/" exported="true"/>
+    <image id="fovl6p" name="suo.png" path="/Images/zhizhao/" exported="true"/>
+    <component id="fovl6r" name="item_select.xml" path="/Components/zhizhao/" exported="true"/>
+    <component id="fovl6s" name="maxbtn.xml" path="/Components/zhizhao/" exported="true"/>
+    <component id="s9up6t" name="pagebtn_lv2.xml" path="/Components/zhizhao/" exported="true"/>
+    <component id="s9up6v" name="bag_item2.xml" path="/Components/tongyong/" exported="true"/>
+    <image id="ix4b6w" name="gxhddi.png" path="/Images/0tongyong/" exported="true"/>
+    <image id="ix4b6x" name="gxhd.png" path="/Images/0tongyong/" exported="true"/>
+    <component id="ix4b6y" name="gxhdpanl.xml" path="/Components/zhizhao/" exported="true"/>
+    <component id="egru78" name="kongbg.xml" path="/Components/tongyong/" exported="true"/>
+    <component id="jq787b" name="ScrollText.xml" path="/Components/zhizhao/" exported="true"/>
+    <image id="lzlzbq" name="01.png" path="/Images/04duanzao/" exported="true"/>
+    <image id="lzlzbr" name="imgbtn2.png" path="/Images/0tongyong/"/>
+    <image id="lzlzbs" name="jindutiao2.png" path="/Images/0tongyong/"/>
+    <image id="lzlzbt" name="liebiao.png" path="/Images/0tongyong/"/>
+    <image id="lzlzbu" name="namedi.png" path="/Images/0tongyong/"/>
+    <image id="lzlzbv" name="page_lv1.png" path="/Images/0tongyong/"/>
+    <image id="lzlzbw" name="richang.png" path="/Images/0tongyong/"/>
+    <image id="lzlzbx" name="shezhi.png" path="/Images/0tongyong/"/>
+    <image id="lzlzby" name="sousuo.png" path="/Images/0tongyong/"/>
+    <image id="lzlzbz" name="task_btn.png" path="/Images/0tongyong/"/>
+    <image id="lzlzc0" name="task_di1.png" path="/Images/0tongyong/"/>
+    <image id="lzlzc1" name="task_di2.png" path="/Images/0tongyong/"/>
+    <image id="lzlzc2" name="tip_kuang1.png" path="/Images/0tongyong/"/>
+    <image id="lzlzc3" name="tishidi.png" path="/Images/0tongyong/"/>
+    <image id="lzlzc4" name="tisp_2.png" path="/Images/0tongyong/"/>
+    <image id="lzlzc5" name="xiangqing.png" path="/Images/0tongyong/"/>
+    <image id="lzlzc6" name="xing)liang.png" path="/Images/0tongyong/"/>
+    <image id="lzlzc7" name="xing_hui.png" path="/Images/0tongyong/"/>
+    <image id="lzlzc8" name="xuanshang.png" path="/Images/0tongyong/"/>
+    <image id="lzlzc9" name="xxdi1.png" path="/Images/0tongyong/"/>
+    <image id="lzlzca" name="xzgou.png" path="/Images/0tongyong/"/>
+    <image id="lzlzcb" name="xzkuang8.png" path="/Images/0tongyong/"/>
+    <image id="lzlzcc" name="ylq.png" path="/Images/0tongyong/"/>
+    <image id="lzlzcd" name="yuandi.png" path="/Images/0tongyong/"/>
+    <image id="lzlzce" name="yuandi2.png" path="/Images/0tongyong/"/>
+    <image id="lzlzcf" name="ywc.png" path="/Images/0tongyong/"/>
+    <image id="lzlzcg" name="ywc2.png" path="/Images/0tongyong/"/>
+    <image id="lzlzch" name="zhixian.png" path="/Images/0tongyong/"/>
+    <image id="lzlzci" name="imgbtn1.png" path="/Images/0tongyong/"/>
+    <image id="lzlzcj" name="icon_hei_bg.png" path="/Images/0tongyong/"/>
+    <image id="lzlzck" name="huawen2.png" path="/Images/0tongyong/"/>
+    <image id="lzlzcl" name="huawen1.png" path="/Images/0tongyong/"/>
+    <image id="lzlzcm" name="011.png" path="/Images/04duanzao/" exported="true"/>
+    <image id="lzlzcn" name="012.png" path="/Images/04duanzao/" exported="true"/>
+    <image id="lzlzco" name="015.png" path="/Images/04duanzao/" exported="true"/>
+    <image id="lzlzcp" name="03.png" path="/Images/04duanzao/" exported="true"/>
+    <image id="lzlzcq" name="04.png" path="/Images/04duanzao/" exported="true"/>
+    <image id="lzlzcr" name="07.png" path="/Images/04duanzao/" exported="true"/>
+    <image id="lzlzcs" name="09.png" path="/Images/04duanzao/" exported="true"/>
+    <image id="lzlzct" name="checkbox_icon.png" path="/Images/04duanzao/"/>
+    <image id="lzlzcu" name="cost1.png" path="/Images/04duanzao/"/>
+    <image id="lzlzcv" name="cost2.png" path="/Images/04duanzao/"/>
+    <image id="lzlzcw" name="gou.png" path="/Images/04duanzao/"/>
+    <image id="lzlzcx" name="icon_item_select.png" path="/Images/04duanzao/"/>
+    <image id="lzlzcy" name="jia1.png" path="/Images/04duanzao/"/>
+    <image id="lzlzcz" name="zhuanzhi.png" path="/Images/0tongyong/"/>
+    <image id="lzlzd0" name="bg-1.png" path="/Images/0tongyong/"/>
+    <image id="lzlzd1" name="bg_hong.png" path="/Images/0tongyong/"/>
+    <image id="lzlzd2" name="bg_lv2.png" path="/Images/0tongyong/"/>
+    <image id="lzlzd3" name="btnhong1.png" path="/Images/0tongyong/"/>
+    <image id="lzlzd4" name="btnhong2.png" path="/Images/0tongyong/"/>
+    <image id="lzlzd5" name="btn_hong.png" path="/Images/0tongyong/"/>
+    <image id="lzlzd6" name="btn_hui.png" path="/Images/0tongyong/"/>
+    <image id="lzlzd7" name="btn_lv.png" path="/Images/0tongyong/"/>
+    <image id="lzlzd8" name="chakan.png" path="/Images/0tongyong/"/>
+    <image id="lzlzd9" name="complete.png" path="/Images/0tongyong/"/>
+    <image id="lzlzda" name="di1.png" path="/Images/0tongyong/"/>
+    <image id="lzlzdb" name="di_lv.png" path="/Images/0tongyong/"/>
+    <image id="lzlzdc" name="fenjiexian.png" path="/Images/0tongyong/"/>
+    <image id="lzlzdd" name="frame_0.png" path="/Images/0tongyong/"/>
+    <image id="lzlzde" name="bgliang.png" path="/Images/0tongyong/"/>
+    <image id="lzlzdf" name="zhuxian.png" path="/Images/0tongyong/"/>
+    <image id="ih0u1u" name="btn_lv.png" path="/Images/0tongyong/" exported="true" scale="9grid" scale9grid="39,13,78,26"/>
+    <image id="ih0u1y" name="btn_hong.png" path="/Images/0tongyong/" exported="true"/>
+    <image id="km0sa9" name="huawen1.png" path="/Images/0tongyong/" exported="true"/>
+    <image id="km0saa" name="huawen2.png" path="/Images/0tongyong/" exported="true"/>
+    <component id="wgst5q" name="fangbtn.xml" path="/Components/tongyong/" exported="true"/>
+    <component id="wgst5v" name="Bbtnlv.xml" path="/Components/tongyong/" exported="true"/>
+    <component id="p6qfap" name="BossFuBenPanl.xml" path="/" exported="true"/>
+    <image id="p6qfar" name="添加.png" path="/Images/05boss/" exported="true"/>
+    <image id="p6qfas" name="头像底.png" path="/Images/05boss/" exported="true"/>
+    <image id="p6qfat" name="头像底-未选中.png" path="/Images/05boss/" exported="true" scale="9grid" scale9grid="11,24,22,48"/>
+    <image id="p6qfau" name="头像底-选中.png" path="/Images/05boss/" exported="true" scale="9grid" scale9grid="16,24,32,48"/>
+    <image id="p6qfav" name="小页签.png" path="/Images/05boss/" exported="true"/>
+    <image id="p6qfaw" name="小页签-未选中.png" path="/Images/05boss/" exported="true"/>
+    <image id="p6qfax" name="BOSS框底.png" path="/Images/05boss/" exported="true"/>
+    <image id="p6qfay" name="BOSS小框底.png" path="/Images/05boss/" exported="true"/>
+    <image id="p6qfb0" name="按钮.png" path="/Images/05boss/" exported="true"/>
+    <image id="p6qfb1" name="爆率较低.png" path="/Images/05boss/" exported="true"/>
+    <image id="p6qfb2" name="爆率较高.png" path="/Images/05boss/" exported="true"/>
+    <image id="p6qfb3" name="内容底.png" path="/Images/05boss/" exported="true" scale="9grid" scale9grid="30,30,60,60"/>
+    <component id="p6qfb6" name="leftitem.xml" path="/Components/05boss/" exported="true"/>
+    <component id="p6qfb7" name="show_head.xml" path="/Components/05boss/" exported="true"/>
+    <image id="o2inb8" name="BOSS血条底1.png" path="/Images/05boss/" exported="true"/>
+    <image id="o2inba" name="BOSS血条底.png" path="/Images/05boss/" exported="true"/>
+    <component id="o2inbc" name="page_tanchuang.xml" path="/Components/Tip/" exported="true"/>
+    <component id="o2inbd" name="btn_jia.xml" path="/Components/05boss/" exported="true"/>
+    <component id="o2inbg" name="BossFuBenLeftPanl-old.xml" path="/Components/05boss/" exported="true"/>
+    <image id="o2inbh" name="返回.png" path="/Images/05boss/" exported="true"/>
+    <component id="o2inbi" name="btn_fanhui.xml" path="/Components/05boss/" exported="true"/>
+    <component id="gfvliz" name="BossFuBenLeftPanl.xml" path="/" exported="true"/>
+    <component id="k9rfj4" name="BossFuBenLeftPanl.xml" path="/Components/05boss/" exported="true"/>
+    <component id="lzlzj5" name="page_tanchuang.xml" path="/Components/05boss/" exported="true"/>
+  </resources>
+  <publish name="Apanl"/>
+</packageDescription>

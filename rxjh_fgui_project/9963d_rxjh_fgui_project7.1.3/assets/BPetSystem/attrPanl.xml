@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="274,590">
+  <controller name="isActive" pages="0,,1," selected="1">
+    <remark page="0" value="未激活"/>
+    <remark page="1" value="已激活"/>
+  </controller>
+  <displayList>
+    <image id="n56_jait" name="n56" src="ehov7n" fileName="Images/半透内容底.png" xy="0,0" size="274,220"/>
+    <list id="n24_kdof" name="attrlist" xy="-1,71" size="274,145" overflow="scroll" margin="2,0,5,0" defaultItem="ui://bphbjao2kdof38" autoClearItems="true">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <image id="n23_kdof" name="n23" src="s45r47" fileName="Images/newattr/011.png" xy="13,17">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n28_kdof" name="n28" xy="85,21" pivot="0.5,0.5" size="92,32" font="SimHei" fontSize="22" color="#ffff00" align="center" text="当前属性">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <image id="n55_jait" name="n55" src="ehov7n" fileName="Images/半透内容底.png" xy="1,226" size="274,365" group="n36_owf4"/>
+    <image id="n27_kdof" name="n27" src="s45r47" fileName="Images/newattr/011.png" xy="9,258" size="235,39" group="n36_owf4">
+      <gearDisplay controller="isActive" pages="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n29_kdof" name="n29" xy="92,263" pivot="0.5,0.5" size="70,32" group="n36_owf4" font="SimHei" fontSize="22" color="#ffff00" align="center" text="未拥有">
+      <gearDisplay controller="isActive" pages=""/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n35_h8of" name="jhItem" src="h8of6h" fileName="Components/shuxing/jhItem.xml" xy="0,346" size="274,80" group="n36_owf4">
+      <gearDisplay controller="isActive" pages="0"/>
+    </component>
+    <group id="n36_owf4" name="n36" xy="0,226" size="275,365" advanced="true">
+      <gearDisplay controller="isActive" pages="0"/>
+    </group>
+    <image id="n53_jait" name="n53" src="ehov7n" fileName="Images/半透内容底.png" xy="0,229" size="274,217" group="n37_owf4"/>
+    <component id="n45_jait" name="btn_wyls" src="ehov7r" fileName="wybtn.xml" xy="86,380" size="100,36" group="n37_owf4">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <Button title="喂养"/>
+    </component>
+    <list id="n47_jait" name="itemlist" xy="7,254" pivot="0.5,0.5" size="259,66" group="n37_owf4" layout="row" overflow="scroll" scroll="horizontal" margin="0,0,10,10" colGap="10" defaultItem="ui://bphbjao2uaxw7u" align="center" vAlign="middle" autoClearItems="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <component id="n48_jait" name="expPro" src="kdof3b" fileName="Components/shuxing/ProgressBar.xml" xy="119,342" size="140,22" group="n37_owf4">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <ProgressBar value="100" max="200"/>
+    </component>
+    <text id="n49_jait" name="n49" xy="8,340" size="87,24" group="n37_owf4" font="SimHei" fontSize="16" color="#ffff00" autoSize="none" text="忠诚度：">
+      <gearDisplay controller="isActive" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <image id="n54_jait" name="n54" src="ehov7n" fileName="Images/半透内容底.png" xy="0,453" size="274,136" group="n37_owf4">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n34_kdof" name="n34" xy="8,475" size="87,24" group="n37_owf4" font="SimHei" fontSize="16" color="#ffff00" autoSize="none" text="等级：1">
+      <gearDisplay controller="isActive" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n33_kdof" name="n33" src="kdof3b" fileName="Components/shuxing/ProgressBar.xml" xy="119,475" size="140,22" group="n37_owf4">
+      <gearDisplay controller="isActive" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <ProgressBar value="80" max="100"/>
+    </component>
+    <component id="n41_j9zz" name="btn_autoRecall" src="arc79a" fileName="Components/autoRecallCheck.xml" xy="88,528" size="32,32" group="n37_owf4"/>
+    <text id="n44_j9zz" name="n44" xy="8,532" size="87,24" group="n37_owf4" font="SimHei" fontSize="16" color="#ffff00" autoSize="none" text="自动召唤">
+      <gearDisplay controller="isActive" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <group id="n37_owf4" name="n37" xy="0,229" size="274,360" advanced="true">
+      <gearDisplay controller="isActive" pages="1"/>
+    </group>
+  </displayList>
+</component>

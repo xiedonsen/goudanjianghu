@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="246,22" extention="ProgressBar">
+  <displayList>
+    <image id="n0_myqz" name="n0" src="s45r46" fileName="Images/newattr/012.png" xy="-9,0" size="264,22">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n1_myqz" name="bar" src="s45r45" fileName="Images/newattr/013.png" xy="1,3" size="244,16">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <text id="n2_owf4" name="n2" xy="0,0" size="246,22" fontSize="14" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="0/100">
+      <relation target="" sidePair="width-width,height-height"/>
+    </text>
+  </displayList>
+  <ProgressBar/>
+</component>

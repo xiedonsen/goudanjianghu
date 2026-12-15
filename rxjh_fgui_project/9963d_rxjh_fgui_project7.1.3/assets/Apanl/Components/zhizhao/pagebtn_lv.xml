@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="200,56" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <controller name="expanded" pages="0,折叠,1,散开" selected="0"/>
+  <controller name="isHasChild" pages="0,有,1,无" selected="0"/>
+  <displayList>
+    <image id="n0_fovl" name="n0" src="fovl6j" fileName="Images/zhizhao/anniu.png" xy="0,0" size="200,56">
+      <gearDisplay controller="button" pages="0,2"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n1_fovl" name="n1" src="fovl6j" fileName="Images/zhizhao/anniu.png" xy="0,0" size="200,56">
+      <gearDisplay controller="button" pages="1,3"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n14_jq78" name="n14" src="ler34b" fileName="Images/0tongyong/page_lv2.png" xy="0,0" size="200,56"/>
+    <image id="n3_s9up" name="img_array" src="lxrgv51" fileName="image/arrow.png" pkg="st7dgeqq" xy="149,17" flip="vt">
+      <gearDisplay controller="expanded" pages="1"/>
+      <gearDisplay2 controller="isHasChild" pages="0" condition="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n4_s9up" name="img_array_" src="lxrgv51" fileName="image/arrow.png" pkg="st7dgeqq" xy="149,17">
+      <gearDisplay controller="expanded" pages="0"/>
+      <gearDisplay2 controller="isHasChild" pages="0" condition="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n7_jq78" name="name" xy="30,10" size="120,35" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" text=""/>
+  </displayList>
+  <Button mode="Radio" downEffect="dark" downEffectValue="0.8"/>
+</component>

@@ -1,0 +1,48 @@
+local config = { 
+	[1] = { 
+		idx=1,
+		UpgradeLv=6,
+		Arch_Effect=416011,
+		Spear_Effect=415001,
+		Doctor_Effect=414011,
+		Knife_Effect=412011,
+		Sword_Effect=413011,
+	},
+	[2] = { 
+		idx=2,
+		UpgradeLv=7,
+		Arch_Effect=416012,
+		Spear_Effect=415002,
+		Doctor_Effect=414012,
+		Knife_Effect=412012,
+		Sword_Effect=413012,
+	},
+	[3] = { 
+		idx=3,
+		UpgradeLv=8,
+		Arch_Effect=416013,
+		Spear_Effect=415003,
+		Doctor_Effect=414013,
+		Knife_Effect=412013,
+		Sword_Effect=413013,
+	},
+	[4] = { 
+		idx=4,
+		UpgradeLv=9,
+		Arch_Effect=416014,
+		Spear_Effect=415004,
+		Doctor_Effect=414014,
+		Knife_Effect=412014,
+		Sword_Effect=413014,
+	},
+	[5] = { 
+		idx=5,
+		UpgradeLv=10,
+		Arch_Effect=416015,
+		Spear_Effect=415005,
+		Doctor_Effect=414015,
+		Knife_Effect=412015,
+		Sword_Effect=413015,
+	},
+}
+return config

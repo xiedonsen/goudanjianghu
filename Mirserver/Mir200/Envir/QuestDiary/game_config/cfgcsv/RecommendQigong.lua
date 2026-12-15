@@ -1,0 +1,111 @@
+local config = { 
+	[10003] = { 
+		idx=10003,
+		level=10,
+		Weight=1,
+		job=1,
+	},
+	[10006] = { 
+		idx=10006,
+		level=7,
+		Weight=2,
+		job=1,
+	},
+	[10009] = { 
+		idx=10009,
+		level=3,
+		Weight=3,
+		job=1,
+	},
+	[20002] = { 
+		idx=20002,
+		level=10,
+		Weight=1,
+		job=2,
+	},
+	[20004] = { 
+		idx=20004,
+		level=8,
+		Weight=2,
+		job=2,
+	},
+	[20007] = { 
+		idx=20007,
+		level=7,
+		Weight=3,
+		job=2,
+	},
+	[30004] = { 
+		idx=30004,
+		level=10,
+		Weight=1,
+		job=3,
+	},
+	[30007] = { 
+		idx=30007,
+		level=6,
+		Weight=2,
+		job=3,
+	},
+	[30010] = { 
+		idx=30010,
+		level=4,
+		Weight=3,
+		job=3,
+	},
+	[40006] = { 
+		idx=40006,
+		level=10,
+		Weight=1,
+		job=4,
+	},
+	[40009] = { 
+		idx=40009,
+		level=5,
+		Weight=2,
+		job=4,
+	},
+	[40011] = { 
+		idx=40011,
+		level=5,
+		Weight=3,
+		job=4,
+	},
+	[50006] = { 
+		idx=50006,
+		level=9,
+		Weight=1,
+		job=5,
+	},
+	[50009] = { 
+		idx=50009,
+		level=8,
+		Weight=2,
+		job=5,
+	},
+	[50011] = { 
+		idx=50011,
+		level=7,
+		Weight=3,
+		job=5,
+	},
+	[60003] = { 
+		idx=60003,
+		level=8,
+		Weight=1,
+		job=6,
+	},
+	[60006] = { 
+		idx=60006,
+		level=8,
+		Weight=2,
+		job=6,
+	},
+	[60009] = { 
+		idx=60009,
+		level=8,
+		Weight=3,
+		job=6,
+	},
+}
+return config

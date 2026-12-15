@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="53,72" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n0_eoqr" name="n0" src="eoqr2p" fileName="images/marriage/chuansong.png" xy="0,0">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <component id="n2_hrzv" name="cdmask" src="hrzv4k" fileName="Components/common/cdmask.xml" xy="0,0"/>
+  </displayList>
+  <Button/>
+</component>

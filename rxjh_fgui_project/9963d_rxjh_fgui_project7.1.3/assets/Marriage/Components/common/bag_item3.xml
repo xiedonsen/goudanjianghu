@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="70,90" extention="Button">
+  <controller name="button" pages="0,up,1,down" selected="0"/>
+  <controller name="BagItemType" pages="0,empty,1,item" selected="0"/>
+  <displayList>
+    <image id="n25_bmxb" name="n0" src="m7gi41" fileName="Images/04duanzao/kuangdi2.png" xy="1,1" size="66,66"/>
+    <component id="n23_ix4b" name="itemRoot" src="m7gi42" fileName="Components/tongyong/itemRoot.xml" xy="1,2" size="66,66">
+      <gearDisplay controller="BagItemType" pages="0,1"/>
+    </component>
+    <image id="n19_hgpp" name="n19" src="fbc0v4y" fileName="image/icon_item_select.png" pkg="st7dgeqq" xy="1,1" size="66,66" group="n21_hgpp"/>
+    <image id="n20_hgpp" name="n20" src="lxrgv57" fileName="image/checkbox_icon.png" pkg="st7dgeqq" xy="5,5" size="57,57" group="n21_hgpp" visible="false"/>
+    <group id="n21_hgpp" name="RecycleSelect" xy="1,1" size="66,66" advanced="true">
+      <gearDisplay controller="button" pages="1"/>
+    </group>
+    <text id="n26_m0m5" name="n26" xy="5,66" pivot="0.5,0.5" size="58,26" fontSize="18" color="#ffffff" align="center" vAlign="middle" text="物品名"/>
+  </displayList>
+  <Button mode="Radio"/>
+</component>

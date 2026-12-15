@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1024,768" opaque="false" designImage="ui://brz7yunln055t" designImageOffsetX="30" designImageOffsetY="7">
+  <controller name="PageKind" pages="0,IDX_NULL,2,IDX_STATEMENT,3,IDX_TITLE" selected="0">
+    <remark page="1" value="状态"/>
+    <remark page="2" value="称号"/>
+  </controller>
+  <displayList>
+    <component id="n17_kra4" name="bg" src="emvcm" fileName="common/CommonBg.xml" pkg="qa9a7rit" xy="392,128" size="329,480">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n3_kvla" name="text_title" xy="552,148" pivot="0.5,0.5" anchor="true" size="36,24" font="ui://qa9a7ritrqwtkvph" fontSize="16" color="#9aafbb" align="center" vAlign="middle" singleLine="true" text="角色">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n5_kvla" name="node_right" src="ilk5vnm" fileName="Node.xml" pkg="o8ixb2zy" xy="401,165" size="310,480">
+      <gearDisplay controller="PageKind" pages="1,2,3"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n6_kvla" name="btn_close" src="emvc8" fileName="common/btn_close.xml" pkg="qa9a7rit" xy="703,146" aspect="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n9_kvla" name="btn_tab_1" src="n055v" fileName="Components/btn_tab.xml" xy="716,163" size="28,60">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n10_kvla" name="btn_tab_2" src="n055v" fileName="Components/btn_tab.xml" xy="716,225" size="28,60">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n15_9881" name="Node_attach" src="ilk5vnm" fileName="Node.xml" pkg="o8ixb2zy" xy="211,583" size="0,0"/>
+  </displayList>
+</component>

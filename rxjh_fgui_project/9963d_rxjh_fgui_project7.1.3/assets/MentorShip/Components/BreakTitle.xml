@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="585,42">
+  <controller name="who" pages="0,,1," selected="0"/>
+  <displayList>
+    <image id="n13_supg" name="n13" src="supg2y" fileName="Images/标题栏-九宫.png" pkg="kdqv1qrk" xy="0,0" size="585,42"/>
+    <text id="n3_slen" name="n3" xy="311,0" size="173,45" fontSize="18" color="#7cc3b3" align="center" vAlign="middle" autoSize="none" text="操作">
+      <gearText controller="who" pages="0,1" values="操作|我的徒弟"/>
+    </text>
+    <text id="n11_xpkf" name="name" xy="19,0" size="100,42" fontSize="18" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="名字"/>
+    <text id="n12_xpkf" name="lv" xy="140,0" size="153,42" fontSize="18" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="关系"/>
+    <image id="n14_supg" name="n14" src="supg2z" fileName="Images/标题栏-分割线.png" pkg="kdqv1qrk" xy="129,0" size="2,42"/>
+    <image id="n15_supg" name="n15" src="supg2z" fileName="Images/标题栏-分割线.png" pkg="kdqv1qrk" xy="303,0" size="2,42"/>
+  </displayList>
+</component>

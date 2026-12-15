@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="300,100">
+  <displayList>
+    <image id="n0_ix5u" name="n0" src="ler34d" fileName="Images/0tongyong/icon_hei_bg.png" pkg="fgihxfye" xy="0,0" size="300,100">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <text id="n1_ix5u" name="n1" xy="99,17" pivot="0.5,0.5" size="102,22" fontSize="14" color="#ffffff" align="center" vAlign="middle" text="要强化装备吗？"/>
+    <component id="n2_ix5u" name="startbtn" src="ix5ud" fileName="Components/01duanzao/btn_text.xml" xy="45,65">
+      <Button title="确认" titleFontSize="14"/>
+    </component>
+    <component id="n3_ix5u" name="stopBtn" src="ix5ud" fileName="Components/01duanzao/btn_text.xml" xy="155,65">
+      <Button title="取消" titleFontSize="14"/>
+    </component>
+  </displayList>
+</component>

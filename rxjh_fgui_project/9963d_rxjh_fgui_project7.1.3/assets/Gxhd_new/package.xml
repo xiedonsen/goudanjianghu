@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="xt656bw3">
+  <resources>
+    <component id="qhk10" name="gxhd_new.xml" path="/" exported="true"/>
+    <image id="jopu1" name="gxhd.png" path="/Images/" exported="true"/>
+    <image id="jopu2" name="gxhddi.png" path="/Images/" exported="true"/>
+    <component id="jopu3" name="item_select.xml" path="/Components/" exported="true"/>
+    <component id="jopu6" name="itemRoot.xml" path="/Components/" exported="true"/>
+    <image id="jopu7" name="jia2.png" path="/Images/" exported="true"/>
+    <image id="jopu8" name="kuangdi1.png" path="/Images/" exported="true"/>
+    <image id="jopu9" name="suo.png" path="/Images/" exported="true"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

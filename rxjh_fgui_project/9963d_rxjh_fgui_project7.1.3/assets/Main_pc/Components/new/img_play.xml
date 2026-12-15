@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="18,19">
+  <displayList>
+    <image id="n34_7zuv" name="Image_player" src="izrxfvh4" fileName="Images/newmain/point_playerNew.png" xy="8,10" pivot="0.5,0.5" anchor="true" rotation="-90"/>
+  </displayList>
+</component>

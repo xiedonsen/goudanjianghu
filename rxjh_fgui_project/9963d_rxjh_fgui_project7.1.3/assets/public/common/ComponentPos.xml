@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="70,70">
+  <controller name="equipPosDI" exported="true" pages="1,耳环,2,戒指,3,项链,4,鞋子,8,衣服,10,护臂,11,通用,13,武器,17,披风,16,内甲,14,箭矢,23,宠物,15,门甲,12,武器(弓箭手),18,武器(枪客),19,武器(刺客),20,武器(医生),21,武器(刀客),22,武器(剑客)" selected="18"/>
+  <controller name="diKuangKind" exported="true" pages="0,特殊,1,普通,2,无" selected="1"/>
+  <displayList>
+    <loader id="n55_mzzl" name="bg_di" xy="-11,1" pivot="0.5,0.5" size="93,70" url="ui://st7dgeqquaxwkvqh" align="center" vAlign="middle" fill="scale">
+      <gearIcon controller="diKuangKind" pages="0,1,2" values="ui://st7dgeqquaxwkvqh|ui://st7dgeqquaxwkvqh|"/>
+      <relation target="" sidePair="width-width,height-height,center-center,middle-middle"/>
+    </loader>
+    <loader id="n61_mzzl" name="bg_equip_kind" xy="10,4" pivot="0.5,0.5" size="50,61" url="ui://st7dgeqqdxatvob" align="center" vAlign="middle" fill="scale">
+      <gearIcon controller="equipPosDI" pages="1,2,3,4,8,10,11,13,17,16,14,23,15,12,18,19,20,21,22" values="ui://st7dgeqquaxwkvqj|ui://st7dgeqquaxwkvq8|ui://st7dgeqquaxwkvqe|ui://st7dgeqquaxwkvqf|ui://st7dgeqquaxwkvqg|ui://st7dgeqquaxwkvq6||ui://st7dgeqquaxwkvqd|ui://st7dgeqquaxwkvqb|ui://st7dgeqquaxwkvqa|ui://st7dgeqquaxwkvq7|ui://st7dgeqquaxwkvqi|ui://st7dgeqquaxwkvq9|ui://st7dgeqqe5w7kvpx|ui://st7dgeqqe5w7kvpy|ui://st7dgeqqe5w7kvpu|ui://st7dgeqqe5w7kvpw|ui://st7dgeqqe5w7kvpv|ui://st7dgeqqdxatvob"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+  </displayList>
+</component>

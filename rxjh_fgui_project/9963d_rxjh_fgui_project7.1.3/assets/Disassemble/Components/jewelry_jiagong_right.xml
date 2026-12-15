@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="500,580">
+  <displayList>
+    <image id="n24_bv06" name="n24" src="vf8c4" fileName="Images/rightbg.png" xy="38,12"/>
+    <text id="n_tip" name="tip_text" xy="50,24" size="406,48" fontSize="18" color="#fcf1bf" align="center" vAlign="middle" autoSize="none" strokeColor="#000000" text="选择首饰，放入强化石进行加工"/>
+    <image id="n44_bg" name="n44" src="ktdz011" fileName="Images/duanzao/011.png" xy="146,91"/>
+    <component id="n45_xzequip" name="xzequip" src="kt04" fileName="Components/kaitian_item_select2.xml" xy="209,156" controller="c1,9,c3,0"/>
+    <component id="n46_xzqhitem1" name="xzqhitem1" src="kt04" fileName="Components/kaitian_item_select2.xml" xy="208,20" controller="c1,8,c3,2"/>
+    <component id="n47_xzitem1" name="xzitem1" src="kt04" fileName="Components/kaitian_item_select2.xml" xy="157,323" controller="c1,1,c3,1"/>
+    <component id="n48_xzitem2" name="xzitem2" src="kt04" fileName="Components/kaitian_item_select2.xml" xy="275,323" controller="c1,7,c3,10"/>
+    <component id="n54_xzqhitem3" name="xzqhitem3" src="kt04" fileName="Components/kaitian_item_select2.xml" xy="342,155" controller="c1,6,c3,2"/>
+    <component id="n55_xzqhitem2" name="xzqhitem2" src="kt04" fileName="Components/kaitian_item_select2.xml" xy="80,155" controller="c1,3,c3,2"/>
+    <text id="n52_cost3" name="costfont3" xy="140,243" pivot="0,1" size="226,26" fontSize="18" color="#00ff00" align="center" autoSize="none" strokeColor="#000000" text="成功率加成：0%"/>
+    <text id="n53_cost4" name="costfont4" xy="115,276" pivot="0,1" size="277,26" fontSize="18" color="#ff0000" align="center" autoSize="none" strokeColor="#000000" text=""/>
+    <text id="n49_cost2" name="costfont2" xy="182,464" pivot="0,1" size="226,26" visible="false" fontSize="18" color="#fcf1bf" autoSize="none" text="消耗：       1000"/>
+    <component id="n50_costitem" name="costitem1" src="u13q2" fileName="Icons/CommonItem.xml" pkg="st7dgeqq" xy="241,463" size="27,27" visible="false"/>
+    <text id="n56_cost1" name="costfont1" xy="157,426" pivot="0,1" size="227,26" fontSize="18" color="#fcf1bf" autoSize="none" text="使用50元宝提升成功率"/>
+    <component id="n57_ischeck" name="ischeck" src="izp3j" fileName="Components/tongyong/checkBox.xml" pkg="fhcrjsfd" xy="112,422"/>
+    <component id="n58_qhbtn" name="qhbtn" src="bv06klk" fileName="Components/tybtn1.xml" xy="272,510" size="159,53">
+      <Button title="加 工"/>
+    </component>
+    <component id="n59_clear" name="btn_clear" src="bv06klk" fileName="Components/tybtn1.xml" xy="80,510" size="120,53">
+      <Button title="取 消"/>
+    </component>
+  </displayList>
+</component>

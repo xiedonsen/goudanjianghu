@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1000,650">
+  <displayList>
+    <image id="n3_wch1" name="bg" src="wch12" fileName="Images/1.png" xy="-1,2">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <component id="n4_wch1" name="btn_close" src="wch1d" fileName="Components/btn_close.xml" xy="843,25">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <image id="n5_wch1" name="bg2" src="wch14" fileName="Images/11.png" xy="123,127">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n6_wch1" name="GearShow_bg_1" src="wch17" fileName="Images/4.png" xy="195,140">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n7_wch1" name="GearShow_bg_2" src="wch17" fileName="Images/4.png" xy="195,229">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n8_wch1" name="GearShow_bg_3" src="wch17" fileName="Images/4.png" xy="195,318">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n9_wch1" name="GearShow_bg_4" src="wch17" fileName="Images/4.png" xy="195,407">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n10_wch1" name="GearShow_bg_5" src="wch17" fileName="Images/4.png" xy="195,496">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n11_wch1" name="RewardShow_bg_1" src="wch17" fileName="Images/4.png" xy="459,140">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n12_wch1" name="RewardShow_bg_2" src="wch17" fileName="Images/4.png" xy="459,230">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n13_wch1" name="RewardShow_bg_3" src="wch17" fileName="Images/4.png" xy="459,320">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n14_wch1" name="RewardShow_bg_4" src="wch17" fileName="Images/4.png" xy="459,410">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n15_wch1" name="RewardShow_bg_5" src="wch17" fileName="Images/4.png" xy="459,500">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n16_wch1" name="roleName_1" xy="651,159" size="211,33" fontSize="23" color="#ffff00" align="center" vAlign="middle" autoSize="none" strokeColor="#000000" strokeSize="2" text="暂无玩家">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n17_wch1" name="roleName_2" xy="651,249" size="211,33" fontSize="23" color="#ffff00" align="center" vAlign="middle" autoSize="none" strokeColor="#000000" strokeSize="2" text="暂无玩家">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n18_wch1" name="roleName_3" xy="651,339" size="211,33" fontSize="23" color="#ffff00" align="center" vAlign="middle" autoSize="none" strokeColor="#000000" strokeSize="2" text="暂无玩家">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n19_wch1" name="roleName_4" xy="651,429" size="211,33" fontSize="23" color="#ffff00" align="center" vAlign="middle" autoSize="none" strokeColor="#000000" strokeSize="2" text="暂无玩家">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n20_wch1" name="roleName_5" xy="651,519" size="211,33" fontSize="23" color="#ffff00" align="center" vAlign="middle" autoSize="none" strokeColor="#000000" strokeSize="2" text="暂无玩家">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n24_wch1" name="Numberofpages" xy="474,590" size="17,33" fontSize="23" color="#00ff00" align="center" strokeColor="#000000" text="1">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n25_wch1" name="n25" xy="496,590" size="23,33" visible="false" fontSize="23" color="#ffff00" align="center" strokeColor="#000000" text="/4">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n26_wch1" name="GearShow_1" src="wch1g" fileName="Components/itemRoot.xml" xy="203,146" size="57,60">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n27_wch1" name="GearShow_2" src="wch1g" fileName="Components/itemRoot.xml" xy="203,236" size="57,60">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n28_wch1" name="GearShow_3" src="wch1g" fileName="Components/itemRoot.xml" xy="203,324" size="57,60">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n29_wch1" name="GearShow_4" src="wch1g" fileName="Components/itemRoot.xml" xy="203,413" size="57,60">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n30_wch1" name="GearShow_5" src="wch1g" fileName="Components/itemRoot.xml" xy="203,501" size="57,60">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n32_wch1" name="RewardShow_1" src="wch1g" fileName="Components/itemRoot.xml" xy="467,146" size="57,60">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n33_wch1" name="RewardShow_2" src="wch1g" fileName="Components/itemRoot.xml" xy="467,237" size="57,60">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n34_wch1" name="RewardShow_3" src="wch1g" fileName="Components/itemRoot.xml" xy="467,327" size="57,60">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n35_wch1" name="RewardShow_4" src="wch1g" fileName="Components/itemRoot.xml" xy="467,416" size="57,60">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n36_wch1" name="RewardShow_5" src="wch1g" fileName="Components/itemRoot.xml" xy="467,507" size="57,60">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n37_wch1" name="Previouspage" src="wch1h" fileName="Components/Previouspage.xml" xy="276,586">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n38_wch1" name="Nextpage" src="wch1i" fileName="Components/Nextpage.xml" xy="698,586">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+  </displayList>
+</component>

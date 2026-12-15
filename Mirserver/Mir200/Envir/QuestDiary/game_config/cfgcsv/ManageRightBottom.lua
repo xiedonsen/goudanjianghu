@@ -1,0 +1,93 @@
+local config = { 
+	[1] = { 
+		idx=1,
+		panlname="角色",
+		btnname="Button_role",
+	},
+	[2] = { 
+		idx=2,
+		panlname="功法",
+		btnname="Button_WuGong",
+	},
+	[3] = { 
+		idx=3,
+		panlname="宠物系统-重氪版",
+		btnname="Button_ZuoQi",
+		msgid="PetSystemPay",
+		bag="BPetSystem",
+	},
+	[4] = { 
+		idx=4,
+		panlname="百宝阁",
+		btnname="Button_BBG",
+	},
+	[5] = { 
+		idx=5,
+		panlname="门派",
+		btnname="Button_guild",
+	},
+	[6] = { 
+		idx=6,
+		panlname="强化",
+		btnname="Button_QiangHua",
+		msgid="EquipDuanZao",
+		bag="A_EquipDuanZao",
+		condition=-1,
+	},
+	[7] = { 
+		idx=7,
+		panlname="设置",
+		btnname="Button_set",
+		condition=-1,
+	},
+	[8] = { 
+		idx=8,
+		panlname="师徒",
+		btnname="Button_st",
+		msgid="MentorShipPanel",
+		bag="MentorShip",
+		condition=-1,
+	},
+	[9] = { 
+		idx=9,
+		panlname="好友",
+		btnname="Button_friend",
+		condition=-1,
+	},
+	[10] = { 
+		idx=10,
+		panlname="邮件",
+		btnname="Button_email",
+		condition=-1,
+	},
+	[11] = { 
+		idx=11,
+		panlname="摆摊",
+		btnname="Button_stall",
+		condition=-1,
+	},
+	[12] = { 
+		idx=12,
+		panlname="侠缘",
+		btnname="Button_xialv",
+		msgid="xialvMain",
+		bag="Marriage",
+		condition=-1,
+	},
+	[13] = { 
+		idx=13,
+		panlname="金符",
+		btnname="Button_jingfu",
+		msgid="GoldenTalismanPanel",
+		bag="GoldenTalisman",
+	},
+	[14] = { 
+		idx=14,
+		panlname="对决",
+		btnname="Button_dj",
+		msgid="kbzlPanel",
+		bag="kbzl",
+		condition=35,
+	},
+}
+return config

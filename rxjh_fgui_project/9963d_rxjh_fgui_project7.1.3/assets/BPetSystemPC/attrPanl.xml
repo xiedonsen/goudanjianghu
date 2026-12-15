@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="225,437">
+  <controller name="isActive" pages="0,,1," selected="0">
+    <remark page="0" value="未激活"/>
+    <remark page="1" value="已激活"/>
+  </controller>
+  <displayList>
+    <image id="n66_rdgb" name="n66" src="ehov7n" fileName="Images/半透内容底.png" pkg="bphbjao2" xy="0,0" size="225,202"/>
+    <list id="n67_rdgb" name="attrlist" xy="1,45" size="220,145" overflow="scroll" margin="2,0,5,0" defaultItem="ui://ty1r2y5fm0m23" autoClearItems="true">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <image id="n93_rdgb" name="n93" src="rdgb5z" fileName="Images/011.png" xy="0,0" size="220,39">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n69_rdgb" name="n69" xy="81,9" pivot="0.5,0.5" size="60,22" font="SimHei" fontSize="14" color="#ffff00" align="center" text="当前属性">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <image id="n88_rdgb" name="n88" src="ehov7n" fileName="Images/半透内容底.png" pkg="bphbjao2" xy="1,205" size="224,229" group="n74_rdgb"/>
+    <image id="n92_rdgb" name="n92" src="rdgb5z" fileName="Images/011.png" xy="0,211" size="225,39" group="n74_rdgb"/>
+    <text id="n72_rdgb" name="n72" xy="70,220" pivot="0.5,0.5" size="81,23" group="n74_rdgb" font="SimHei" fontSize="14" color="#ffff00" align="center" autoSize="none" text="未拥有">
+      <gearDisplay controller="isActive" pages=""/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n91_rdgb" name="n91" xy="0,306" size="225,80" group="n74_rdgb" fontSize="14" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="请穿戴灵兽召唤符"/>
+    <group id="n74_rdgb" name="n74" xy="0,205" size="225,229" advanced="true">
+      <gearDisplay controller="isActive" pages="0"/>
+    </group>
+    <list id="n77_rdgb" name="itemlist" xy="10,209" pivot="0.5,0.5" size="195,48" group="n86_rdgb" layout="row" overflow="scroll" scroll="horizontal" margin="0,0,10,10" colGap="10" defaultItem="ui://ty1r2y5fm0m2u" align="center" vAlign="middle" autoClearItems="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <component id="n95_rdgb" name="expPro" src="m0m25" fileName="Components/shuxing/ProgressBar.xml" xy="76,268" size="140,22" group="n86_rdgb">
+      <ProgressBar value="50" max="100"/>
+    </component>
+    <text id="n79_rdgb" name="n79" xy="5,268" size="57,24" group="n86_rdgb" font="SimHei" fontSize="12" color="#ffff00" autoSize="none" text="忠诚度：">
+      <gearDisplay controller="isActive" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n81_rdgb" name="n34" xy="4,348" size="63,24" group="n86_rdgb" font="SimHei" fontSize="12" color="#ffff00" autoSize="none" text="等级：111">
+      <gearDisplay controller="isActive" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n94_rdgb" name="n33" src="m0m25" fileName="Components/shuxing/ProgressBar.xml" xy="75,349" size="140,22" group="n86_rdgb">
+      <ProgressBar value="50" max="100"/>
+    </component>
+    <component id="n89_rdgb" name="btn_autoRecall" src="arc79a" fileName="Components/autoRecallCheck.xml" xy="60,386" size="32,32" group="n86_rdgb"/>
+    <text id="n85_rdgb" name="n85" xy="1,390" size="87,24" group="n86_rdgb" font="SimHei" fontSize="12" color="#ffff00" autoSize="none" text="自动召唤">
+      <gearDisplay controller="isActive" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n96_rdgb" name="btn_wyls" src="emvc4" fileName="common/btn_first_red.xml" pkg="qa9a7rit" xy="69,299" group="n86_rdgb">
+      <Button title="喂养"/>
+    </component>
+    <group id="n86_rdgb" name="n86" xy="1,209" size="227,207" advanced="true">
+      <gearDisplay controller="isActive" pages="1"/>
+    </group>
+  </displayList>
+</component>

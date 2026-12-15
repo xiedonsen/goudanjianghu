@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="j67w8qpj">
+  <resources>
+    <component id="w8l90" name="NearPlayerPanel.xml" path="/" exported="true"/>
+    <image id="w8l91" name="content_bg_9.png" path="/Images/" scale="9grid" scale9grid="11,8,2,3" duplicatePadding="true"/>
+    <image id="w8l92" name="item_title_bg.png" path="/Images/" scale="9grid" scale9grid="17,16,10,12"/>
+    <image id="w8l93" name="split_line.png" path="/Images/"/>
+    <component id="w8l94" name="item_player.xml" path="/Components/"/>
+    <image id="w8l95" name="list_bg_9.png" path="/Images/" scale="9grid" scale9grid="15,21,10,12"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

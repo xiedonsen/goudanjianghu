@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750">
+  <displayList>
+    <component id="n25_ghle" name="background" src="kra4vor" fileName="common/CommonBg.xml" pkg="st7dgeqq" xy="166,50" size="464,650" group="n38_uzmj"/>
+    <component id="n1_hriw" name="btn_close" src="fbc0v4o" fileName="common/btn_close.xml" pkg="st7dgeqq" xy="614,78" size="45,45" group="n38_uzmj"/>
+    <text id="n2_hriw" name="title" xy="397,78" pivot="0.5,0.5" anchor="true" size="230,34" group="n38_uzmj" font="ui://st7dgeqq9kdgkvpj" fontSize="24" color="#9aafbb" align="center" vAlign="middle" autoSize="none" text="附近怪物名称"/>
+    <graph id="n36_uzmj" name="mask" xy="181,111" size="432,572" group="n38_uzmj" type="rect" lineColor="#80000000" fillColor="#4c000000" corner="3"/>
+    <list id="n37_uzmj" name="ignore_monster_list" xy="397,116" pivot="0.5,0" anchor="true" size="410,562" group="n38_uzmj" selectionMode="multipleSingleClick" overflow="scroll" lineGap="5" defaultItem="ui://xpq1wbq8uzmjkvr1" align="center" autoClearItems="true">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <group id="n38_uzmj" name="root" xy="166,50" size="471,650" advanced="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </group>
+  </displayList>
+</component>

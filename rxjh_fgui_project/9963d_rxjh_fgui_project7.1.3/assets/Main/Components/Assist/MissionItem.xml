@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="244,72">
+  <controller name="img" pages="0,,1,,2,,3,,4,,5," selected="0">
+    <remark page="0" value="主"/>
+    <remark page="1" value="转"/>
+    <remark page="2" value="支"/>
+    <remark page="3" value="悬"/>
+    <remark page="4" value="江"/>
+    <remark page="5" value="悬"/>
+  </controller>
+  <displayList>
+    <image id="n16_k5e7" name="n16" src="k5e7v8m" fileName="Images/Assist/main_assist_mission_bg_9.png" xy="0,0" size="244,72">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <component id="n17_izrx" name="movie_task2" src="ilk5vnm" fileName="Node.xml" pkg="o8ixb2zy" xy="122,36" pivot="0.5,0.5" anchor="true" size="1,0">
+      <relation target="" sidePair="left-left,bottom-bottom"/>
+      <relation target="n16_k5e7" sidePair="width-width,height-height,center-center,middle-middle"/>
+    </component>
+    <component id="n21_izrx" name="movie_task" src="ilk5vnm" fileName="Node.xml" pkg="o8ixb2zy" xy="122,36" pivot="0.5,0.5" anchor="true" size="1,0">
+      <relation target="" sidePair="left-left,bottom-bottom"/>
+      <relation target="n16_k5e7" sidePair="width-width,height-height,center-center,middle-middle"/>
+    </component>
+    <richtext id="n13_o3hv" name="RichText_title" xy="46,3" size="163,29" fontSize="18" color="#ffff00" leading="0" ubb="true" autoSize="ellipsis" autoClearText="true" text="任务标题任务标题任务标题任务标题"/>
+    <richtext id="n14_o3hv" name="RichText_content" xy="2,39" size="240,26" fontSize="18" color="#ffffff" leading="0" ubb="true" autoSize="height" autoClearText="true" text="任务内容任务内容任务内容"/>
+    <richtext id="n20_izrx" name="RichText_progress" xy="168,4" size="76,24" visible="false" fontSize="16" color="#ffffff" align="right" vAlign="middle" leading="0" ubb="true" autoSize="none" autoClearText="true" text="11111">
+      <relation target="" sidePair="right-right,top-top"/>
+    </richtext>
+    <image id="n22_izrx" name="n22" src="izrxfvh2" fileName="Images/newmain/icon_task.png" xy="1,-3" scale="0.6,0.6">
+      <gearDisplay controller="img" pages="0,1,2,3,4,5"/>
+    </image>
+    <image id="n23_izrx" name="ywc" src="izrxfvg9" fileName="Images/newmain/ywc2.png" xy="208,5" visible="false"/>
+  </displayList>
+  <relation target="n14_o3hv" sidePair="height-height"/>
+</component>

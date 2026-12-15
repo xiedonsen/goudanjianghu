@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="64,64" extention="Button">
+  <displayList>
+    <image id="n1_uzmj" name="n1" src="plaqkvp4" fileName="image/img_equip_di.png" pkg="st7dgeqq" xy="0,0" size="64,64">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <loader id="n2_uzmj" name="icon" xy="5,6" size="52,52" url="ui://793j2bfvkh4eys" align="center" vAlign="middle" fill="scaleFree" clearOnPublish="true">
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+    <image id="n3_uzmj" name="n3" src="uzmjkvqt" fileName="Images/item_skill_select.png" xy="31,2" pivot="0.5,0" anchor="true" size="62,60" visible="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+  </displayList>
+  <Button/>
+</component>

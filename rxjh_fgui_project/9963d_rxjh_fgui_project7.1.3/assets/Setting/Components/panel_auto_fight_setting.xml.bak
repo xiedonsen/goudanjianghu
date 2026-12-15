@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="992,680" overflow="scroll" scrollBarFlags="16" bgColor="#000000">
+  <displayList>
+    <graph id="n269_fskg" name="n269" xy="12,360" size="970,260" group="n176_tqs7" type="rect" lineColor="#80000000" fillColor="#4c000000" corner="3"/>
+    <text id="n257_tqs7" name="n257" xy="25,378" size="144,29" group="n260_tqs7" fontSize="20" color="#fcf1bf" vAlign="middle" text="不抢别人归属怪"/>
+    <component id="n256_tqs7" name="avoidConflictEn" src="rmnbvoj" fileName="Components/tog_switch_mini.xml" xy="207,378" group="n260_tqs7"/>
+    <text id="n258_tqs7" name="n258" xy="25,418" size="144,29" group="n260_tqs7" fontSize="20" color="#fcf1bf" vAlign="middle" text="不拾取丢弃物品"/>
+    <component id="n259_tqs7" name="ignoreDropByPlayerEn" src="rmnbvoj" fileName="Components/tog_switch_mini.xml" xy="207,418" group="n260_tqs7"/>
+    <text id="n280_hjoy" name="n280_hjoy" xy="25,458" size="124,29" group="n260_tqs7" fontSize="20" color="#fcf1bf" vAlign="middle" text="隐藏转盘摇杆"/>
+    <component id="n281_hjoy" name="hideJoystickEn" src="rmnbvoj" fileName="Components/tog_switch_mini.xml" xy="207,458" group="n260_tqs7"/>
+    <text id="n282_ehm" name="n282_ehm" xy="25,498" size="124,29" group="n260_tqs7" fontSize="20" color="#fcf1bf" vAlign="middle" text="隐藏伤害统计"/>
+    <component id="n283_ehm" name="hideExpHarmEn" src="rmnbvoj" fileName="Components/tog_switch_mini.xml" xy="207,498" group="n260_tqs7"/>
+    <group id="n260_tqs7" name="n260" xy="25,378" size="284,154" group="n176_tqs7"/>
+    <text id="n420_au" name="n420_au" xy="320,378" size="72,25" group="n176_tqs7" fontSize="17" color="#ffff33" text="自动用药"/>
+    <component id="n432_au" name="autoUseHelpBtn" src="11iqkvow" fileName="Components/btn_help.xml" xy="398,376" group="n176_tqs7"/>
+    <component id="n421_au" name="autoUsePillBuyEn" src="yj7kvo1" fileName="common/checkbox_multi.xml" pkg="st7dgeqq" xy="320,410" size="32,32" group="n176_tqs7"/>
+    <text id="n422_au" name="n422_au" xy="356,412" size="72,25" group="n176_tqs7" fontSize="17" color="#ffff33" text="药品低于"/>
+    <image id="n423_au" name="n423_au" src="11iqkvps" fileName="Images/input_bg.png" xy="433,414" size="56,24" group="n176_tqs7"/>
+    <text id="n424_au" name="autoUsePillBuyCount" xy="431,411" pivot="1,0" size="56,30" group="n176_tqs7" fontSize="18" color="#33ff00" align="center" vAlign="middle" autoSize="none" singleLine="true" text="0" input="true" maxLength="3" restrict="[0-9]" keyboardType="4"/>
+    <text id="n425_au" name="n425_au" xy="494,412" size="72,25" group="n176_tqs7" fontSize="17" color="#ffff33" text="自动购买"/>
+    <component id="n426_au" name="autoUsePillEn1" src="yj7kvo1" fileName="common/checkbox_multi.xml" pkg="st7dgeqq" xy="320,444" size="32,32" group="n176_tqs7"/>
+    <text id="n427_au" name="n427_au" xy="356,446" size="72,25" group="n176_tqs7" fontSize="17" color="#ffff33" vAlign="middle" text="五色神丹"/>
+    <component id="n428_au" name="autoUsePillEn2" src="yj7kvo1" fileName="common/checkbox_multi.xml" pkg="st7dgeqq" xy="320,478" size="32,32" group="n176_tqs7"/>
+    <text id="n429_au" name="n429_au" xy="356,480" size="72,25" group="n176_tqs7" fontSize="17" color="#ffff33" vAlign="middle" text="太极神丹"/>
+    <component id="n430_au" name="autoUsePillEn3" src="yj7kvo1" fileName="common/checkbox_multi.xml" pkg="st7dgeqq" xy="320,512" size="32,32" group="n176_tqs7"/>
+    <text id="n431_au" name="n431_au" xy="356,514" size="88,25" group="n176_tqs7" fontSize="17" color="#ffff33" vAlign="middle" text="护心丹20%"/>
+    <text id="n385_ab" name="n385_ab" xy="741,378" size="72,25" group="n176_tqs7" fontSize="17" color="#ffff33" text="自动买药"/>
+    <text id="n386_ab" name="n386_ab" xy="634,412" size="72,25" group="n176_tqs7" fontSize="17" color="#ffff33" text="红药低于"/>
+    <image id="n387_ab" name="n387_ab" src="11iqkvps" fileName="Images/input_bg.png" xy="714,414" size="56,24" group="n176_tqs7"/>
+    <text id="n388_ab" name="autoBuyRedCount" xy="714,411" pivot="1,0" size="56,30" group="n176_tqs7" fontSize="18" color="#33ff00" align="center" vAlign="middle" autoSize="none" singleLine="true" text="0" input="true" maxLength="3" restrict="[0-9]" keyboardType="4"/>
+    <text id="n389_ab" name="n389_ab" xy="776,412" size="72,25" group="n176_tqs7" fontSize="17" color="#ffff33" text="自动购买"/>
+    <component id="n390_ab" name="redBuyTypeCombo" src="q4e5vow" fileName="Components/ComboBox_Min.xml" xy="852,408" size="120,30" group="n176_tqs7">
+      <ComboBox visibleItemCount="6">
+        <item title="金疮药(小)"/>
+        <item title="金疮药(中)"/>
+        <item title="金疮药(大)"/>
+        <item title="金疮药(特)"/>
+        <item title="九转丹"/>
+        <item title="精练九转丹"/>
+      </ComboBox>
+    </component>
+    <text id="n391_ab" name="n391_ab" xy="634,446" size="72,25" group="n176_tqs7" fontSize="17" color="#ffff33" text="蓝药低于"/>
+    <image id="n392_ab" name="n392_ab" src="11iqkvps" fileName="Images/input_bg.png" xy="714,448" size="56,24" group="n176_tqs7"/>
+    <text id="n393_ab" name="autoBuyBlueCount" xy="714,445" pivot="1,0" size="56,30" group="n176_tqs7" fontSize="18" color="#33ff00" align="center" vAlign="middle" autoSize="none" singleLine="true" text="0" input="true" maxLength="3" restrict="[0-9]" keyboardType="4"/>
+    <text id="n394_ab" name="n394_ab" xy="776,446" size="72,25" group="n176_tqs7" fontSize="17" color="#ffff33" text="自动购买"/>
+    <component id="n395_ab" name="blueBuyTypeCombo" src="q4e5vow" fileName="Components/ComboBox_Min.xml" xy="852,442" size="120,30" group="n176_tqs7">
+      <ComboBox visibleItemCount="6">
+        <item title="人参"/>
+        <item title="野山参"/>
+        <item title="雪原参"/>
+        <item title="益元参"/>
+        <item title="千年雪参"/>
+        <item title="精练千年雪参"/>
+      </ComboBox>
+    </component>
+    <text id="n396_ab" name="n396_ab" xy="634,480" size="72,25" group="n176_tqs7" fontSize="17" color="#ffff33" text="口粮低于"/>
+    <image id="n397_ab" name="n397_ab" src="11iqkvps" fileName="Images/input_bg.png" xy="714,482" size="56,24" group="n176_tqs7"/>
+    <text id="n398_ab" name="autoBuyRationCount" xy="714,479" pivot="1,0" size="56,30" group="n176_tqs7" fontSize="18" color="#33ff00" align="center" vAlign="middle" autoSize="none" singleLine="true" text="0" input="true" maxLength="3" restrict="[0-9]" keyboardType="4"/>
+    <text id="n399_ab" name="n399_ab" xy="776,480" size="72,25" group="n176_tqs7" fontSize="17" color="#ffff33" text="自动购买"/>
+    <component id="n400_ab" name="rationBuyTypeCombo" src="q4e5vow" fileName="Components/ComboBox_Min.xml" xy="852,476" size="120,30" group="n176_tqs7">
+      <ComboBox visibleItemCount="3">
+        <item title="灵宠口粮（小）"/>
+        <item title="灵宠口粮（中）"/>
+        <item title="灵宠口粮（大）"/>
+      </ComboBox>
+    </component>
+    <text id="n401_ab" name="n401_ab" xy="634,514" size="72,25" group="n176_tqs7" fontSize="17" color="#ffff33" text="宠红低于"/>
+    <image id="n402_ab" name="n402_ab" src="11iqkvps" fileName="Images/input_bg.png" xy="714,516" size="56,24" group="n176_tqs7"/>
+    <text id="n403_ab" name="autoBuyPetRedCount" xy="714,513" pivot="1,0" size="56,30" group="n176_tqs7" fontSize="18" color="#33ff00" align="center" vAlign="middle" autoSize="none" singleLine="true" text="0" input="true" maxLength="3" restrict="[0-9]" keyboardType="4"/>
+    <text id="n404_ab" name="n404_ab" xy="776,514" size="72,25" group="n176_tqs7" fontSize="17" color="#ffff33" text="自动购买"/>
+    <component id="n405_ab" name="petRedBuyTypeCombo" src="q4e5vow" fileName="Components/ComboBox_Min.xml" xy="852,510" size="120,30" group="n176_tqs7">
+      <ComboBox visibleItemCount="2">
+        <item title="灵宠金创药"/>
+        <item title="灵宠九转丹"/>
+      </ComboBox>
+    </component>
+    <text id="n406_ab" name="n406_ab" xy="634,548" size="72,25" group="n176_tqs7" fontSize="17" color="#ffff33" text="弓箭低于"/>
+    <image id="n407_ab" name="n407_ab" src="11iqkvps" fileName="Images/input_bg.png" xy="714,550" size="56,24" group="n176_tqs7"/>
+    <text id="n408_ab" name="autoBuyArrowCount" xy="714,547" pivot="1,0" size="56,30" group="n176_tqs7" fontSize="18" color="#33ff00" align="center" vAlign="middle" autoSize="none" singleLine="true" text="0" input="true" maxLength="3" restrict="[0-9]" keyboardType="4"/>
+    <text id="n409_ab" name="n409_ab" xy="776,548" size="72,25" group="n176_tqs7" fontSize="17" color="#ffff33" text="自动购买"/>
+    <component id="n410_ab" name="arrowBuyTypeCombo" src="q4e5vow" fileName="Components/ComboBox_Min.xml" xy="852,544" size="120,30" group="n176_tqs7">
+      <ComboBox visibleItemCount="4">
+        <item title="雕翎箭"/>
+        <item title="狼牙箭"/>
+        <item title="破甲锥"/>
+        <item title="透骨钉"/>
+      </ComboBox>
+    </component>
+    <group id="n176_tqs7" name="jobSkillGroup" xy="12,360" size="970,260"/>
+    <graph id="n271_fskg" name="n271" xy="12,16" size="478,328" group="n212_tqs7" type="rect" lineColor="#80000000" fillColor="#4c000000" corner="3"/>
+    <text id="n180_tqs7" name="n180" xy="25,24" size="124,30" group="n272_fskg" fontSize="20" color="#fcf1bf" vAlign="middle" autoSize="none" text="被玩家攻击时"/>
+    <component id="n179_tqs7" name="onUnAttackMod" src="q4e5vow" fileName="Components/ComboBox_Min.xml" xy="172,24" size="114,30" group="n272_fskg">
+      <ComboBox visibleItemCount="10">
+        <item title="不处理"/>
+        <item title="反击"/>
+        <item title="逃跑"/>
+      </ComboBox>
+    </component>
+    <group id="n272_fskg" name="n272" xy="25,24" size="261,30" group="n212_tqs7"/>
+    <component id="n189_tqs7" name="useForEnemyEn" src="yj7kvo1" fileName="common/checkbox_multi.xml" pkg="st7dgeqq" xy="28,62" group="n273_fskg"/>
+    <text id="n188_tqs7" name="n188" xy="59,63" pivot="1,0" size="44,30" group="n273_fskg" fontSize="18" color="#ffffff" align="right" vAlign="middle" autoSize="none" text="周围"/>
+    <image id="n186_tqs7" name="n186" src="11iqkvps" fileName="Images/input_bg.png" xy="105,66" size="56,24" group="n273_fskg"/>
+    <text id="n187_tqs7" name="useForEnemyDis" xy="105,63" pivot="1,0" size="56,26" group="n273_fskg" fontSize="18" color="#00ff00" align="center" vAlign="middle" autoSize="none" singleLine="true" text="0" input="true" maxLength="2" restrict="[0-9]" keyboardType="4"/>
+    <text id="n185_tqs7" name="n185" xy="162,63" pivot="1,0" size="44,30" group="n273_fskg" fontSize="18" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="格有"/>
+    <image id="n184_tqs7" name="_" src="11iqkvps" fileName="Images/input_bg.png" xy="204,66" size="56,24" group="n273_fskg"/>
+    <text id="n183_tqs7" name="useForEnemyNum" xy="204,63" pivot="1,0" size="56,26" group="n273_fskg" fontSize="18" color="#00ff00" align="center" vAlign="middle" autoSize="none" singleLine="true" text="0" input="true" maxLength="2" restrict="[0-9]" keyboardType="4"/>
+    <text id="n182_tqs7" name="n182" xy="258,63" size="99,30" group="n273_fskg" fontSize="18" color="#ffffff" align="right" vAlign="middle" autoSize="none" text="个敌人使用"/>
+    <component id="n181_tqs7" name="useForEnemyValue" src="q4e5vow" fileName="Components/ComboBox_Min.xml" xy="361,63" size="120,30" group="n273_fskg">
+      <ComboBox visibleItemCount="3">
+        <item title="不处理"/>
+        <item title="反击"/>
+        <item title="逃跑"/>
+      </ComboBox>
+    </component>
+    <group id="n273_fskg" name="n273" xy="28,62" size="453,32" group="n212_tqs7"/>
+    <component id="n200_tqs7" name="useForRedNameEn" src="yj7kvo1" fileName="common/checkbox_multi.xml" pkg="st7dgeqq" xy="28,98" size="32,32" group="n201_tqs7"/>
+    <text id="n199_tqs7" name="n199" xy="59,99" pivot="1,0" size="44,30" group="n201_tqs7" fontSize="18" color="#ffffff" align="right" vAlign="middle" autoSize="none" text="周围"/>
+    <image id="n197_tqs7" name="n197" src="11iqkvps" fileName="Images/input_bg.png" xy="105,102" size="56,24" group="n201_tqs7"/>
+    <text id="n198_tqs7" name="useForRedNameDis" xy="105,99" pivot="1,0" size="56,30" group="n201_tqs7" fontSize="18" color="#00ff00" align="center" vAlign="middle" autoSize="none" singleLine="true" text="0" input="true" maxLength="2" restrict="[0-9]" keyboardType="4"/>
+    <text id="n196_tqs7" name="n196" xy="164,99" pivot="1,0" size="42,30" group="n201_tqs7" fontSize="18" color="#ffffff" align="right" vAlign="middle" autoSize="none" text="格有"/>
+    <image id="n194_tqs7" name="n195" src="11iqkvps" fileName="Images/input_bg.png" xy="204,102" size="56,24" group="n201_tqs7"/>
+    <text id="n195_tqs7" name="useForRedNameNum" xy="204,99" pivot="1,0" size="56,30" group="n201_tqs7" fontSize="18" color="#00ff00" align="center" vAlign="middle" autoSize="none" singleLine="true" text="0" input="true" maxLength="2" restrict="[0-9]" keyboardType="4"/>
+    <text id="n193_tqs7" name="n193" xy="258,99" size="99,30" group="n201_tqs7" fontSize="18" color="#ffffff" align="right" vAlign="middle" autoSize="none" text="个红名使用"/>
+    <component id="n192_tqs7" name="useForRedNameValue" src="q4e5vow" fileName="Components/ComboBox_Min.xml" xy="361,99" size="120,30" group="n201_tqs7">
+      <ComboBox visibleItemCount="3">
+        <item title="不处理"/>
+        <item title="反击"/>
+        <item title="逃跑"/>
+      </ComboBox>
+    </component>
+    <group id="n201_tqs7" name="n201" xy="28,98" size="453,32" group="n212_tqs7"/>
+    <component id="n210_tqs7" name="activeAtkEn" src="yj7kvo1" fileName="common/checkbox_multi.xml" pkg="st7dgeqq" xy="28,138" size="32,32" group="n211_tqs7"/>
+    <text id="n209_tqs7" name="n209" xy="59,139" pivot="1,0" size="44,30" group="n211_tqs7" fontSize="18" color="#ffffff" align="right" vAlign="middle" autoSize="none" text="周围"/>
+    <image id="n207_tqs7" name="n207" src="11iqkvps" fileName="Images/input_bg.png" xy="105,142" size="56,24" group="n211_tqs7"/>
+    <text id="n208_tqs7" name="activeAtkDis" xy="105,139" pivot="1,0" size="56,30" group="n211_tqs7" fontSize="18" color="#33ff00" align="center" vAlign="middle" autoSize="none" singleLine="true" text="0" input="true" maxLength="2" restrict="[0-9]" keyboardType="4"/>
+    <text id="n206_tqs7" name="n206" xy="164,139" pivot="1,0" size="198,30" group="n211_tqs7" fontSize="18" color="#ffffff" vAlign="middle" autoSize="none" text="格有敌人时主动攻击"/>
+    <group id="n211_tqs7" name="n211" xy="28,138" size="334,32" group="n212_tqs7"/>
+    <text id="n281_rel" name="n281_rel" xy="28,176" size="72,25" group="n350_rel" fontSize="17" color="#ffff33" text="复活设置"/>
+    <text id="n351_rel" name="n351_rel" xy="28,212" size="40,26" group="n350_rel" fontSize="18" color="#ffffff" vAlign="middle" text="死亡"/>
+    <image id="n352_rel" name="n352_rel" src="11iqkvps" fileName="Images/input_bg.png" xy="72,216" size="56,24" group="n350_rel"/>
+    <text id="n353_rel" name="reviveDelaySec" xy="72,213" size="56,30" group="n350_rel" fontSize="18" color="#00ff00" align="center" vAlign="middle" autoSize="none" singleLine="true" text="10" input="true" maxLength="3" restrict="[0-9]" keyboardType="4"/>
+    <text id="n354_rel" name="n354_rel" xy="132,213" size="76,26" group="n350_rel" fontSize="18" color="#ffffff" vAlign="middle" text="秒后自动"/>
+    <component id="n355_rel" name="reviveSpotEn" src="yj7kvo1" fileName="common/checkbox_multi.xml" pkg="st7dgeqq" xy="204,210" size="32,32" group="n350_rel"/>
+    <text id="n356_rel" name="n356_rel" xy="240,213" size="72,25" group="n350_rel" fontSize="17" color="#ffff33" vAlign="middle" text="原地复活"/>
+    <component id="n357_rel" name="reviveTownEn" src="yj7kvo1" fileName="common/checkbox_multi.xml" pkg="st7dgeqq" xy="314,210" size="32,32" group="n350_rel"/>
+    <text id="n358_rel" name="n358_rel" xy="350,213" size="72,25" group="n350_rel" fontSize="17" color="#ffff33" vAlign="middle" text="回城复活"/>
+    <component id="n359_rel" name="reviveHelpBtn" src="11iqkvow" fileName="Components/btn_help.xml" xy="441,224" group="n350_rel"/>
+    <component id="n360_rel" name="reviveDailyLimitEn" src="yj7kvo1" fileName="common/checkbox_multi.xml" pkg="st7dgeqq" xy="28,254" size="32,32" group="n350_rel"/>
+    <text id="n361_rel" name="n361_rel" xy="64,257" size="112,26" group="n350_rel" fontSize="18" color="#ffffff" vAlign="middle" text="每日死亡超过"/>
+    <image id="n362_rel" name="n362_rel" src="11iqkvps" fileName="Images/input_bg.png" xy="177,258" size="56,24" group="n350_rel"/>
+    <text id="n363_rel" name="reviveDailyLimitNum" xy="178,256" size="56,30" group="n350_rel" fontSize="18" color="#00ff00" align="center" vAlign="middle" autoSize="none" singleLine="true" text="10" input="true" maxLength="3" restrict="[0-9]" keyboardType="4"/>
+    <text id="n364_rel" name="n364_rel" xy="237,257" size="130,26" group="n350_rel" fontSize="18" color="#ffffff" vAlign="middle" text="次改为回城复活"/>
+    <component id="n373_rel" name="reviveAutoFightEn" src="yj7kvo1" fileName="common/checkbox_multi.xml" pkg="st7dgeqq" xy="375,254" size="32,32" group="n350_rel"/>
+    <text id="n374_rel" name="n374_rel" xy="411,257" size="76,26" group="n350_rel" fontSize="18" color="#ffff33" vAlign="middle" text="复活挂机"/>
+    <component id="n365_rel" name="reviveTuLingEn" src="yj7kvo1" fileName="common/checkbox_multi.xml" pkg="st7dgeqq" xy="28,298" size="32,32" group="n350_rel"/>
+    <text id="n366_rel" name="n366_rel" xy="64,301" size="76,26" group="n350_rel" fontSize="18" color="#ffffff" vAlign="middle" text="回城复活"/>
+    <image id="n367_rel" name="n367_rel" src="11iqkvps" fileName="Images/input_bg.png" xy="139,302" size="56,24" group="n350_rel"/>
+    <text id="n368_rel" name="reviveTuLingDelay" xy="139,299" size="56,30" group="n350_rel" fontSize="18" color="#00ff00" align="center" vAlign="middle" autoSize="none" singleLine="true" text="10" input="true" maxLength="3" restrict="[0-9]" keyboardType="4"/>
+    <text id="n369_rel" name="n369_rel" xy="197,301" size="148,26" group="n350_rel" fontSize="18" color="#ffffff" vAlign="middle" text="秒后使用土灵符第"/>
+    <image id="n370_rel" name="n370_rel" src="11iqkvps" fileName="Images/input_bg.png" xy="345,302" size="56,24" group="n350_rel"/>
+    <text id="n371_rel" name="reviveTuLingSlot" xy="345,300" size="56,30" group="n350_rel" fontSize="18" color="#00ff00" align="center" vAlign="middle" autoSize="none" singleLine="true" text="1" input="true" maxLength="2" restrict="[0-9]" keyboardType="4"/>
+    <text id="n372_rel" name="n372_rel" xy="405,301" size="22,26" group="n350_rel" fontSize="18" color="#ffffff" vAlign="middle" text="项"/>
+    <group id="n350_rel" name="n350" xy="28,176" size="426,154" group="n212_tqs7"/>
+    <group id="n212_tqs7" name="n212" xy="12,16" size="478,328"/>
+    <graph id="n274_fskg" name="n274" xy="504,16" size="478,250" group="n243_tqs7" type="rect" lineColor="#80000000" fillColor="#4c000000" corner="3"/>
+    <component id="n244_tqs7" name="autoFightModForMap" src="yj7kvo1" fileName="common/checkbox_multi.xml" pkg="st7dgeqq" xy="520,41" pivot="0,0.5" size="32,32" group="n246_tqs7"/>
+    <text id="n245_tqs7" name="n245" xy="557,41" size="283,30" group="n246_tqs7" fontSize="18" color="#ffffff" vAlign="middle" autoSize="none" text="模式一： （全地图寻路挂机）"/>
+    <group id="n246_tqs7" name="n246" xy="520,41" size="320,32" group="n243_tqs7"/>
+    <component id="n247_tqs7" name="autoFightModForRang" src="yj7kvo1" fileName="common/checkbox_multi.xml" pkg="st7dgeqq" xy="520,90" pivot="0,0.5" size="32,32" group="n249_tqs7"/>
+    <text id="n248_tqs7" name="n248" xy="557,90" size="303,30" group="n249_tqs7" fontSize="18" color="#ffffff" vAlign="middle" autoSize="none" text="模式二： （固定坐标点范围挂机）"/>
+    <group id="n249_tqs7" name="n249" xy="520,90" size="340,32" group="n243_tqs7"/>
+    <text id="n250_tqs7" name="autoFightPointTitle" xy="557,147" size="140,30" group="n243_tqs7" fontSize="18" color="#ffffff" vAlign="middle" autoSize="none" text="当前挂机坐标："/>
+    <text id="n262_lnxj" name="autoFightPoint" xy="685,147" size="245,30" group="n243_tqs7" fontSize="18" color="#ffffff" vAlign="middle" autoSize="none" text="（207,339）渤海渤海"/>
+    <text id="n251_tqs7" name="n251" xy="557,201" size="137,30" group="n261_tqs7" fontSize="18" color="#ffffff" vAlign="middle" autoSize="none" text="挂机攻击范围："/>
+    <image id="n252_tqs7" name="n252" src="11iqkvps" fileName="Images/input_bg.png" xy="688,205" size="56,24" group="n261_tqs7"/>
+    <text id="n263_lnxj" name="autoFightDis" xy="688,202" size="56,30" group="n261_tqs7" fontSize="18" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="0"/>
+    <component id="n254_tqs7" name="autoFightSlider" src="fskgkvq8" fileName="Components/slider_green_min.xml" xy="751,207" pivot="0,0.5" size="218,20" group="n261_tqs7">
+      <Slider value="50" max="100"/>
+    </component>
+    <group id="n261_tqs7" name="n261" xy="557,201" size="412,31" group="n243_tqs7"/>
+    <group id="n243_tqs7" name="n243" xy="504,16" size="478,250"/>
+  </displayList>
+</component>

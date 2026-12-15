@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1000,650">
+  <displayList>
+    <image id="n16_n69d" name="n16" src="n69dc" fileName="Images/1.png" xy="1,1">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <component id="n1_fg80" name="btn_close" src="fbc0v4o" fileName="common/btn_close.xml" pkg="st7dgeqq" xy="961,37">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n4_fg80" name="itemRoot_1" src="fg803" fileName="Components/itemRoot.xml" xy="456,454" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n6_fg80" name="itemRoot_2" src="fg803" fileName="Components/itemRoot.xml" xy="529,454" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n7_fg80" name="itemRoot_3" src="fg803" fileName="Components/itemRoot.xml" xy="602,454" size="48,48">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n13_jopu" name="n13" xy="404,230" size="306,64" fontSize="23" color="#00ff00" strokeColor="#000000" text="每日领取再送金符抵扣卷+2！&#xA;&#x9;&#x9; 只有本页充值有效">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n14_jopu" name="n14" xy="200,584" size="152,24" fontSize="16" text="当前拥有抵扣卷数量:">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n15_jopu" name="n15" xy="356,585" size="28,23" fontSize="15" color="#00ff00" align="center" vAlign="middle" strokeColor="#000000" text="000">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <movieclip id="n17_n69d" name="n17" src="n69d1w" fileName="Components/sfx_right_logo.jta" xy="-22,12">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </movieclip>
+    <movieclip id="n18_n69d" name="n18" src="n69d1x" fileName="Components/sfx_top_logo.jta" xy="320,-30">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </movieclip>
+    <image id="n19_n69d" name="n19" src="n69d19" fileName="Images/6.png" xy="389,334" size="62,62">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n20_n69d" name="n20" src="n69d19" fileName="Images/6.png" xy="456,334" size="62,62">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n21_n69d" name="n21" src="n69d19" fileName="Images/6.png" xy="523,334" size="62,62">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n22_n69d" name="n22" src="n69d19" fileName="Images/6.png" xy="590,334" size="62,62">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <image id="n23_n69d" name="n23" src="n69d19" fileName="Images/6.png" xy="657,334" size="62,62">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n24_n69d" name="n24" xy="396,333" size="48,62" fontSize="22" color="#ffff00" strokeColor="#000000" text="自动&#xA;买药">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n25_n69d" name="n25" xy="458,339" size="58,50" fontSize="18" color="#ffff00" strokeColor="#000000" text="成功率&#xA; +5%">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n26_n69d" name="n26" xy="525,339" size="58,50" fontSize="18" color="#ffff00" strokeColor="#000000" text=" 免费&#xA;传送符">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n27_n69d" name="n27" xy="597,339" size="51,50" fontSize="18" color="#ffff00" strokeColor="#000000" text="金币&#xA;+20%">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <text id="n28_n69d" name="n28" xy="664,339" size="51,50" fontSize="18" color="#ffff00" strokeColor="#000000" text="经验&#xA;+20%">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <component id="n30_dsj7" name="btn_link" src="dsj726" fileName="Components/btn_link.xml" xy="496,517">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n31_dsj7" name="btn_recharge" src="dsj727" fileName="Components/btn_recharge.xml" xy="435,563">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n32_do7t" name="btn_gold" src="do7t2a" fileName="Components/btn_gold.xml" xy="796,451">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n34_wch1" name="btn_shoubao" src="wch12e" fileName="Components/btn_shoubao.xml" xy="210,50">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n35_wch1" name="btn_hyyq" src="wch12h" fileName="Components/btn_hyyq.xml" xy="210,177">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+  </displayList>
+</component>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="500,580">
+  <displayList>
+    <image id="n24_bv06" name="n24" src="vf8c4" fileName="Images/rightbg.png" xy="38,12"/>
+    <text id="n_lbl_src" name="lbl_src" xy="155,130" size="190,28" fontSize="18" color="#ffff00" align="center" autoSize="none" text="源武器（被继承）"/>
+    <component id="n26_ouy5" name="xzequip" src="bv06klm" fileName="Components/item_select.xml" xy="214,168" visible="true"/>
+    <text id="n_lbl_dst" name="lbl_dst" xy="155,265" size="190,28" fontSize="18" color="#00ff00" align="center" autoSize="none" text="目标武器（接受）"/>
+    <component id="n27_dst" name="xzequip_dst" src="bv06klm" fileName="Components/item_select.xml" xy="214,303" visible="true"/>
+    <text id="n_cost" name="txt_cost" xy="100,430" size="300,28" fontSize="18" color="#ffffff" align="center" autoSize="none" text="消耗元宝：--"/>
+    <component id="n25_bv06" name="qhbtn" src="bv06klk" fileName="Components/tybtn1.xml" xy="171,516">
+      <Button title="继承"/>
+    </component>
+  </displayList>
+</component>

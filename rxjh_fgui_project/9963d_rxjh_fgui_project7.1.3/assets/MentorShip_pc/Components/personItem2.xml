@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="510,48">
+  <controller name="todo" pages="0,,2,申请拜师,1,申请收徒" selected="0"/>
+  <displayList>
+    <image id="n15_xpkf" name="n15" src="xpkf2w" fileName="Images/02.png" xy="0,0" size="510,48"/>
+    <component id="n16_xpkf" name="avator" src="dssq1a" fileName="common/CommonPlayerFrame.xml" pkg="st7dgeqq" xy="10,5" size="40,40" touchable="false"/>
+    <text id="n17_xpkf" name="name" xy="55,1" size="96,48" fontSize="10" color="#fcf1bf" align="center" vAlign="middle" autoSize="none" text="名字"/>
+    <text id="n18_xpkf" name="lv" xy="166,1" size="55,48" fontSize="10" color="#fcf1bf" align="center" vAlign="middle" autoSize="none" text="等级"/>
+    <text id="n19_xpkf" name="guildName" xy="238,1" size="75,48" fontSize="10" color="#7cc3b3" align="center" vAlign="middle" autoSize="none" text="门派"/>
+    <component id="n20_xpkf" name="agree" src="xpkfi" fileName="Components/btn_second_green.xml" xy="336,11" size="80,28">
+      <Button title="同意" titleFontSize="10" selectedTitle="同意"/>
+    </component>
+    <component id="n21_xpkf" name="notAgree" src="xpkfj" fileName="Components/btn_second_red.xml" xy="424,10" size="80,28">
+      <Button title="不同意" titleFontSize="10" selectedTitle="不同意"/>
+    </component>
+  </displayList>
+</component>

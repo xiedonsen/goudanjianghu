@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750">
+  <controller name="page" exported="true" pages="0,打造" selected="0"/>
+  <controller name="tanchuang" exported="true" pages="0,关闭,1,打开制造获得" selected="0"/>
+  <displayList>
+    <component id="n1_ler3" name="bg" src="kra4vor" fileName="common/CommonBg.xml" pkg="st7dgeqq" xy="247,43" size="854,646">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n64_fovl" name="panl_dz" src="fovl6m" fileName="Components/zhizhao/dazhao.xml" xy="252,43">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n3_ler3" name="closebtn" src="ler348" fileName="Components/tongyong/closebtn_yuan.xml" xy="1046,47">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n66_ix4b" name="panl_gxhd" src="ix4b6y" fileName="Components/zhizhao/gxhdpanl.xml" xy="0,100">
+      <gearDisplay controller="tanchuang" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+  </displayList>
+</component>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750" opaque="false" designImage="ui://zj419n3ddpxov3f" bgColorEnabled="true">
+  <controller name="showRoute" alias="显示切线" pages="0,,1," selected="0">
+    <remark page="0" value="显示"/>
+    <remark page="1" value="不显示"/>
+  </controller>
+<displayList>
+  <component id="n8_qt54" name="QhShowPanel" src="qt54fvmc" fileName="Components/qhshow/QhShowPanel.xml" xy="1345,73">
+    <relation target="" sidePair="center-center,middle-middle"/>
+  </component>
+  <component id="n5_ke93" name="CompMIniMap" src="km1vfvdo" fileName="Components/MiniMap/MainMiniMapComp.xml" xy="1116,0">
+    <relation target="" sidePair="right-right,top-top"/>
+  </component>
+</displayList>
+<transition name="t0">
+  <item time="0" type="XY" target="n8_qt54" tween="true" startValue="1346,73" endValue="886,73" duration="6"/>
+  <item time="6" type="XY" target="n8_qt54" tween="true" startValue="886,73" endValue="876,73" duration="109" ease="Custom" customEase="2,0,0,0.29,0.2775,1.005,0.6525,1,0,1,1"/>
+  <item time="115" type="XY" target="n8_qt54" tween="true" startValue="876,73" endValue="1346,73" duration="7"/>
+</transition>
+</component>

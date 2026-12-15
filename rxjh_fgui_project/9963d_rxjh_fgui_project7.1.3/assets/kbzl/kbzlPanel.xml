@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750">
+  <controller name="page" pages="3,狂暴,4,复仇,5,门派战,6,对决" selected="0"/>
+  <displayList>
+    <component id="n0_q1tq" name="bg" src="kra4vor" fileName="common/CommonBg.xml" pkg="st7dgeqq" xy="164,44">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n1_q1tq" name="btn_close" src="fbc0v4o" fileName="common/btn_close.xml" pkg="st7dgeqq" xy="1108,70">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <text id="n2_q1tq" name="kbzl_mpz" xy="634,53" size="60,34" fontSize="24" color="#ffff00" letterSpacing="8" strokeColor="#000000" strokeSize="2" text="对决">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </text>
+    <list id="n27_hx62" name="kbzl_list" xy="1160,99" size="48,366" overflow="hidden" selectionController="page">
+      <relation target="" sidePair="center-center,middle-middle"/>
+      <item url="ui://f7a62o6zin7kp" title="狂暴"/>
+      <item url="ui://f7a62o6zin7kp" title="复仇"/>
+      <item url="ui://f7a62o6zin7kp" title="门派战"/>
+      <item url="ui://f7a62o6zin7kp" title="对决"/>
+    </list>
+    <component id="n29_hx62" name="kbzl_panl" src="hx62a" fileName="kbzl.xml" xy="169,96">
+      <gearDisplay controller="page" pages="3"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n30_hx62" name="kbzl_fc_panl" src="hx62c" fileName="kbzl_fc.xml" xy="169,97">
+      <gearDisplay controller="page" pages="4"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n31_oift" name="kbzl_mpz_panl" src="oift30" fileName="NewFactionWar/FactionWarPanel.xml" xy="172,98">
+      <gearDisplay controller="page" pages="5"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n32_raaz" name="gpdj" src="raaz33" fileName="gpdj.xml" xy="171,97">
+      <gearDisplay controller="page" pages="6"/>
+    </component>
+  </displayList>
+  <transition name="t1"/>
+</component>

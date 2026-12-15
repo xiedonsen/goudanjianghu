@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="nb8dboqo">
+  <resources>
+    <component id="fg800" name="GoldenTalismanPanel.xml" path="/" exported="true"/>
+    <component id="fg803" name="itemRoot.xml" path="/Components/" exported="true"/>
+    <image id="ri6wb" name="bg.png" path="/Images/" exported="true"/>
+    <image id="n69dc" name="1.png" path="/Images/" exported="true"/>
+    <image id="n69d15" name="2.png" path="/Images/" exported="true"/>
+    <image id="n69d16" name="3.png" path="/Images/" exported="true"/>
+    <image id="n69d17" name="4.png" path="/Images/" exported="true"/>
+    <image id="n69d18" name="5.png" path="/Images/" exported="true"/>
+    <image id="n69d19" name="6.png" path="/Images/" exported="true"/>
+    <movieclip id="n69d1w" name="sfx_right_logo.jta" path="/Components/"/>
+    <movieclip id="n69d1x" name="sfx_top_logo.jta" path="/Components/"/>
+    <image id="dsj71y" name="10.png" path="/Images/" exported="true"/>
+    <image id="dsj71z" name="11.png" path="/Images/" exported="true"/>
+    <image id="dsj720" name="12.png" path="/Images/" exported="true"/>
+    <image id="dsj721" name="13.png" path="/Images/" exported="true"/>
+    <image id="dsj722" name="7.png" path="/Images/" exported="true"/>
+    <image id="dsj723" name="8.png" path="/Images/" exported="true"/>
+    <component id="dsj726" name="btn_link.xml" path="/Components/" exported="true"/>
+    <component id="dsj727" name="btn_recharge.xml" path="/Components/" exported="true"/>
+    <image id="do7t28" name="14.png" path="/Images/"/>
+    <image id="do7t29" name="15.png" path="/Images/"/>
+    <component id="do7t2a" name="btn_gold.xml" path="/Components/"/>
+    <image id="wch12c" name="20.png" path="/Images/"/>
+    <image id="wch12d" name="21.png" path="/Images/"/>
+    <component id="wch12e" name="btn_shoubao.xml" path="/Components/"/>
+    <image id="wch12f" name="22.png" path="/Images/"/>
+    <image id="wch12g" name="23.png" path="/Images/"/>
+    <component id="wch12h" name="btn_hyyq.xml" path="/Components/"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

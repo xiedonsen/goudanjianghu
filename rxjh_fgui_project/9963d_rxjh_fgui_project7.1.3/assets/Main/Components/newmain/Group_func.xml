@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="407,318">
+  <displayList>
+    <component id="n157_rqm5" name="Button_QiangHua" src="t2g5kvp5" fileName="ScaleRawButton.xml" pkg="o8ixb2zy" xy="71,77" size="70,70" group="n32_wuex" visible="false" touchable="false">
+      <Button icon="ui://zj419n3dizrxfvhf"/>
+    </component>
+    <component id="n114_p70y" name="Node_attach" src="ilk5vnm" fileName="Node.xml" pkg="o8ixb2zy" xy="3,320" size="0,0" group="n32_wuex"/>
+    <component id="n170_boje" name="Button_st" src="t2g5kvp5" fileName="ScaleRawButton.xml" pkg="o8ixb2zy" xy="14,72" size="70,70" group="n32_wuex" visible="false" touchable="false">
+      <Button icon="ui://zj419n3dizrxfvhj"/>
+    </component>
+    <component id="n171_nkzt" name="Button_friend" src="t2g5kvp5" fileName="ScaleRawButton.xml" pkg="o8ixb2zy" xy="89,209" size="63,70" group="n32_wuex" visible="false" touchable="false">
+      <Button icon="ui://zj419n3dizrxfvhk"/>
+    </component>
+    <component id="n172_nkzt" name="Button_email" src="t2g5kvp5" fileName="ScaleRawButton.xml" pkg="o8ixb2zy" xy="98,132" size="63,70" group="n32_wuex" visible="false" touchable="false">
+      <Button icon="ui://zj419n3dizrxfvhl"/>
+    </component>
+    <component id="n173_nkzt" name="Button_stall" src="t2g5kvp5" fileName="ScaleRawButton.xml" pkg="o8ixb2zy" xy="-6,131" size="63,70" group="n32_wuex" visible="false" touchable="false">
+      <Button icon="ui://zj419n3dizrxfvhm"/>
+    </component>
+    <component id="n174_nkzt" name="Button_set" src="t2g5kvp5" fileName="ScaleRawButton.xml" pkg="o8ixb2zy" xy="6,196" size="63,70" group="n32_wuex" visible="false" touchable="false">
+      <Button icon="ui://zj419n3dizrxfvhn"/>
+    </component>
+    <component id="n176_m7gi" name="Button_xialv" src="t2g5kvp5" fileName="ScaleRawButton.xml" pkg="o8ixb2zy" xy="45,151" size="70,70" group="n32_wuex" visible="false" touchable="false">
+      <Button icon="ui://zj419n3dizrxfvho"/>
+    </component>
+    <component id="n179_c6rk" name="Button_guild" src="c6rkfvlw" fileName="Components/newbtn/Button_guild.xml" xy="248,4" group="n32_wuex"/>
+    <component id="n180_c6rk" name="Button_role" src="c6rkfvlx" fileName="Components/newbtn/Button_role.xml" xy="326,4" group="n32_wuex"/>
+    <component id="n181_c6rk" name="Button_WuGong" src="c6rkfvly" fileName="Components/newbtn/Button_WuGong.xml" xy="326,77" group="n32_wuex"/>
+    <component id="n182_c6rk" name="Button_ZuoQi" src="c6rkfvlz" fileName="Components/newbtn/Button_ZuoQi.xml" xy="326,152" group="n32_wuex"/>
+    <component id="n183_c6rk" name="Button_BBG" src="c6rkfvm2" fileName="Components/newbtn/Button_BBG.xml" xy="326,226" group="n32_wuex"/>
+    <component id="n184_c6rk" name="Button_jingfu" src="c6rkfvm3" fileName="Components/newbtn/Button_jingfu.xml" xy="248,78" group="n32_wuex"/>
+    <component id="n185_c6rk" name="Button_dj" src="c6rkfvm4" fileName="Components/newbtn/btn_dj.xml" xy="248,152" group="n32_wuex"/>
+    <group id="n32_wuex" name="Group_func" xy="-6,4" size="402,316" advanced="true">
+      <relation target="" sidePair="right-right,bottom-bottom"/>
+    </group>
+  </displayList>
+</component>
