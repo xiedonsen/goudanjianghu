@@ -1,37 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
 <component size="1334,750" opaque="false">
   <controller name="tanchuang" exported="true" pages="0,任务交付,1,恭喜获得" selected="0"/>
+  <controller name="motion" pages="0,出现,1,消失" selected="0"/>
   <displayList>
-    <loader id="n18_iilm" name="bg" xy="0,570" size="1334,180" group="n20_nmxn" url="ui://fmir542mizp31" fill="scaleFree">
+    <image id="n18_iilm" name="bg" src="kbpgkvql" fileName="image/NPC&amp;Task/task_bg2.png" pkg="st7dgeqq" xy="200,146" group="n20_nmxn">
       <gearDisplay controller="tanchuang" pages="0"/>
-      <relation target="" sidePair="width-width,left-left,bottom-bottom"/>
-    </loader>
-    <component id="n19_boje" name="node_left" src="izp32" fileName="Components/tongyong/itemRoot.xml" xy="124,500" size="230,305" group="n20_nmxn">
-      <relation target="" sidePair="left-left,bottom-bottom"/>
-    </component>
-    <graph id="n10_fmnx" name="graph_task_npc" xy="239,800" pivot="0.5,0.5" anchor="true" size="100,100" group="n20_nmxn" blend="screen">
-      <gearDisplay controller="tanchuang" pages="0"/>
-      <relation target="" sidePair="left-left,bottom-bottom"/>
-    </graph>
-    <image id="n16_q872" name="n2" src="izp33" fileName="Images/0tongyong/task_di1.png" xy="141,696" group="n20_nmxn">
-      <gearDisplay controller="tanchuang" pages="0"/>
-      <relation target="" sidePair="left-left,bottom-bottom"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
     </image>
-    <text id="n3_fiei" name="npcname" xy="141,700" size="200,29" group="n20_nmxn" fontSize="20" color="#ffff00" align="center" vAlign="middle" autoSize="height" text="NPC名字">
+    <component id="n19_boje" name="node_left" src="izp32" fileName="Components/tongyong/itemRoot.xml" xy="220,254" size="230,305" group="n20_nmxn">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <graph id="n10_fmnx" name="graph_task_npc" xy="335,560" pivot="0.5,0.5" anchor="true" size="100,100" group="n20_nmxn" blend="screen">
       <gearDisplay controller="tanchuang" pages="0"/>
-      <relation target="" sidePair="left-left,bottom-bottom"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </graph>
+    <image id="n16_q872" name="n2" src="kbpgkvqo" fileName="image/NPC&amp;Task/task_namebg.png" pkg="st7dgeqq" xy="231,560" size="201,38" group="n20_nmxn">
+      <gearDisplay controller="tanchuang" pages="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <text id="n3_fiei" name="npcname" xy="231,564" size="200,29" group="n20_nmxn" fontSize="20" color="#0066cc" align="center" vAlign="middle" letterSpacing="1" autoSize="height" bold="true" text="NPC名字">
+      <gearDisplay controller="tanchuang" pages="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
     </text>
-    <richtext id="n4_fiei" name="title" xy="407,576" size="92,32" group="n20_nmxn" fontSize="22" color="#00ff00" bold="true" strokeColor="#000000" text="任务标题">
+    <image id="n23_slio" name="n23" src="kbpgkvqq" fileName="image/NPC&amp;Task/wcrw_bg.png" pkg="st7dgeqq" xy="608,150" size="455,34" group="n20_nmxn" alpha="0.1">
       <gearDisplay controller="tanchuang" pages="0"/>
-      <relation target="" sidePair="center-center,bottom-bottom"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <richtext id="n4_fiei" name="title" xy="610,151" size="451,32" group="n20_nmxn" fontSize="22" color="#00ff00" align="center" autoSize="none" bold="true" strokeColor="#000000" text="任务标题">
+      <gearDisplay controller="tanchuang" pages="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
     </richtext>
-    <richtext id="n5_fiei" name="content" xy="407,608" size="579,74" group="n20_nmxn" fontSize="18" color="#ffffff" autoSize="none" text="任务内容任务内容任务内容任务内容任务内容任务内容任务内容任务内容任务内容任务内容容任务内容任务内容任务内容任务内容任务内容内容容任务内容任务内容任务内容任务内容任务内容">
+    <richtext id="n5_fiei" name="content" xy="577,190" size="509,214" group="n20_nmxn" fontSize="20" color="#333333" autoSize="none" text="任务内容任务内容任务内容任务内容任务内容任务内容任务内容任务内容任务内容任务内容容任务内容任务内容任务内容任务内容任务内容内容容任务内容任务内容任务内容任务内容任务内容">
       <gearDisplay controller="tanchuang" pages="0"/>
-      <relation target="" sidePair="center-center,top-bottom"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
     </richtext>
-    <list id="n6_fiei" name="itemlist" xy="407,685" size="561,70" group="n20_nmxn" scale="0.8,0.8" layout="row" selectionMode="none" overflow="scroll" scroll="horizontal" colGap="5" defaultItem="ui://fmir542mizp34" autoClearItems="true">
+    <list id="n6_fiei" name="itemlist" xy="666,419" size="446,138" group="n20_nmxn" scale="0.8,0.8" layout="flow_hz" selectionMode="none" overflow="scroll" colGap="5" lineItemCount="6" defaultItem="ui://fmir542mizp34" align="center" autoClearItems="true">
       <gearDisplay controller="tanchuang" pages="0"/>
-      <relation target="" sidePair="center-center,top-bottom"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
       <item/>
       <item/>
       <item/>
@@ -46,16 +51,18 @@
       <gearDisplay controller="tanchuang" pages="1"/>
       <relation target="" sidePair="center-center,bottom-bottom"/>
     </component>
-    <component id="n17_q872" name="lqbtn" src="izp37" fileName="Components/tongyong/Button_task.xml" xy="997,694" group="n20_nmxn">
+    <component id="n17_q872" name="lqbtn" src="izp37" fileName="Components/tongyong/Button_task.xml" xy="711,544" group="n20_nmxn">
       <gearDisplay controller="tanchuang" pages="0"/>
-      <relation target="" sidePair="right-right,bottom-bottom"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
       <Button title="【完成任务】" titleColor="#00ff00" titleFontSize="22"/>
     </component>
-    <component id="n9_fiei" name="panl_gxhd" src="izp39" fileName="Components/zhizhao/gxhdpanl2.xml" xy="0,119" group="n20_nmxn">
+    <component id="n9_fiei" name="panl_gxhd" src="izp39" fileName="Components/zhizhao/gxhdpanl2.xml" xy="0,119" pivot="0.5,0.5" group="n20_nmxn">
       <gearDisplay controller="tanchuang" pages="1"/>
+      <gearXY controller="motion" pages="0,1" values="0,119|0,759" tween="true"/>
+      <gearLook controller="motion" pages="1" values="0,0,0,1" default="1,0,0,1" tween="true"/>
       <relation target="" sidePair="center-center,middle-middle"/>
     </component>
-    <group id="n20_nmxn" name="n20" xy="0,0" size="1334,850" advanced="true">
+    <group id="n20_nmxn" name="n20" xy="0,0" size="1334,750" advanced="true">
       <relation target="" sidePair="width-width,height-height"/>
     </group>
   </displayList>

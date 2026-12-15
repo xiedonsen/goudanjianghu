@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="74,74">
+  <displayList>
+    <loader id="n1_us" name="di" xy="0,0" size="74,74" url="ui://fgihxfyel2uigh" align="center" vAlign="middle" fill="scale"/>
+    <component id="n2_us" name="frame" src="kdof36" fileName="Components/shuxing/equipItem.xml" xy="0,0"/>
+    <component id="n3_us" name="itemRoot" src="owf46k" fileName="itemRoot.xml" xy="4,4" size="66,66"/>
+  </displayList>
+</component>

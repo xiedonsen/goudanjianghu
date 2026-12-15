@@ -41,6 +41,7 @@
     <image id="z97f11" name="checkbox_icon.png" path="/Images/04duanzao/"/>
     <image id="z97f12" name="icon_item_select.png" path="/Images/04duanzao/" scale="9grid" scale9grid="7,6,1,2"/>
     <component id="s04x13" name="item_select3.xml" path="/Components/duanzao/"/>
+    <component id="jkzm14" name="Stars.xml" path="/Components/duanzao/"/>
   </resources>
   <publish name=""/>
 </packageDescription>

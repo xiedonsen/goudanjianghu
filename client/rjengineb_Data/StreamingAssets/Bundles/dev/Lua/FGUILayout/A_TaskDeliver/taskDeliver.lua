@@ -10,6 +10,11 @@ local ItemShow = SL:RequireFile("FGUILayout/Item/ItemShow")
 local ItemFrom = SL:GetValue("ITEMFROMUI_ENUM")
 local taskDeliverData = require("FGUILayout/A_TaskDeliver/taskDeliverData")
 
+-- 「恭喜获得」出现/消失动画：滑入滑出 + 淡入淡出
+local GXHD_IN_TIME = 0.22   -- 出现时长(秒)
+local GXHD_OUT_TIME = 0.18  -- 消失时长(秒)
+local GXHD_OFFSET = 70      -- 出现/消失的位移距离(像素)
+
 -- 创建UI及事件绑定
 function taskDeliver:Create()
     -- SL:SetValue("BATTLE_AFK_END")  -- 结束挂机
@@ -27,22 +32,13 @@ function taskDeliver:Create()
 
     -- 恭喜获得弹窗相关
     self.gxhdbg = FGUI:ui_delegate(self._ui.panl_gxhd)
+    self.gxhdBaseY = FGUI:getPositionY(self._ui.panl_gxhd)   -- 设计坐标，动画的落点
     FGUI:setOnClickEvent(self.gxhdbg.closepanl, function()
-        FGUI:Controller_setSelectedIndex(self.tanchuangControlle, 0)
-        if self.dsqid then
-            SL:UnSchedule(self.dsqid)
-            self.dsqid = nil
-        end
-        FGUI:Close("A_TaskDeliver", "taskDeliver")
+        self:closeGxhd()
     end)
     FGUI:setVisible(self.gxhdbg.closepanl, true)
     FGUI:setOnClickEvent(self.gxhdbg.bg, function()
-        FGUI:Controller_setSelectedIndex(self.tanchuangControlle, 0)
-        if self.dsqid then
-            SL:UnSchedule(self.dsqid)
-            self.dsqid = nil
-        end
-        FGUI:Close("A_TaskDeliver", "taskDeliver")
+        self:closeGxhd()
     end)
 
     -- 恭喜获得奖励列表渲染
@@ -61,6 +57,7 @@ function taskDeliver:Create()
                 FGUI:Controller_setSelectedIndex(self.tanchuangControlle, 1)
                 FGUI:GList_setNumItems(self.gxhdbg['n8'], #rewardList)
                 FGUI:GList_refreshVirtualList(self.gxhdbg['n8'])
+                self:playGxhdIn()
                 self:daojishi()
             else
                 FGUI:Close("A_TaskDeliver", "taskDeliver")
@@ -193,10 +190,60 @@ function taskDeliver:daojishi()
         if self.time == 0 and self.dsqid then
             SL:UnSchedule(self.dsqid)
             self.dsqid = nil
-            FGUI:Close("A_TaskDeliver", "taskDeliver")
+            self:closeGxhd()
         end
     end
     self.dsqid = SL:Schedule(realivedjs, 1)
+end
+
+-- 「恭喜获得」滑入 + 淡入
+function taskDeliver:playGxhdIn()
+    local node = self._ui.panl_gxhd
+    FGUI:stopAllActions(node)
+    FGUI:setPositionY(node, self.gxhdBaseY + GXHD_OFFSET)
+    FGUI:setAlpha(node, 0)
+    FGUI:runAction(node, FGUI:ActionSequence(
+        FGUI:ActionSpawn(
+            FGUI:ActionMoveBy(GXHD_IN_TIME, 0, -GXHD_OFFSET),
+            FGUI:ActionFadeIn(GXHD_IN_TIME)
+        ),
+        FGUI:ActionCallFunc(handler(self, self.onGxhdInDone))
+    ))
+end
+
+-- 出现动画播完，把位置/透明度钉回终值，避免补间残留
+function taskDeliver:onGxhdInDone()
+    if not self._ui then
+        return
+    end
+    FGUI:setPositionY(self._ui.panl_gxhd, self.gxhdBaseY)
+    FGUI:setAlpha(self._ui.panl_gxhd, 1)
+end
+
+-- 「恭喜获得」滑出 + 淡出，播完再关界面
+function taskDeliver:closeGxhd()
+    if self._gxhdClosing then
+        return
+    end
+    self._gxhdClosing = true
+    if self.dsqid then
+        SL:UnSchedule(self.dsqid)
+        self.dsqid = nil
+    end
+    local node = self._ui.panl_gxhd
+    FGUI:stopAllActions(node)
+    FGUI:runAction(node, FGUI:ActionSequence(
+        FGUI:ActionSpawn(
+            FGUI:ActionMoveBy(GXHD_OUT_TIME, 0, GXHD_OFFSET),
+            FGUI:ActionFadeOut(GXHD_OUT_TIME)
+        ),
+        FGUI:ActionCallFunc(handler(self, self.onGxhdOutDone))
+    ))
+end
+
+-- 消失动画播完，关掉界面
+function taskDeliver:onGxhdOutDone()
+    FGUI:Close("A_TaskDeliver", "taskDeliver")
 end
 
 -- 打开面板入口

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="426,600">
+  <displayList>
+    <text id="n0_uc" name="txt_desc" xy="13,0" size="400,32" font="SimHei" fontSize="18" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="灵宠升级"/>
+    <image id="n1_uc" name="bg" src="petu05" fileName="Images/upgrade_circle.png" xy="0,28"/>
+    <component id="n2_uc" name="slot_mat" src="petu06" fileName="upgradeCraftSlot.xml" xy="158,36"/>
+    <component id="n14_uc" name="upSlot1" src="petu06" fileName="upgradeCraftSlot.xml" xy="158,36" visible="false"/>
+    <component id="n15_uc" name="upSlot2" src="petu06" fileName="upgradeCraftSlot.xml" xy="12,120" visible="false"/>
+    <component id="n16_uc" name="upSlot3" src="petu06" fileName="upgradeCraftSlot.xml" xy="12,296" visible="false"/>
+    <component id="n17_uc" name="upSlot4" src="petu06" fileName="upgradeCraftSlot.xml" xy="158,356" visible="false"/>
+    <component id="n18_uc" name="upSlot5" src="petu06" fileName="upgradeCraftSlot.xml" xy="304,296" visible="false"/>
+    <component id="n3_uc" name="slot_gold" src="petu06" fileName="upgradeCraftSlot.xml" xy="304,120"/>
+    <component id="n4_uc" name="slot_lockL" src="petu06" fileName="upgradeCraftSlot.xml" xy="12,120"/>
+    <component id="n5_uc" name="slot_result" src="petu06" fileName="upgradeCraftSlot.xml" xy="159,207"/>
+    <component id="n6_uc" name="slot_lockB" src="petu06" fileName="upgradeCraftSlot.xml" xy="158,356"/>
+    <text id="n13_uc" name="txt_fragTip" xy="40,322" size="346,36" visible="false" font="SimHei" fontSize="16" color="#66ff66" align="center" vAlign="middle" autoSize="none" strokeColor="#000000" strokeSize="1" text="用龙猫碎片点化，出极品概率更高"/>
+    <component id="n7_uc" name="slot_lockR" src="petu06" fileName="upgradeCraftSlot.xml" xy="304,296"/>
+    <component id="n9_uc" name="btn_min" src="petu0a" fileName="upgradeMinBtn.xml" xy="70,500" size="70,36">
+      <Button title="MIN" titleColor="#ffffff" titleFontSize="18"/>
+    </component>
+    <image id="n12_uc" name="numbg" src="petu09" fileName="Images/fusion_numbg.png" xy="150,496" size="126,40"/>
+    <text id="n10_uc" name="txt_num" xy="150,498" size="126,36" font="SimHei" fontSize="18" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="数量：1" input="true" keyboardType="4"/>
+    <component id="n11_uc" name="btn_max" src="petu0a" fileName="upgradeMinBtn.xml" xy="286,500" size="70,36">
+      <Button title="MAX" titleColor="#ffffff" titleFontSize="18"/>
+    </component>
+    <component id="n8_uc" name="btn_ok" src="petu0b" fileName="upgradeMainBtn.xml" xy="135,548" size="156,40">
+      <Button title="升级" titleColor="#fff7d1" titleFontSize="22"/>
+    </component>
+  </displayList>
+</component>

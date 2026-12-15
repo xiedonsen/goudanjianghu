@@ -17,7 +17,7 @@
     <image id="n16_swkl" name="n16" src="swkl22" fileName="Images/shuxing/宠物主界面底.png" xy="15,8">
       <relation target="" sidePair="center-center,middle-middle"/>
     </image>
-    <loader id="n7_tbp6" name="touxiang" xy="14,6" pivot="0.5,0.5" size="70,70" aspect="true" url="ui://bphbjao2swkl13" align="right" fill="scale" clearOnPublish="true">
+    <loader id="n7_tbp6" name="touxiang" xy="14,6" pivot="0.5,0.5" size="70,70" aspect="true" url="ui://bphbjao2h9r23n" align="right" fill="scale" clearOnPublish="true">
       <relation target="" sidePair="center-center,middle-middle"/>
     </loader>
     <text id="n14_swkl" name="name" xy="94,11" size="64,29" fontSize="20" color="#ffff00" vAlign="middle" text="宠物名">

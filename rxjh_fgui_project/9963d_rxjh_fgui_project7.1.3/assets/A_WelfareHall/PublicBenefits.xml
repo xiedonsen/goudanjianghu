@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1334,750">
+  <controller name="page" pages="0,顶武回收,1,强十回收,2,披风领取" selected="0"/>
+  <displayList>
+    <image id="n0_btt9" name="bg" src="btt9tdf" fileName="Images/PublicBenefits/gcfl_bg.png" xy="147,22" size="1046,717" aspect="true">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </image>
+    <component id="n4_btt9" name="btn_close" src="fbc0v4o" fileName="common/btn_close.xml" pkg="st7dgeqq" xy="1109,60">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <list id="n3_btt9" name="SideList" xy="1147,106" size="50,509" overflow="scroll" lineGap="3" defaultItem="ui://cdzhctldbtt9tds" align="center">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </list>
+    <image id="n16_btt9" name="pifeng_bg" src="obgdtd4" fileName="Images/neicefuli/gcfl_bg.png" xy="152,82" size="1012,614" group="n24_btt9"/>
+    <image id="n50_gc6s" name="n50" src="gc6stea" fileName="Images/neicefuli/gcfl_pifeng.png" xy="164,99" size="986,584" group="n24_btt9"/>
+    <graph id="n18_btt9" name="left_touch" xy="175,248" size="476,335" group="n24_btt9" type="rect" lineSize="0" lineColor="#00000000" fillColor="#00ffffff"/>
+    <graph id="n19_btt9" name="right_touch" xy="659,248" size="474,335" group="n24_btt9" type="rect" lineSize="0" lineColor="#00000000" fillColor="#00ffffff"/>
+    <component id="n20_btt9" name="left_buy" src="obgdtd7" fileName="Components/btn_pfgm.xml" xy="286,587" group="n24_btt9"/>
+    <component id="n21_btt9" name="right_buy" src="obgdtd7" fileName="Components/btn_pfgm.xml" xy="767,587" group="n24_btt9"/>
+    <text id="n22_btt9" name="n22" xy="413,307" size="21,90" group="n24_btt9" alpha="0.15" font="ui://st7dgeqq9kdgkvpj" fontSize="16" color="#ffffff" align="center" bold="true" text="点&#xA;击&#xA;详&#xA;情"/>
+    <text id="n23_btt9" name="n23" xy="879,307" size="21,90" group="n24_btt9" alpha="0.11" font="ui://st7dgeqq9kdgkvpj" fontSize="16" color="#333333" align="center" bold="true" text="点&#xA;击&#xA;详&#xA;情"/>
+    <group id="n24_btt9" name="Pifeng" xy="152,82" size="1012,614" advanced="true">
+      <gearDisplay controller="page" pages="2"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </group>
+    <graph id="dw_title_bg" name="title_bg_dw" xy="174,110" size="960,44" group="g_dw" type="rect" lineSize="0" lineColor="#00000000" fillColor="#ff4b4f9f" corner="5,5,0,0"/>
+    <text id="dw_title_name" name="title_name_dw" xy="174,110" size="960,44" group="g_dw" fontSize="22" color="#ffffff" vAlign="middle" autoSize="none" bold="true" text="顶武回收"/>
+    <graph id="dw1_box" name="dw1_box" xy="174,168" size="180,430" group="g_dw" type="rect" lineColor="#66ffffff" fillColor="#cc1b0f2a" corner="8,8,8,8"/>
+    <loader id="dw1_icon" name="dw1_icon" xy="189,186" size="150,150" group="g_dw" align="center" vAlign="middle" fill="scale"/>
+    <text id="dw1_tier" name="dw1_tier" xy="189,344" size="150,26" group="g_dw" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" bold="true" text="一转"/>
+    <text id="dw1_price" name="dw1_price" xy="189,380" size="150,32" group="g_dw" fontSize="22" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="500元宝"/>
+    <text id="dw1_ptip" name="dw1_ptip" xy="189,414" size="150,22" group="g_dw" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="今日回收价格"/>
+    <text id="dw1_count" name="dw1_count" xy="189,454" size="150,26" group="g_dw" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="N把"/>
+    <text id="dw1_ctip" name="dw1_ctip" xy="189,482" size="150,22" group="g_dw" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="已经回收数量"/>
+    <component id="dw1_btn" name="dw1_btn" src="cdzh03" fileName="Components/PublicBenefits/btn_recycle.xml" xy="174,530" size="180,44" group="g_dw">
+      <Button title="回收顶武" titleColor="#ffe08a" titleFontSize="18"/>
+    </component>
+    <graph id="dw2_box" name="dw2_box" xy="369,168" size="180,430" group="g_dw" type="rect" lineColor="#66ffffff" fillColor="#cc1b0f2a" corner="8,8,8,8"/>
+    <loader id="dw2_icon" name="dw2_icon" xy="384,186" size="150,150" group="g_dw" align="center" vAlign="middle" fill="scale"/>
+    <text id="dw2_tier" name="dw2_tier" xy="384,344" size="150,26" group="g_dw" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" bold="true" text="二转"/>
+    <text id="dw2_price" name="dw2_price" xy="384,380" size="150,32" group="g_dw" fontSize="22" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="1000元宝"/>
+    <text id="dw2_ptip" name="dw2_ptip" xy="384,414" size="150,22" group="g_dw" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="今日回收价格"/>
+    <text id="dw2_count" name="dw2_count" xy="384,454" size="150,26" group="g_dw" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="N把"/>
+    <text id="dw2_ctip" name="dw2_ctip" xy="384,482" size="150,22" group="g_dw" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="已经回收数量"/>
+    <component id="dw2_btn" name="dw2_btn" src="cdzh03" fileName="Components/PublicBenefits/btn_recycle.xml" xy="369,530" size="180,44" group="g_dw">
+      <Button title="回收顶武" titleColor="#ffe08a" titleFontSize="18"/>
+    </component>
+    <graph id="dw3_box" name="dw3_box" xy="564,168" size="180,430" group="g_dw" type="rect" lineColor="#66ffffff" fillColor="#cc1b0f2a" corner="8,8,8,8"/>
+    <loader id="dw3_icon" name="dw3_icon" xy="579,186" size="150,150" group="g_dw" align="center" vAlign="middle" fill="scale"/>
+    <text id="dw3_tier" name="dw3_tier" xy="579,344" size="150,26" group="g_dw" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" bold="true" text="三转"/>
+    <text id="dw3_price" name="dw3_price" xy="579,380" size="150,32" group="g_dw" fontSize="22" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="3000元宝"/>
+    <text id="dw3_ptip" name="dw3_ptip" xy="579,414" size="150,22" group="g_dw" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="今日回收价格"/>
+    <text id="dw3_count" name="dw3_count" xy="579,454" size="150,26" group="g_dw" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="N把"/>
+    <text id="dw3_ctip" name="dw3_ctip" xy="579,482" size="150,22" group="g_dw" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="已经回收数量"/>
+    <component id="dw3_btn" name="dw3_btn" src="cdzh03" fileName="Components/PublicBenefits/btn_recycle.xml" xy="564,530" size="180,44" group="g_dw">
+      <Button title="回收顶武" titleColor="#ffe08a" titleFontSize="18"/>
+    </component>
+    <graph id="dw4_box" name="dw4_box" xy="759,168" size="180,430" group="g_dw" type="rect" lineColor="#66ffffff" fillColor="#cc1b0f2a" corner="8,8,8,8"/>
+    <loader id="dw4_icon" name="dw4_icon" xy="774,186" size="150,150" group="g_dw" align="center" vAlign="middle" fill="scale"/>
+    <text id="dw4_tier" name="dw4_tier" xy="774,344" size="150,26" group="g_dw" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" bold="true" text="四转"/>
+    <text id="dw4_price" name="dw4_price" xy="774,380" size="150,32" group="g_dw" fontSize="22" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="5000元宝"/>
+    <text id="dw4_ptip" name="dw4_ptip" xy="774,414" size="150,22" group="g_dw" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="今日回收价格"/>
+    <text id="dw4_count" name="dw4_count" xy="774,454" size="150,26" group="g_dw" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="N把"/>
+    <text id="dw4_ctip" name="dw4_ctip" xy="774,482" size="150,22" group="g_dw" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="已经回收数量"/>
+    <component id="dw4_btn" name="dw4_btn" src="cdzh03" fileName="Components/PublicBenefits/btn_recycle.xml" xy="759,530" size="180,44" group="g_dw">
+      <Button title="回收顶武" titleColor="#ffe08a" titleFontSize="18"/>
+    </component>
+    <graph id="dw5_box" name="dw5_box" xy="954,168" size="180,430" group="g_dw" type="rect" lineColor="#66ffffff" fillColor="#cc1b0f2a" corner="8,8,8,8"/>
+    <loader id="dw5_icon" name="dw5_icon" xy="969,186" size="150,150" group="g_dw" align="center" vAlign="middle" fill="scale"/>
+    <text id="dw5_tier" name="dw5_tier" xy="969,344" size="150,26" group="g_dw" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" bold="true" text="五转"/>
+    <text id="dw5_price" name="dw5_price" xy="969,380" size="150,32" group="g_dw" fontSize="22" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="10000元宝"/>
+    <text id="dw5_ptip" name="dw5_ptip" xy="969,414" size="150,22" group="g_dw" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="今日回收价格"/>
+    <text id="dw5_count" name="dw5_count" xy="969,454" size="150,26" group="g_dw" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="N把"/>
+    <text id="dw5_ctip" name="dw5_ctip" xy="969,482" size="150,22" group="g_dw" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="已经回收数量"/>
+    <component id="dw5_btn" name="dw5_btn" src="cdzh03" fileName="Components/PublicBenefits/btn_recycle.xml" xy="954,530" size="180,44" group="g_dw">
+      <Button title="回收顶武" titleColor="#ffe08a" titleFontSize="18"/>
+    </component>
+    <group id="g_dw" name="Group_dw" xy="174,110" size="960,563" advanced="true">
+      <gearDisplay controller="page" pages="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </group>
+    <graph id="qs_title_bg" name="title_bg_qs" xy="174,110" size="960,44" group="g_qs" type="rect" lineSize="0" lineColor="#00000000" fillColor="#ff4b4f9f" corner="5,5,0,0"/>
+    <text id="qs_title_name" name="title_name_qs" xy="174,110" size="960,44" group="g_qs" fontSize="22" color="#ffffff" vAlign="middle" autoSize="none" bold="true" text="强十回收"/>
+    <graph id="qs1_box" name="qs1_box" xy="174,168" size="180,430" group="g_qs" type="rect" lineColor="#66ffffff" fillColor="#cc1b0f2a" corner="8,8,8,8"/>
+    <loader id="qs1_icon" name="qs1_icon" xy="189,186" size="150,150" group="g_qs" align="center" vAlign="middle" fill="scale"/>
+    <text id="qs1_tier" name="qs1_tier" xy="189,344" size="150,26" group="g_qs" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" bold="true" text="一转"/>
+    <text id="qs1_price" name="qs1_price" xy="189,380" size="150,32" group="g_qs" fontSize="22" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="5500元宝"/>
+    <text id="qs1_ptip" name="qs1_ptip" xy="189,414" size="150,22" group="g_qs" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="今日回收价格"/>
+    <text id="qs1_count" name="qs1_count" xy="189,454" size="150,26" group="g_qs" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="100把"/>
+    <text id="qs1_ctip" name="qs1_ctip" xy="189,482" size="150,22" group="g_qs" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="剩余回收数量"/>
+    <component id="qs1_btn" name="qs1_btn" src="cdzh03" fileName="Components/PublicBenefits/btn_recycle.xml" xy="174,530" size="180,44" group="g_qs">
+      <Button title="强十回收" titleColor="#ffe08a" titleFontSize="18"/>
+    </component>
+    <graph id="qs2_box" name="qs2_box" xy="369,168" size="180,430" group="g_qs" type="rect" lineColor="#66ffffff" fillColor="#cc1b0f2a" corner="8,8,8,8"/>
+    <loader id="qs2_icon" name="qs2_icon" xy="384,186" size="150,150" group="g_qs" align="center" vAlign="middle" fill="scale"/>
+    <text id="qs2_tier" name="qs2_tier" xy="384,344" size="150,26" group="g_qs" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" bold="true" text="二转"/>
+    <text id="qs2_price" name="qs2_price" xy="384,380" size="150,32" group="g_qs" fontSize="22" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="11000元宝"/>
+    <text id="qs2_ptip" name="qs2_ptip" xy="384,414" size="150,22" group="g_qs" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="今日回收价格"/>
+    <text id="qs2_count" name="qs2_count" xy="384,454" size="150,26" group="g_qs" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="70把"/>
+    <text id="qs2_ctip" name="qs2_ctip" xy="384,482" size="150,22" group="g_qs" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="剩余回收数量"/>
+    <component id="qs2_btn" name="qs2_btn" src="cdzh03" fileName="Components/PublicBenefits/btn_recycle.xml" xy="369,530" size="180,44" group="g_qs">
+      <Button title="强石回收" titleColor="#ffe08a" titleFontSize="18"/>
+    </component>
+    <graph id="qs3_box" name="qs3_box" xy="564,168" size="180,430" group="g_qs" type="rect" lineColor="#66ffffff" fillColor="#cc1b0f2a" corner="8,8,8,8"/>
+    <loader id="qs3_icon" name="qs3_icon" xy="579,186" size="150,150" group="g_qs" align="center" vAlign="middle" fill="scale"/>
+    <text id="qs3_tier" name="qs3_tier" xy="579,344" size="150,26" group="g_qs" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" bold="true" text="三转"/>
+    <text id="qs3_price" name="qs3_price" xy="579,380" size="150,32" group="g_qs" fontSize="22" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="18000元宝"/>
+    <text id="qs3_ptip" name="qs3_ptip" xy="579,414" size="150,22" group="g_qs" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="今日回收价格"/>
+    <text id="qs3_count" name="qs3_count" xy="579,454" size="150,26" group="g_qs" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="50把"/>
+    <text id="qs3_ctip" name="qs3_ctip" xy="579,482" size="150,22" group="g_qs" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="剩余回收数量"/>
+    <component id="qs3_btn" name="qs3_btn" src="cdzh03" fileName="Components/PublicBenefits/btn_recycle.xml" xy="564,530" size="180,44" group="g_qs">
+      <Button title="强十回收" titleColor="#ffe08a" titleFontSize="18"/>
+    </component>
+    <graph id="qs4_box" name="qs4_box" xy="759,168" size="180,430" group="g_qs" type="rect" lineColor="#66ffffff" fillColor="#cc1b0f2a" corner="8,8,8,8"/>
+    <loader id="qs4_icon" name="qs4_icon" xy="774,186" size="150,150" group="g_qs" align="center" vAlign="middle" fill="scale"/>
+    <text id="qs4_tier" name="qs4_tier" xy="774,344" size="150,26" group="g_qs" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" bold="true" text="四转"/>
+    <text id="qs4_price" name="qs4_price" xy="774,380" size="150,32" group="g_qs" fontSize="22" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="30000元宝"/>
+    <text id="qs4_ptip" name="qs4_ptip" xy="774,414" size="150,22" group="g_qs" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="今日回收价格"/>
+    <text id="qs4_count" name="qs4_count" xy="774,454" size="150,26" group="g_qs" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="30把"/>
+    <text id="qs4_ctip" name="qs4_ctip" xy="774,482" size="150,22" group="g_qs" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="剩余回收数量"/>
+    <component id="qs4_btn" name="qs4_btn" src="cdzh03" fileName="Components/PublicBenefits/btn_recycle.xml" xy="759,530" size="180,44" group="g_qs">
+      <Button title="强十回收" titleColor="#ffe08a" titleFontSize="18"/>
+    </component>
+    <graph id="qs5_box" name="qs5_box" xy="954,168" size="180,430" group="g_qs" type="rect" lineColor="#66ffffff" fillColor="#cc1b0f2a" corner="8,8,8,8"/>
+    <loader id="qs5_icon" name="qs5_icon" xy="969,186" size="150,150" group="g_qs" align="center" vAlign="middle" fill="scale"/>
+    <text id="qs5_tier" name="qs5_tier" xy="969,344" size="150,26" group="g_qs" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" bold="true" text="五转"/>
+    <text id="qs5_price" name="qs5_price" xy="969,380" size="150,32" group="g_qs" fontSize="22" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="60000元宝"/>
+    <text id="qs5_ptip" name="qs5_ptip" xy="969,414" size="150,22" group="g_qs" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="今日回收价格"/>
+    <text id="qs5_count" name="qs5_count" xy="969,454" size="150,26" group="g_qs" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="10把"/>
+    <text id="qs5_ctip" name="qs5_ctip" xy="969,482" size="150,22" group="g_qs" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="剩余回收数量"/>
+    <component id="qs5_btn" name="qs5_btn" src="cdzh03" fileName="Components/PublicBenefits/btn_recycle.xml" xy="954,530" size="180,44" group="g_qs">
+      <Button title="强十回收" titleColor="#ffe08a" titleFontSize="18"/>
+    </component>
+    <group id="g_qs" name="Group_qs" xy="174,110" size="960,563" advanced="true">
+      <gearDisplay controller="page" pages="1"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </group>
+  </displayList>
+</component>

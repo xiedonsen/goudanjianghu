@@ -210,6 +210,17 @@
     <image id="h4de7x" name="04.png" path="/Images/newattr/"/>
     <component id="arc79a" name="autoRecallCheck.xml" path="/Components/" exported="true"/>
     <image id="jyob9b" name="LS.png" path="/Images/" exported="true"/>
+    <component id="petu01" name="upgradePanl.xml" path="/" exported="true"/>
+    <component id="petu02" name="upgradeCraft.xml" path="/" exported="true"/>
+    <component id="petu03" name="upgradeSlot.xml" path="/" exported="true"/>
+    <image id="petu05" name="upgrade_circle.png" path="/Images/" exported="true"/>
+    <component id="petu06" name="upgradeCraftSlot.xml" path="/" exported="true"/>
+    <image id="petu07" name="fusion_minbtn.png" path="/Images/" exported="true"/>
+    <image id="petu08" name="fusion_btn.png" path="/Images/" exported="true"/>
+    <image id="petu09" name="fusion_numbg.png" path="/Images/" exported="true"/>
+    <component id="petu0a" name="upgradeMinBtn.xml" path="/" exported="true"/>
+    <component id="petu0b" name="upgradeMainBtn.xml" path="/" exported="true"/>
+    <component id="petu0c" name="dianhuaPanl.xml" path="/" exported="true"/>
   </resources>
   <publish name=""/>
 </packageDescription>

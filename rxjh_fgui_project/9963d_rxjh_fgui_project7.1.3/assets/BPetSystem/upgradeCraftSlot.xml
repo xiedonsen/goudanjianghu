@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="110,110">
+  <controller name="c2" pages="0,开,1,锁" selected="0"/>
+  <displayList>
+    <image id="n1_cs" name="frame" src="ehov7m" fileName="Images/通用物品框.png" xy="22,10" size="66,66">
+      <gearDisplay controller="c2" pages="0"/>
+    </image>
+    <image id="n2_cs" name="lock" src="lg9850" fileName="Images/newhc/newsuo.png" xy="36,24">
+      <gearDisplay controller="c2" pages="1"/>
+    </image>
+    <component id="n3_cs" name="itemRoot" src="owf46k" fileName="itemRoot.xml" xy="22,10" size="66,66"/>
+    <loader id="n6_hint" name="hintHead" xy="28,16" size="54,54" visible="false" align="center" vAlign="middle" fill="scale"/>
+    <component id="n5_x" name="btn_x" src="fbc0v4o" fileName="common/btn_close.xml" pkg="st7dgeqq" xy="88,16" size="26,26" visible="false"/>
+    <text id="n4_cs" name="num" xy="0,76" size="123,28" font="SimHei" fontSize="16" color="#ffffff" align="center" vAlign="middle" autoSize="none" strokeColor="#000000" text=""/>
+  </displayList>
+</component>

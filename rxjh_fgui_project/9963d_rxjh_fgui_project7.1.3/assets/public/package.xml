@@ -233,6 +233,14 @@
     <image id="ktc9kvqk" name="2345.png" path="/image/" exported="true"/>
     <image id="i37ikvql" name="bg_first_panel_9-2.png" path="/image/"/>
     <image id="dn9zkvqm" name="bg_first_panel_900.png" path="/image/"/>
+    <image id="kbpgkvqk" name="gxhddi.png" path="/image/NPC&amp;Task/" exported="true"/>
+    <image id="kbpgkvql" name="task_bg2.png" path="/image/NPC&amp;Task/" exported="true"/>
+    <image id="kbpgkvqm" name="task_bg3.png" path="/image/NPC&amp;Task/" exported="true"/>
+    <image id="kbpgkvqn" name="task_btn_bg.png" path="/image/NPC&amp;Task/" exported="true"/>
+    <image id="kbpgkvqo" name="task_namebg.png" path="/image/NPC&amp;Task/" exported="true"/>
+    <image id="kbpgkvqp" name="wcrw.png" path="/image/NPC&amp;Task/" exported="true"/>
+    <image id="kbpgkvqq" name="wcrw_bg.png" path="/image/NPC&amp;Task/" exported="true"/>
+    <image id="kbpgkvqr" name="wcrw_pf.png" path="/image/NPC&amp;Task/" exported="true"/>
   </resources>
   <publish name=""/>
 </packageDescription>

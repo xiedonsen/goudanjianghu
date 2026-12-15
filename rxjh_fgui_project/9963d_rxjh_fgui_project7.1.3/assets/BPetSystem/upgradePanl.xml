@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="274,590">
+  <displayList>
+    <image id="n1_upg" name="bg" src="ehov7n" fileName="Images/半透内容底.png" xy="0,0" size="274,590"/>
+    <loader id="n2_upg" name="pet_head" xy="93,18" size="88,88" url="ui://bphbjao2h9r23n" align="center" vAlign="middle" fill="scale"/>
+    <text id="n3_upg" name="txt_level_title" xy="16,126" size="74,26" font="SimHei" fontSize="16" color="#ffff00" vAlign="middle" autoSize="none" text="等级："/>
+    <text id="n4_upg" name="txt_level" xy="92,126" size="166,26" font="SimHei" fontSize="16" color="#ffffff" vAlign="middle" autoSize="none" text="N级"/>
+    <text id="n5_upg" name="txt_hunger_title" xy="16,169" size="78,26" font="SimHei" fontSize="16" color="#ffff00" vAlign="middle" autoSize="none" text="饥饿值："/>
+    <image id="n6_upg" name="bar_hunger_bg" src="s45r46" fileName="Images/newattr/012.png" xy="96,171" size="150,22"/>
+    <image id="n7_upg" name="bar_hunger_fill" src="s45r45" fileName="Images/newattr/013.png" xy="97,174" size="114,16"/>
+    <text id="n8_upg" name="bar_hunger_pct" xy="96,171" size="150,22" font="SimHei" fontSize="14" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="77%"/>
+    <text id="n9_upg" name="txt_exp_title" xy="16,211" size="78,26" font="SimHei" fontSize="16" color="#ffff00" vAlign="middle" autoSize="none" text="经验值："/>
+    <image id="n10_upg" name="bar_exp_bg" src="s45r46" fileName="Images/newattr/012.png" xy="96,213" size="150,22"/>
+    <image id="n11_upg" name="bar_exp_fill" src="s45r45" fileName="Images/newattr/013.png" xy="97,216" size="49,16"/>
+    <text id="n12_upg" name="bar_exp_pct" xy="96,213" size="150,22" font="SimHei" fontSize="14" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="33%"/>
+    <text id="n13_upg" name="txt_gold_title" xy="16,253" size="78,26" font="SimHei" fontSize="16" color="#ffff00" vAlign="middle" autoSize="none" text="吐金值："/>
+    <text id="n14_upg" name="txt_gold" xy="92,253" size="166,26" font="SimHei" fontSize="16" color="#ffffff" vAlign="middle" autoSize="none" text="100金币/天"/>
+    <component id="n15_upg" name="btn_getgold" src="ehov7r" fileName="wybtn.xml" xy="148,292" size="110,40">
+      <Button title="领取金币" titleColor="#ffff00" titleFontSize="18"/>
+    </component>
+    <text id="n16_upg" name="txt_desc" xy="16,352" size="242,42" font="SimHei" fontSize="14" color="#cccccc" autoSize="height" text="长期饥饿会掉级，长期投喂，能升级。满级可进化"/>
+    <component id="n17_upg" name="btn_upgrade" src="ehov7r" fileName="wybtn.xml" xy="20,500" size="112,40">
+      <Button title="升 级" titleColor="#ffff00" titleFontSize="18"/>
+    </component>
+    <component id="n18_upg" name="btn_feed" src="ehov7r" fileName="wybtn.xml" xy="142,500" size="112,40">
+      <Button title="投 喂" titleColor="#ffff00" titleFontSize="18"/>
+    </component>
+  </displayList>
+</component>

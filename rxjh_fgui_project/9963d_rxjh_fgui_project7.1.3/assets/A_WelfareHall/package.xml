@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="cdzhctld">
+  <resources>
+    <component id="btt9tde" name="PublicBenefits.xml" path="/" exported="true"/>
+    <image id="btt9tdf" name="gcfl_bg.png" path="/Images/PublicBenefits/" exported="true"/>
+    <image id="btt9tdg" name="gcfl_biaoqian1.png" path="/Images/PublicBenefits/" exported="true"/>
+    <image id="btt9tdh" name="gcfl_biaoqian2.png" path="/Images/PublicBenefits/" exported="true"/>
+    <image id="btt9tdq" name="gcfl_qshs_bg2.png" path="/Images/PublicBenefits/" exported="true"/>
+    <image id="btt9tdr" name="gcfl_qshs_qrhs.png" path="/Images/PublicBenefits/" exported="true"/>
+    <component id="btt9tds" name="sideBtn.xml" path="/Components/PublicBenefits/" exported="true"/>
+    <component id="btt9tdx" name="confirm.xml" path="/Components/PublicBenefits/" exported="true"/>
+    <component id="obgdtd7" name="btn_pfgm.xml" path="/Components/" exported="true"/>
+    <image id="obgdtd4" name="gcfl_bg.png" path="/Images/neicefuli/" exported="true"/>
+    <image id="obgdtd5" name="gcfl_gm.png" path="/Images/neicefuli/" exported="true"/>
+    <image id="obgdtd6" name="gcfl_gm2.png" path="/Images/neicefuli/" exported="true"/>
+    <image id="gc6stea" name="gcfl_pifeng.png" path="/Images/neicefuli/" exported="true"/>
+    <component id="cdzh01" name="EquipSlot.xml" path="/Components/PublicBenefits/" exported="true"/>
+    <component id="cdzh02" name="recycleResult.xml" path="/Components/PublicBenefits/" exported="true"/>
+    <component id="cdzh03" name="btn_recycle.xml" path="/Components/PublicBenefits/" exported="true"/>
+    <component id="cdzh04" name="recycleDialog.xml" path="/Components/PublicBenefits/" exported="true"/>
+  </resources>
+  <publish name=""/>
+</packageDescription>

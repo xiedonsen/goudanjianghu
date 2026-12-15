@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1053,586">
+  <displayList>
+    <list id="n2_upg" name="bagList" xy="280,8" size="470,148" layout="flow_hz" overflow="scroll" lineGap="6" colGap="6" lineItemCount="5" defaultItem="ui://bphbjao2owf46j" autoClearItems="true"/>
+    <text id="n3_upg" name="txt_result" xy="777,16" size="250,36" visible="false" font="SimHei" fontSize="22" color="#ffff00" vAlign="middle" autoSize="none" text="得到"/>
+    <text id="n4_upg" name="txt_mat" xy="777,64" size="250,26" visible="false" font="SimHei" fontSize="18" color="#ffffff" autoSize="height" text="需要"/>
+    <text id="n5_upg" name="txt_gold" xy="777,150" size="250,32" visible="false" font="SimHei" fontSize="18" color="#ffff00" vAlign="middle" autoSize="none" text="金币"/>
+    <text id="n6_upg" name="txt_put" xy="777,190" size="250,32" visible="false" font="SimHei" fontSize="18" color="#ffffff" vAlign="middle" autoSize="none" text="已放入 0/5"/>
+    <text id="n7_upg" name="txt_tip" xy="777,240" size="250,160" visible="false" font="SimHei" fontSize="16" color="#cccccc" autoSize="height" text=""/>
+    <component id="n8_upg" name="btn_put" src="fpdq5z" fileName="Components/shuxing/btn_zong.xml" xy="280,160" size="120,36" visible="false">
+      <Button title="一键放入" titleColor="#ffffff" titleFontSize="18"/>
+    </component>
+    <component id="n9_upg" name="btn_ok" src="fpdq5z" fileName="Components/shuxing/btn_zong.xml" xy="907,500" size="120,40" visible="false">
+      <Button title="合成" titleColor="#ffffff" titleFontSize="18"/>
+    </component>
+    <component id="n11_upg" name="slot1" src="petu03" fileName="upgradeSlot.xml" xy="300,8" visible="false"/>
+    <component id="n12_upg" name="slot2" src="petu03" fileName="upgradeSlot.xml" xy="384,8" visible="false"/>
+    <component id="n13_upg" name="slot3" src="petu03" fileName="upgradeSlot.xml" xy="468,8" visible="false"/>
+    <component id="n14_upg" name="slot4" src="petu03" fileName="upgradeSlot.xml" xy="552,8" visible="false"/>
+    <component id="n15_upg" name="slot5" src="petu03" fileName="upgradeSlot.xml" xy="636,8" visible="false"/>
+    <component id="n10_upg" name="craft" src="petu02" fileName="upgradeCraft.xml" xy="656,0" scale="0.95,0.95"/>
+  </displayList>
+</component>

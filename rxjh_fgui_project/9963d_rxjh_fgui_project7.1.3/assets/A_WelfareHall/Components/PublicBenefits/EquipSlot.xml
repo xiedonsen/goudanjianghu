@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="82,82">
+  <displayList>
+    <image id="n0_slt" name="bg" src="btt9tdq" fileName="Images/PublicBenefits/gcfl_qshs_bg2.png" xy="0,0" size="82,82"/>
+    <loader id="n1_slt" name="icon" xy="5,5" size="72,72" align="center" vAlign="middle" fill="scale"/>
+  </displayList>
+</component>

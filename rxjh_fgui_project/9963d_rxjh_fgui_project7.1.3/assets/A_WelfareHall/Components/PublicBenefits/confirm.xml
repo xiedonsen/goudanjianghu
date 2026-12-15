@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="259,52" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <controller name="gray" pages="0,,1," selected="1"/>
+  <displayList>
+    <image id="n3_btt9" name="n3" src="btt9tdr" fileName="Images/PublicBenefits/gcfl_qshs_qrhs.png" xy="0,0"/>
+    <image id="n4_h276" name="n4" src="btt9tdr" fileName="Images/PublicBenefits/gcfl_qshs_qrhs.png" xy="0,0" grayed="true">
+      <gearDisplay controller="gray" pages="1"/>
+    </image>
+  </displayList>
+  <Button/>
+</component>

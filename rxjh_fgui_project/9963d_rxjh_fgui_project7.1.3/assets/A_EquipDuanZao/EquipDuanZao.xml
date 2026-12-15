@@ -2,7 +2,7 @@
 <component size="1334,750">
   <controller name="itemlist" exported="true" pages="0,装备,1,背包" selected="0"/>
   <controller name="tips" exported="true" pages="0,关闭tips,1,打开tips" selected="0"/>
-  <controller name="page" exported="true" pages="3,合成,0,装备强化,2,装备赋予,4,组合" selected="0"/>
+  <controller name="page" exported="true" pages="3,合成,0,装备强化,2,装备赋予,4,组合" selected="1"/>
   <displayList>
     <component id="n1_ler3" name="bg" src="kra4vor" fileName="common/CommonBg.xml" pkg="st7dgeqq" xy="154,46" size="1007,645">
       <relation target="" sidePair="center-center,middle-middle"/>
@@ -10,12 +10,13 @@
     <component id="n3_ler3" name="closebtn" src="izp31" fileName="Components/tongyong/closebtn_yuan.xml" xy="1105,51">
       <relation target="" sidePair="center-center,middle-middle"/>
     </component>
-    <text id="n4_ler3" name="n4" xy="575,53" pivot="0.5,0.5" size="145,36" font="ui://st7dgeqq9kdgkvpj" fontSize="22" color="#9aafbb" align="center" autoSize="none" text="锻造">
+    <text id="n4_ler3" name="n4" xy="635,56" pivot="0.5,0.5" size="139,34" font="ui://st7dgeqq9kdgkvpj" fontSize="22" color="#9aafbb" autoSize="none" text="锻造">
       <relation target="" sidePair="center-center,middle-middle"/>
     </text>
     <image id="n6_ler3" name="n6" src="outzz" fileName="Images/04duanzao/015.png" xy="637,104" size="504,572">
       <relation target="" sidePair="center-center,middle-middle"/>
     </image>
+    <graph id="n53_jkzm" name="n53" xy="637,104" size="504,572" type="rect" lineColor="#00000000" fillColor="#ff1a4f24"/>
     <text id="n44_e79e" name="n44" xy="344,372" pivot="0.5,0.5" size="99,32" fontSize="22" color="#ffff00" align="center" vAlign="middle" autoSize="none" text="背 包">
       <relation target="" sidePair="center-center,middle-middle"/>
     </text>

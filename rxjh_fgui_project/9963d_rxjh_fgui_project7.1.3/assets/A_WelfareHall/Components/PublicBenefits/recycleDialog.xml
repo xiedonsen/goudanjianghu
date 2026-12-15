@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="900,560">
+  <displayList>
+    <graph id="mask" name="mask" xy="0,0" size="900,560" type="rect" lineSize="1" lineColor="#80ffcc66" fillColor="#f01b0f2a" corner="10,10,10,10"/>
+    <graph id="title_bg" name="title_bg" xy="0,0" size="900,44" type="rect" lineSize="0" lineColor="#00000000" fillColor="#ff4b4f9f" corner="10,10,0,0"/>
+    <text id="title_name" name="title_name" xy="0,0" size="900,44" fontSize="22" color="#ffffff" vAlign="middle" autoSize="none" bold="true" text="顶武回收"/>
+    <component id="btn_close" name="btn_close" src="fbc0v4o" fileName="common/btn_close.xml" pkg="st7dgeqq" xy="838,50"/>
+    <text id="equip_title" name="equip_title" xy="10,58" size="200,28" fontSize="20" color="#ffff00" vAlign="middle" autoSize="none" bold="true" text="装备"/>
+    <list id="equipList" name="equipList" xy="10,90" size="532,172" layout="flow_hz" overflow="scroll" lineGap="8" colGap="8" lineItemCount="6" defaultItem="ui://cdzhctldcdzh01" autoClearItems="true">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <text id="bag_title" name="bag_title" xy="10,276" size="200,28" fontSize="20" color="#ffff00" vAlign="middle" autoSize="none" bold="true" text="背包"/>
+    <list id="bagList" name="bagList" xy="10,308" size="532,220" layout="flow_hz" overflow="scroll" lineGap="8" colGap="8" lineItemCount="6" defaultItem="ui://cdzhctldcdzh01" autoClearItems="true">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <component id="put_slot" name="put_slot" src="cdzh01" fileName="Components/PublicBenefits/EquipSlot.xml" xy="682,90" size="96,96"/>
+    <text id="put_tip" name="put_tip" xy="682,90" size="96,96" fontSize="14" color="#cccccc" align="center" vAlign="middle" autoSize="none" text="放入&#xA;武器/装备"/>
+    <text id="txt_price" name="txt_price" xy="570,210" size="320,30" fontSize="20" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="估价：0元宝"/>
+    <text id="txt_has" name="txt_has" xy="570,255" size="320,28" fontSize="18" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="已经回收数量：0 把"/>
+    <text id="txt_left" name="txt_left" xy="570,291" size="320,28" fontSize="18" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="剩余回收数量：0 把"/>
+    <component id="btn_confirm" name="btn_confirm" src="btt9tdx" fileName="Components/PublicBenefits/confirm.xml" xy="601,442"/>
+  </displayList>
+</component>

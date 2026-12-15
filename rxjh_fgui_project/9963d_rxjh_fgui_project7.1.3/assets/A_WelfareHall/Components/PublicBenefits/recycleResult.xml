@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="560,220">
+  <displayList>
+    <graph id="n0_rr" name="bg" xy="0,0" size="560,220" type="rect" lineSize="1" lineColor="#ffcc66" fillColor="#e01b1030" corner="8,8,8,8"/>
+    <text id="n1_rr" name="txt_result" xy="20,36" size="520,96" fontSize="22" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="回收成功：恭喜您获得500元宝"/>
+    <component id="n2_rr" name="btn_ok" src="btt9tdx" fileName="Components/PublicBenefits/confirm.xml" xy="150,140"/>
+  </displayList>
+</component>
