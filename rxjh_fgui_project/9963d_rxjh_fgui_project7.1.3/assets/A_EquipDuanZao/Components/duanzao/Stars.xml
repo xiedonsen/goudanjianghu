@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<component size="272,89">
+<component size="500,89">
   <displayList>
-    <graph id="n40_jkzm" name="star01" xy="0,0" size="32,32" aspect="true" type="eclipse" lineSize="2" lineColor="#ff99ffff" fillColor="#00ffff00"/>
-    <graph id="n41_jkzm" name="star02" xy="60,0" size="32,32" aspect="true" type="eclipse" lineSize="2" lineColor="#ff99ffff" fillColor="#00ffffff"/>
-    <graph id="n42_jkzm" name="star03" xy="120,0" size="32,32" aspect="true" type="eclipse" lineSize="2" lineColor="#ff99ffff" fillColor="#00ffffff"/>
-    <graph id="n43_jkzm" name="star04" xy="180,0" size="32,32" aspect="true" type="eclipse" lineSize="2" lineColor="#ff99ffff" fillColor="#00ffffff"/>
-    <graph id="n44_jkzm" name="star05" xy="240,0" size="32,32" aspect="true" type="eclipse" lineSize="2" lineColor="#ff99ffff" fillColor="#00ffffff"/>
-    <graph id="n45_jkzm" name="star06" xy="0,57" size="32,32" aspect="true" type="eclipse" lineSize="2" lineColor="#ff99ffff" fillColor="#00ffffff"/>
-    <graph id="n46_jkzm" name="star07" xy="60,57" size="32,32" aspect="true" type="eclipse" lineSize="2" lineColor="#ff99ffff" fillColor="#00ffffff"/>
-    <graph id="n47_jkzm" name="star08" xy="120,57" size="32,32" aspect="true" type="eclipse" lineSize="2" lineColor="#ff99ffff" fillColor="#00ffffff"/>
-    <graph id="n48_jkzm" name="star09" xy="180,57" size="32,32" aspect="true" type="eclipse" lineSize="2" lineColor="#ff99ffff" fillColor="#00ffffff"/>
-    <graph id="n49_jkzm" name="star10" xy="240,57" size="32,32" aspect="true" type="eclipse" lineSize="2" lineColor="#ff99ffff" fillColor="#00ffffff"/>
+    <graph id="n40_jkzm" name="star01" xy="8,28" size="32,32" aspect="true" type="eclipse" lineSize="2" lineColor="#ff99ffff" fillColor="#00ffff00"/>
+    <graph id="n41_jkzm" name="star02" xy="58,28" size="32,32" aspect="true" type="eclipse" lineSize="2" lineColor="#ff99ffff" fillColor="#00ffffff"/>
+    <graph id="n42_jkzm" name="star03" xy="108,28" size="32,32" aspect="true" type="eclipse" lineSize="2" lineColor="#ff99ffff" fillColor="#00ffffff"/>
+    <graph id="n43_jkzm" name="star04" xy="158,28" size="32,32" aspect="true" type="eclipse" lineSize="2" lineColor="#ff99ffff" fillColor="#00ffffff"/>
+    <graph id="n44_jkzm" name="star05" xy="208,28" size="32,32" aspect="true" type="eclipse" lineSize="2" lineColor="#ff99ffff" fillColor="#00ffffff"/>
+    <graph id="n45_jkzm" name="star06" xy="256,28" size="32,32" aspect="true" type="eclipse" lineSize="2" lineColor="#ff99ffff" fillColor="#00ffffff"/>
+    <graph id="n46_jkzm" name="star07" xy="306,28" size="32,32" aspect="true" type="eclipse" lineSize="2" lineColor="#ff99ffff" fillColor="#00ffffff"/>
+    <graph id="n47_jkzm" name="star08" xy="356,28" size="32,32" aspect="true" type="eclipse" lineSize="2" lineColor="#ff99ffff" fillColor="#00ffffff"/>
+    <graph id="n48_jkzm" name="star09" xy="406,28" size="32,32" aspect="true" type="eclipse" lineSize="2" lineColor="#ff99ffff" fillColor="#00ffffff"/>
+    <graph id="n49_jkzm" name="star10" xy="456,28" size="32,32" aspect="true" type="eclipse" lineSize="2" lineColor="#ff99ffff" fillColor="#00ffffff"/>
   </displayList>
 </component>

@@ -4,35 +4,36 @@
   <displayList>
     <image id="n50_jkzm" name="n50" src="izp3h" fileName="Images/04duanzao/011.png" xy="180,23" size="129,124" aspect="true"/>
     <component id="n24_egru" name="xzequip" src="s04x13" fileName="Components/duanzao/item_select3.xml" xy="207,45" controller="c1,9,c3,0"/>
-    <component id="n20_jr5a" name="xzqhitem1" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="310,-85" controller="c1,8,c3,2">
+    <component id="n20_jr5a" name="xzqhitem1" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="270,-86" controller="c1,8,c3,2">
       <gearDisplay controller="additem" pages="0,1,2,3"/>
     </component>
-    <component id="n17_o4l6" name="xzitem1" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="15,-78" controller="c3,1">
+    <component id="n17_o4l6" name="xzitem1" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="220,370" controller="c3,1">
       <gearDisplay controller="additem" pages="0,1,2,3"/>
     </component>
-    <component id="n16_o4l6" name="xzitem2" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="121,-78" controller="c3,10">
+    <component id="n16_o4l6" name="xzitem2" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="81,-79" controller="c3,10">
       <gearDisplay controller="additem" pages="0,1,2,3"/>
     </component>
-    <text id="n8_ger5" name="costfont2" xy="139,429" pivot="0,1" size="226,26" visible="false" fontSize="18" color="#fcf1bf" autoSize="none" text="消耗：             1000"/>
-    <component id="n9_ger5" name="costitem1" src="u13q2" fileName="Icons/CommonItem.xml" pkg="st7dgeqq" xy="198,428" size="27,27" visible="false"/>
-    <text id="n26_g17t" name="costfont4" xy="287,332" pivot="0,1" size="200,26" fontSize="18" color="#ff0000" autoSize="none" strokeColor="#000000" text=""/>
-    <component id="n27_w4id" name="xzqhitem3" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="403,-81" controller="c1,6,c3,2">
+    <text id="n8_ger5" name="costfont2" xy="138,631" pivot="0,1" size="226,26" visible="false" fontSize="18" color="#fcf1bf" autoSize="none" text="消耗：             1000"/>
+    <component id="n9_ger5" name="costitem1" src="u13q2" fileName="Icons/CommonItem.xml" pkg="st7dgeqq" xy="197,630" size="27,27" visible="false"/>
+    <text id="n26_g17t" name="costfont4" xy="167,329" pivot="0,1" size="200,26" fontSize="18" color="#ff0000" autoSize="none" strokeColor="#000000" text=""/>
+    <component id="n27_w4id" name="xzqhitem3" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="363,-82" controller="c1,6,c3,2">
       <gearDisplay controller="additem" pages="0,1,2,3"/>
     </component>
-    <component id="n29_e79e" name="xzqhitem2" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="214,-81" controller="c1,3,c3,2">
+    <component id="n29_e79e" name="xzqhitem2" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="174,-82" controller="c1,3,c3,2">
       <gearDisplay controller="additem" pages="0,1,2,3"/>
     </component>
-    <text id="n34_8v8x" name="costfont1" xy="157,396" pivot="0,1" size="227,26" visible="false" fontSize="18" color="#fcf1bf" autoSize="none" text="使用50元宝提升成功率"/>
-    <component id="n35_8v8x" name="ischeck" src="izp3j" fileName="Components/tongyong/checkBox.xml" xy="112,392" visible="false"/>
-    <component id="n36_8v8x" name="qhbtn" src="izp3l" fileName="Components/tongyong/fangbtn.xml" xy="272,480" size="159,53">
+    <text id="n34_8v8x" name="costfont1" xy="156,598" pivot="0,1" size="227,26" visible="false" fontSize="18" color="#fcf1bf" autoSize="none" text="使用50元宝提升成功率"/>
+    <component id="n35_8v8x" name="ischeck" src="izp3j" fileName="Components/tongyong/checkBox.xml" xy="111,594" visible="false"/>
+    <component id="n36_8v8x" name="qhbtn" src="izp3l" fileName="Components/tongyong/fangbtn.xml" xy="272,470" size="159,53">
       <Button title="强 化"/>
     </component>
-    <component id="n37_8v8x" name="btn_clear" src="izp3n" fileName="Components/tongyong/Bbtnlv.xml" xy="80,480">
+    <component id="n37_8v8x" name="btn_clear" src="izp3n" fileName="Components/tongyong/Bbtnlv.xml" xy="80,470">
       <Button title="取 消"/>
     </component>
-    <component id="n40_jkzm" name="stars" src="jkzm14" fileName="Components/duanzao/Stars.xml" xy="115,166"/>
-    <text id="n51_jkzm" name="stone_num" xy="78,297" size="109,26" fontSize="18" color="#ffffff" text="强化石：3 颗"/>
-    <text id="n25_g17t" name="costfont3" xy="289,297" pivot="0,1" size="166,26" fontSize="18" color="#00ff00" autoSize="none" strokeColor="#000000" text="成功率加成：0%"/>
-    <text id="n53_jkzm" name="yuanbao_needed" xy="78,353" size="129,26" fontSize="18" color="#ffffff" text="元宝：100 元宝"/>
+    <component id="n40_jkzm" name="stars" src="jkzm14" fileName="Components/duanzao/Stars.xml" xy="0,142"/>
+    <text id="n51_jkzm" name="stone_num" xy="327,233" size="109,26" fontSize="18" color="#ffffff" text="强化石：3 颗"/>
+    <text id="n25_g17t" name="costfont3" xy="181,298" pivot="0,1" size="166,26" fontSize="18" color="#00ff00" autoSize="none" strokeColor="#000000" text="成功率加成：0%"/>
+    <text id="n53_jkzm" name="yuanbao_needed" xy="34,233" size="129,26" fontSize="18" color="#ffffff" text="元宝：100 元宝"/>
+    <text id="n54_tn8r" name="shuoming" xy="65,535" size="388,28" fontSize="18" color="#fcf1bf" align="center" autoSize="none" text="说明：强化成功，升一级；强化失败，减一级"/>
   </displayList>
 </component>
