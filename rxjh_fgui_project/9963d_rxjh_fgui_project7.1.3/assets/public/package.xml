@@ -182,7 +182,7 @@
     <image id="7c35vp2" name="img_di_2.png" path="/image/" exported="true" scale="9grid" scale9grid="6,6,12,12"/>
     <image id="g2qekvp1" name="black_bg.png" path="/image/" exported="true" scale="9grid" scale9grid="4,4,8,8"/>
     <image id="xd9tkvp2" name="btn_first_green.png" path="/image/" exported="true"/>
-    <image id="plaqkvp3" name="caizhi.png" path="/image/" exported="true" scale9grid="15,15,30,30" qualityOption="source" atlas="alone" duplicatePadding="true"/>
+    <image id="plaqkvp3" name="caizhi.png" path="/image/" exported="true" scale="tile" scale9grid="15,15,30,30" qualityOption="source" atlas="alone" duplicatePadding="true"/>
     <image id="lt7hvob" name="img_equip_di2.png" path="/image/" exported="true"/>
     <image id="plaqkvp4" name="img_equip_di.png" path="/image/" exported="true"/>
     <image id="p8tokvp5" name="img_di_3.png" path="/image/" exported="true"/>
