@@ -550,15 +550,15 @@ function EquipDuanZao.fuyu(actor, data)
     -- 成功率计算
     local sum = math.random(1, 100)
     local basesuc = EquipFYTab[posindex]['sucjl_arr'][nextlv]
+    -- 勾选元宝：先扣 500 普通元宝；判定前将成功率直接设为 100%
     if gxybxh == 1 then
+        local needyb = (EquipFYTab[posindex]['addsucc_arr'] and EquipFYTab[posindex]['addsucc_arr'][1]) or 500
         local ybnum = getItemNum(actor, "元宝")
-        local needyb = EquipFYTab[posindex]['addsucc_arr'][1]
         if ybnum < needyb then
             sendmsg(actor, 9, "元宝不足！！")
             return
         end
         delItemNum(actor, "元宝", needyb)
-        basesuc = basesuc + EquipFYTab[posindex]['addsucc_arr'][2]
     end
     
     -- 幸运符道具
@@ -594,6 +594,10 @@ function EquipDuanZao.fuyu(actor, data)
     -- 检测是否有 无极金尊符 升级加成
     local attrSuc = (abil(actor, 153)/100) or 0
     basesuc = basesuc + attrSuc
+    -- 勾选元宝后成功率固定 100%
+    if gxybxh == 1 then
+        basesuc = 100
+    end
     
     -- 赋予结果判定
     if sum > basesuc then

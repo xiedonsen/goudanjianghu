@@ -4,8 +4,8 @@ local config = {
 		stdmode=5,
 		extraLv=5,
 		addsucc_arr = {
-			[1] = 20,
-			[2] = 5,
+			[1] = 500,
+			[2] = 100,
 		},
 		sucjl_arr = {
 			[1] = 94,
@@ -183,8 +183,8 @@ local config = {
 		idx=2,
 		stdmode=3,
 		addsucc_arr = {
-			[1] = 20,
-			[2] = 5,
+			[1] = 500,
+			[2] = 100,
 		},
 		sucjl_arr = {
 			[1] = 94,

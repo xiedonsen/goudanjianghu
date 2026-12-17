@@ -252,6 +252,8 @@ function EquipDuanZao:InitData()
     -- 点击tips
     FGUI:setOnClickEvent(self._ui.btntips, handler(self, self.btnTipsClicked))
     FGUI:setOnClickEvent(self.tipsbg.closetips, handler(self, self.btnTipsClicked))
+    self.chkReinsertCtrl = nil
+    self.chkProtectCtrl = nil
     if self.rightbg.chk_reinsert then
         self.chkReinsertCtrl = FGUI:getController(self.rightbg.chk_reinsert, "isSelected")
         FGUI:setOnClickEvent(self.rightbg.chk_reinsert, handler(self, self.chkReinsertClicked))
@@ -262,6 +264,9 @@ function EquipDuanZao:InitData()
     end
     self.xzequip = FGUI:ui_delegate(self.rightbg.xzequip)
 
+    self.xzitem1, self.xzitem2 = nil, nil
+    self.xzqhitem1, self.xzqhitem2, self.xzqhitem3, self.xzqhitem4 = nil, nil, nil, nil
+    self.costitem1 = nil
     if self.rightbg.xzitem1 then
         self.xzitem1 = FGUI:ui_delegate(self.rightbg.xzitem1)
     end
@@ -1437,7 +1442,6 @@ function EquipDuanZao:SaveFYSnapshot()
         stdMode = self.selectEquipStdMode,
         qhequiplv = self.qhequiplv or 0,
         qhitem1 = self.qhitem1 or 0,
-        qhitem2 = self.qhitem2 or 0,
         qhitem3 = self.qhitem3 or 0,
         useYuanbao = self.checkBoxIsSelected and self.checkBoxIsSelected.selectedIndex or 0,
     }
@@ -1513,16 +1517,12 @@ function EquipDuanZao:NeedBindStoneConfirm()
     return true
 end
 -----------------------------------------------------------------------
---- TryAutoReinsertFY: 赋予成功/失败后自动重新放入
+--- TryAutoReinsertFY: 赋予结果刷新（无重新放入/提升：保留装备，清材料）
 -----------------------------------------------------------------------
 function EquipDuanZao:TryAutoReinsertFY(data)
     local snap = self._fySnap
     self._fySnap = nil
     if not snap then
-        self:clearequip()
-        return
-    end
-    if not self.chkReinsertCtrl or self.chkReinsertCtrl.selectedIndex ~= 1 then
         self:clearequip()
         return
     end
@@ -1550,15 +1550,6 @@ function EquipDuanZao:TryAutoReinsertFY(data)
     self:clearitem2()
     self:clearitem3()
     self:addequipshow({ index = 0 })
-    if snap.qhitem1 and snap.qhitem1 > 0 then
-        self:ReinsertQHMaterial(snap.qhitem1)
-    end
-    if snap.qhitem2 and snap.qhitem2 > 0 then
-        self:ReinsertQHMaterial(snap.qhitem2)
-    end
-    if snap.qhitem3 and snap.qhitem3 > 0 then
-        self:ReinsertQHMaterial(snap.qhitem3)
-    end
     if self.checkBoxIsSelected and snap.useYuanbao == 1 then
         FGUI:Controller_setSelectedIndex(self.checkBoxIsSelected, 1)
     end
@@ -1589,7 +1580,7 @@ function EquipDuanZao:NeedFuYuProtectConfirm()
 end
 
 -----------------------------------------------------------------------
---- SendFuYuRequest: 发赋予请求
+--- SendFuYuRequest: 发赋予请求（无提升道具；元宝勾选可选）
 -----------------------------------------------------------------------
 function EquipDuanZao:SendFuYuRequest()
     if self:IsQhBtnInCd() then return end
@@ -1598,35 +1589,33 @@ function EquipDuanZao:SendFuYuRequest()
         self:UnlockReqLock()
         return
     end
+    if (self.qhitem3 or 0) == 0 then
+        self:UnlockReqLock()
+        SL:ShowSystemTips("请放入赋予石！")
+        return
+    end
+    local useYuanbao = 0
+    if self.checkBoxIsSelected then
+        useYuanbao = self.checkBoxIsSelected.selectedIndex or 0
+    end
     self:SaveFYSnapshot()
     local EquipDuanZaoData = SL:RequireFile("FGUILayout/A_EquipDuanZao/EquipDuanZaoData")
     EquipDuanZaoData:RequestFuYu({
-        self.qhitem1, self.qhitem2, self.qhitem3,
-        self.qhequipMakeIndex, self.checkBoxIsSelected.selectedIndex,
+        self.qhitem1 or 0, 0, self.qhitem3,
+        self.qhequipMakeIndex, useYuanbao,
         self.isbag
     })
 end
 
 -----------------------------------------------------------------------
---- OnFuYuBtnClicked: 赋予按钮（含保护确认）
+--- OnFuYuBtnClicked: 赋予按钮
 -----------------------------------------------------------------------
 function EquipDuanZao:OnFuYuBtnClicked()
-    if self.qhequipMakeIndex == 0 then return end
-    if self:IsQhBtnInCd() then return end
-    if self:NeedFuYuProtectConfirm() then
-        local dialogData = {}
-        dialogData.title = "温馨提醒"
-        dialogData.btnDesc = { "取消", "确定赋予" }
-        dialogData.str = "操作速度过快，当前已有赋予阶段，未放入属性取玉符，失败将清零赋予属性，是否继续？"
-        dialogData.maskClose = false
-        dialogData.callback = function(tag)
-            if tag == 2 then
-                self:SendFuYuRequest()
-            end
-        end
-        SL:OpenCommonDialog(dialogData)
+    if self.qhequipMakeIndex == 0 then
+        SL:ShowSystemTips("请先放入武器/装备！")
         return
     end
+    if self:IsQhBtnInCd() then return end
     self:SendFuYuRequest()
 end
 -----------------------------------------------------------------------
@@ -1902,7 +1891,11 @@ function EquipDuanZao:upitem1num(itemid,shanType)
             self.qhitem1 = itemid
             FGUI:setVisible(self.xzitem1.itemRoot, true)
             self:setSlotCloseVisible(self.xzitem1, true)
-        elseif itemType == 2 then   -- 提升材料 
+        elseif itemType == 2 then   -- 提升材料（赋予/强化页已移除提升槽）
+            if self.pageControlle.selectedIndex == 2 or not self.xzitem2 then
+                SL:ShowSystemTips("当前页无需放入提升道具")
+                return
+            end
             local itemobj = ItemUtil:ItemShow_Create(itemData, self.xzitem2.itemRoot, extData) 
             self.qhitem2 = itemid
             FGUI:setVisible(self.xzitem2.itemRoot, true)
@@ -2011,13 +2004,18 @@ function EquipDuanZao:succfont()
     local basesuc = 0
     local absRate = 0
     local rateSlot = (self.hcActiveSlot or 1) - 1
+    local page = self.pageControlle.selectedIndex + 1
     if self.pageControlle.selectedIndex == 0 then
-        -- 合成：按当前选中孔显示绝对成功率
-        local page = self.pageControlle.selectedIndex + 1
         local hcIdx = equippos2[page] and equippos2[page][self.selectEquipStdMode]
         if hcIdx and EquipHCTab[hcIdx] and EquipHCTab[hcIdx]['EquipHCRatio_arr'] then
             local rateVal = EquipHCTab[hcIdx]['EquipHCRatio_arr'][rateSlot + 1] or 0
             absRate = math.floor(rateVal / 100)
+        end
+    elseif self.pageControlle.selectedIndex == 2 then
+        local fyIdx = equippos2[page] and equippos2[page][self.selectEquipStdMode]
+        if fyIdx and EquipFYTab[fyIdx] and EquipFYTab[fyIdx]['sucjl_arr'] then
+            local nextLv = (self.qhequiplv or 0) + 1
+            absRate = tonumber(EquipFYTab[fyIdx]['sucjl_arr'][nextLv]) or 0
         end
     end
     if EquipQHItemTab[self.qhitem1] then
@@ -2036,7 +2034,6 @@ function EquipDuanZao:succfont()
             basesuc = basesuc + EquipQHItemTab[self.qhitem2]['addsuccess']
         end
     end
-    local page = self.pageControlle.selectedIndex+1
     if equippos2[page] and equippos2[page][self.selectEquipStdMode] then
         local gxyb, gxcgl = 0, 0
         if self.pageControlle.selectedIndex == 0 and EquipHCTab[equippos2[page][self.selectEquipStdMode]] and EquipHCTab[equippos2[page][self.selectEquipStdMode]]['addsucc_arr']  then
@@ -2049,18 +2046,23 @@ function EquipDuanZao:succfont()
             gxyb = EquipQHTab[equippos2[page][self.selectEquipStdMode]]['addsucc_arr'][1]
             gxcgl = EquipQHTab[equippos2[page][self.selectEquipStdMode]]['addsucc_arr'][2]
         end
-        if self.checkBoxIsSelected and self.checkBoxIsSelected.selectedIndex == 1 then
+        local useYb = self.checkBoxIsSelected and self.checkBoxIsSelected.selectedIndex == 1
+        if useYb and self.pageControlle.selectedIndex ~= 2 then
             basesuc = basesuc + gxcgl
         end
         if self.rightbg.costfont3 then
-            if self.pageControlle.selectedIndex == 0 then
+            if self.pageControlle.selectedIndex == 2 then
+                -- 赋予：勾选元宝后成功率直接显示 100%
+                local showRate = useYb and 100 or (absRate + basesuc)
+                FGUI:GTextField_setText(self.rightbg.costfont3, "成功率：" .. showRate .. "%")
+            elseif self.pageControlle.selectedIndex == 0 then
                 FGUI:GTextField_setText(self.rightbg.costfont3, "成功率：" .. (absRate + basesuc) .. "%")
             else
                 FGUI:GTextField_setText(self.rightbg.costfont3, "成功率加成：" .. basesuc .. "%")
             end
         end
         if self.rightbg.costfont1 then
-            if self.pageControlle.selectedIndex == 0 then
+            if self.pageControlle.selectedIndex == 0 or self.pageControlle.selectedIndex == 2 then
                 FGUI:GTextField_setText(self.rightbg.costfont1, "消耗：" .. gxyb .. "元宝\n成功率：+" .. gxcgl .. "%")
             else
                 FGUI:GTextField_setText(self.rightbg.costfont1, "使用" .. gxyb .. "元宝提升" .. gxcgl .. "%成功率")
@@ -2073,7 +2075,7 @@ function EquipDuanZao:succfont()
     if self.pageControlle.selectedIndex == 1 then
         self:RefreshQHStoneAndStars()
     end
-    -- 更新右侧银两消耗显示 ItemEquip_cfg
+    -- 更新右侧银两/金币消耗显示
     if self.qhequipMakeIndex == 0 then
         if self.rightbg.costfont2 then FGUI:setVisible(self.rightbg.costfont2, false) end
         if self.rightbg.costitem1 then FGUI:setVisible(self.rightbg.costitem1, false) end
@@ -2089,14 +2091,15 @@ function EquipDuanZao:succfont()
         return
     end
     local extData = {}
-    extData.hideTip = false -- 是否隐藏默认的Tip
+    extData.hideTip = false
     extData.itemTipData = itemData
-    extData.clickCallback = false -- 单击事件回调
-    extData.doubleClickCallback = false -- 双击事件回调
-    extData.bgVisible = false -- 背景隐藏
+    extData.clickCallback = false
+    extData.doubleClickCallback = false
+    extData.bgVisible = false
     local equipData = ItemEquip_cfg[itemData.ID]
     local isshow = false
     local ZHUHE_GOLD_COST = 1000000
+    local FY_GOLD_COST = 8888
     if self.pageControlle.selectedIndex == 3 then
         if self.qhequipMakeIndex ~= 0 and self.qhequipMakeIndex2 ~= 0 and self.rightbg.costfont2 then
             isshow = true
@@ -2117,9 +2120,12 @@ function EquipDuanZao:succfont()
                 ItemUtil:ItemShow_Create(ylitemData, self.rightbg.costitem1, extData)
             end
         end
+    elseif self.pageControlle.selectedIndex == 2 and self.rightbg.costfont2 then
+        isshow = true
+        FGUI:GTextField_setText(self.rightbg.costfont2, "消耗：    " .. FY_GOLD_COST .. " 金币")
     end
     if self.rightbg.costfont2 then FGUI:setVisible(self.rightbg.costfont2, isshow) end
-    if self.rightbg.costitem1 then FGUI:setVisible(self.rightbg.costitem1, isshow) end
+    if self.rightbg.costitem1 then FGUI:setVisible(self.rightbg.costitem1, isshow and self.pageControlle.selectedIndex ~= 2) end
 end
 
 return EquipDuanZao
