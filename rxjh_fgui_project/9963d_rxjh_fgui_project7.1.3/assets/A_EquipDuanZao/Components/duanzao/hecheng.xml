@@ -2,40 +2,41 @@
 <component size="500,580">
   <controller name="additem" exported="true" pages="0,关闭选择框,1,打开选择装备框,2,打开选择幸运符框,3,打开选择提升道具框" selected="0"/>
   <displayList>
+    <image id="n50_hcbg" name="equip_frame" src="izp3h" fileName="Images/04duanzao/011.png" xy="185,0" size="129,124" aspect="true"/>
     <component id="n42_8v8x" name="xzequip" src="s04x13" fileName="Components/duanzao/item_select3.xml" xy="213,18" controller="c1,9,c3,0"/>
-    <component id="n43_8v8x" name="xzqhitem1" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="28,110" controller="c1,8,c3,3">
+    <component id="n43_8v8x" name="xzqhitem1" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="28,130" controller="c1,8,c3,3">
       <gearDisplay controller="additem" pages="0,1,2,3"/>
     </component>
-    <component id="n59_hc2" name="xzqhitem2" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="148,110" controller="c1,8,c3,3">
+    <component id="n59_hc2" name="xzqhitem2" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="148,130" controller="c1,8,c3,3">
       <gearDisplay controller="additem" pages="0,1,2,3"/>
     </component>
-    <component id="n60_hc3" name="xzqhitem3" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="268,110" controller="c1,8,c3,3">
+    <component id="n60_hc3" name="xzqhitem3" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="268,130" controller="c1,8,c3,3">
       <gearDisplay controller="additem" pages="0,1,2,3"/>
     </component>
-    <component id="n61_hc4" name="xzqhitem4" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="388,110" controller="c1,8,c3,3">
+    <component id="n61_hc4" name="xzqhitem4" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="388,130" controller="c1,8,c3,3">
       <gearDisplay controller="additem" pages="0,1,2,3"/>
     </component>
-    <component id="n62_hb1" name="qhbtn1" src="izp3l" fileName="Components/tongyong/fangbtn.xml" xy="22,215" size="85,40">
+    <component id="n62_hb1" name="qhbtn1" src="izp3l" fileName="Components/tongyong/fangbtn.xml" xy="22,235" size="85,40">
       <Button title="合成"/>
     </component>
-    <component id="n63_hb2" name="qhbtn2" src="izp3l" fileName="Components/tongyong/fangbtn.xml" xy="142,215" size="85,40">
+    <component id="n63_hb2" name="qhbtn2" src="izp3l" fileName="Components/tongyong/fangbtn.xml" xy="142,235" size="85,40">
       <Button title="合成"/>
     </component>
-    <component id="n64_hb3" name="qhbtn3" src="izp3l" fileName="Components/tongyong/fangbtn.xml" xy="262,215" size="85,40">
+    <component id="n64_hb3" name="qhbtn3" src="izp3l" fileName="Components/tongyong/fangbtn.xml" xy="262,235" size="85,40">
       <Button title="合成"/>
     </component>
-    <component id="n65_hb4" name="qhbtn4" src="izp3l" fileName="Components/tongyong/fangbtn.xml" xy="382,215" size="85,40">
+    <component id="n65_hb4" name="qhbtn4" src="izp3l" fileName="Components/tongyong/fangbtn.xml" xy="382,235" size="85,40">
       <Button title="合成"/>
     </component>
-    <text id="n49_8v8x" name="costfont3" xy="137,270" pivot="0,1" size="226,26" fontSize="18" color="#00ff00" align="center" autoSize="none" strokeColor="#000000" text="成功率：0%"/>
-    <text id="n50_8v8x" name="costfont4" xy="112,298" pivot="0,1" size="277,26" fontSize="18" color="#ff0000" align="center" autoSize="none" strokeColor="#000000" text=""/>
-    <component id="n44_8v8x" name="xzitem1" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="213,330" controller="c3,1">
+    <text id="n49_8v8x" name="costfont3" xy="137,290" pivot="0,1" size="226,26" fontSize="18" color="#00ff00" align="center" autoSize="none" strokeColor="#000000" text="成功率：0%"/>
+    <text id="n50_8v8x" name="costfont4" xy="112,318" pivot="0,1" size="277,26" fontSize="18" color="#ff0000" align="center" autoSize="none" strokeColor="#000000" text=""/>
+    <component id="n44_8v8x" name="xzitem1" src="izp3f" fileName="Components/duanzao/item_select2.xml" xy="213,350" controller="c3,1">
       <gearDisplay controller="additem" pages="0,1,2,3"/>
     </component>
-    <text id="n46_8v8x" name="costfont2" xy="24,433" pivot="0,1" size="226,26" fontSize="18" color="#fcf1bf" autoSize="none" text="消耗：             1000"/>
-    <component id="n47_8v8x" name="costitem1" src="u13q2" fileName="Icons/CommonItem.xml" pkg="st7dgeqq" xy="80,443" size="27,27" visible="false"/>
-    <component id="n54_8v8x" name="ischeck" src="izp3j" fileName="Components/tongyong/checkBox.xml" xy="279,430"/>
-    <text id="n53_8v8x" name="costfont1" xy="321,419" pivot="0,1" size="170,50" fontSize="16" color="#fcf1bf" autoSize="none" text="消耗：50元宝&#xA;成功率：+5%"/>
+    <text id="n46_8v8x" name="costfont2" xy="24,449" pivot="0,1" size="226,26" fontSize="18" color="#fcf1bf" autoSize="none" text="消耗：             1000"/>
+    <component id="n47_8v8x" name="costitem1" src="u13q2" fileName="Icons/CommonItem.xml" pkg="st7dgeqq" xy="80,459" size="27,27" visible="false"/>
+    <component id="n54_8v8x" name="ischeck" src="izp3j" fileName="Components/tongyong/checkBox.xml" xy="279,446"/>
+    <text id="n53_8v8x" name="costfont1" xy="321,435" pivot="0,1" size="170,50" fontSize="16" color="#fcf1bf" autoSize="none" text="消耗：50元宝&#xA;成功率：+5%"/>
     <component id="n55_8v8x" name="qhbtn" src="izp3l" fileName="Components/tongyong/fangbtn.xml" xy="272,510" size="159,53" visible="false">
       <Button title="合 成"/>
     </component>
