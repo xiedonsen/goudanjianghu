@@ -172,10 +172,6 @@ function EquipDuanZao.qianghua(actor, data)
     local gxybxh = tonumber(data[5])
     local isbag = tonumber(data[6])
     if equipmakeIndex == "0" then return end
-    if xhitemid3 == 0 then
-        sendmsg(actor, 9, "请放入强化石！")
-        return
-    end
     linkitembymakeindex(actor, equipmakeIndex)
     local equipObj = itemobjbymakeindex(actor, equipmakeIndex)
     local stdmode = tonumber(getiteminfo(equipObj, "STDMODE") or -1)
@@ -213,26 +209,35 @@ function EquipDuanZao.qianghua(actor, data)
         return
     end
     
-    -- 材料消耗判断
+    -- 材料消耗：按配置自动识别强化石，无需手动放槽
     local xhIndex = hclv + 1
-    local xhitemtab = EquipQHTab[posindex]['xhitemList'][xhIndex]
-    local stoneNum = xhitemtab[3]
-    local stoneId = xhitemtab[2]
-    
-    -- 槽位必须是已登记的强化石(itemtype=5)，按实际放入的ID扣料
-    if not EquipQHItemTab[xhitemid3] or EquipQHItemTab[xhitemid3].itemtype ~= 5 then
-        sendmsg(actor, 9, "请放入强化石！")
+    local xhitemtab = EquipQHTab[posindex]['xhitemList'] and EquipQHTab[posindex]['xhitemList'][xhIndex]
+    if not xhitemtab then
+        sendmsg(actor, 9, "强化石配置错误！")
         return
     end
-    stoneId = xhitemid3
+    local stoneNum = xhitemtab[3] or 0
+    local stoneId = xhitemtab[2] or 0
+    -- 兼容：客户端仍可指定同类型强化石（如新手强化石5006）
+    if xhitemid3 and xhitemid3 > 0 then
+        if not EquipQHItemTab[xhitemid3] or EquipQHItemTab[xhitemid3].itemtype ~= 5 then
+            sendmsg(actor, 9, "强化石不足")
+            return
+        end
+        if not checkQHMaterialLimit(actor, xhitemid3, stdmode, 5) then return end
+        stoneId = xhitemid3
+    end
+    if not stoneId or stoneId == 0 or stoneNum <= 0 then
+        sendmsg(actor, 9, "强化石配置错误！")
+        return
+    end
     
     if not checkQHMaterialLimit(actor, xhitemid, stdmode, 1) then return end
     if not checkQHMaterialLimit(actor, xhitemid2, stdmode, 2) then return end
-    if not checkQHMaterialLimit(actor, xhitemid3, stdmode, 5) then return end
     
     local name, num = Player.checkItemNumByTable(actor, {{stoneId, stoneNum}})
     if name then
-        sendmsg(actor, 9, "" .. name .. "不足")
+        sendmsg(actor, 9, "强化石不足")
         return
     end
     
