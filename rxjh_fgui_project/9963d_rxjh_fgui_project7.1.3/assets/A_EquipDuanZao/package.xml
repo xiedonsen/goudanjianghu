@@ -16,13 +16,13 @@
     <component id="izp3c" name="qianghua.xml" path="/Components/duanzao/"/>
     <image id="izp3d" name="03.png" path="/Images/04duanzao/"/>
     <image id="izp3e" name="012.png" path="/Images/04duanzao/"/>
-    <component id="izp3f" name="item_select2.xml" path="/Components/duanzao/"/>
+    <component id="izp3f" name="item_select2.xml" path="/Components/duanzao/" exported="true"/>
     <image id="izp3g" name="09.png" path="/Images/04duanzao/"/>
     <image id="izp3h" name="011.png" path="/Images/04duanzao/"/>
     <image id="izp3i" name="07.png" path="/Images/04duanzao/"/>
     <component id="izp3j" name="checkBox.xml" path="/Components/tongyong/"/>
     <image id="izp3k" name="gou.png" path="/Images/04duanzao/"/>
-    <component id="izp3l" name="fangbtn.xml" path="/Components/tongyong/"/>
+    <component id="izp3l" name="fangbtn.xml" path="/Components/tongyong/" exported="true"/>
     <image id="izp3m" name="btn_hong.png" path="/Images/0tongyong/" scale="9grid" scale9grid="16,13,32,26"/>
     <component id="izp3n" name="Bbtnlv.xml" path="/Components/tongyong/"/>
     <image id="izp3o" name="btn_lv.png" path="/Images/0tongyong/" scale="9grid" scale9grid="39,13,78,26"/>

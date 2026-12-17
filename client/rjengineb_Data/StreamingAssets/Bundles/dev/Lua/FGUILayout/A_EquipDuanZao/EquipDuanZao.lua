@@ -158,12 +158,7 @@ function EquipDuanZao:Create()
         self:UnlockReqLock()
         self:GetPageData()
         self:RefrsList()
-        if tonumber(data.param1) == 1 then
-            self._hcSnap = nil
-            self:clearequip()
-        else
-            self:TryAutoReinsertHC()
-        end
+        self:TryAutoReinsertHC(data)
         self:succfont()
     end))
 
@@ -278,6 +273,9 @@ function EquipDuanZao:InitData()
     if self.rightbg.xzqhitem3 then
         self.xzqhitem3 = FGUI:ui_delegate(self.rightbg.xzqhitem3)
     end
+    if self.rightbg.xzqhitem4 then
+        self.xzqhitem4 = FGUI:ui_delegate(self.rightbg.xzqhitem4)
+    end
     if self.rightbg.costitem1 then
         self.costitem1 = FGUI:ui_delegate(self.rightbg.costitem1)
     end
@@ -287,13 +285,24 @@ function EquipDuanZao:InitData()
     self.selectEquipID = 0
     self.qhequiplv = 0  -- 选中装备对应功能等级
     self.qhitem3Makeid = 0
+    self.hcStoneIds = { 0, 0, 0, 0 }
+    self.hcStoneMakeIds = { 0, 0, 0, 0 }
+    self.hcActiveSlot = 1
     self.additemshowlist = {}
 
+    if self.pageControlle.selectedIndex == 0 then
+        self:EnsureHcMultiSlots()
+        self:BindHcSlotEvents()
+        if self.rightbg.qhbtn then
+            FGUI:setVisible(self.rightbg.qhbtn, false)
+        end
+    end
+
     FGUI:setOnClickEvent(self.rightbg['qhbtn'], function()
-        --local EquipDuanZaoData = SL:RequireFile("FGUILayout/A_EquipDuanZao/EquipDuanZaoData")
-        if self.pageControlle.selectedIndex == 0 then           -- 合成
+        if self.pageControlle.selectedIndex == 0 then
+            -- 合成页改为各孔独立按钮，保留兜底
             if self:IsQhBtnInCd() then return end
-            self:SendHeChengRequest()
+            self:SendHeChengRequest(self.hcActiveSlot or 1)
         elseif self.pageControlle.selectedIndex == 2 then
             self:OnFuYuBtnClicked()
         elseif self.pageControlle.selectedIndex == 3 then
@@ -350,6 +359,202 @@ function EquipDuanZao:InitData()
     end)
     self:BindSlotCloseButtons()
 
+end
+
+-----------------------------------------------------------------------
+--- EnsureHcMultiSlots: 合成页保证 4 石槽 + 4 合成按钮（未发布 FGUI 时运行时补齐）
+-----------------------------------------------------------------------
+function EquipDuanZao:EnsureHcMultiSlots()
+    if not self.rightbg or self.pageControlle.selectedIndex ~= 0 then
+        return
+    end
+    local panel = self._ui and self._ui.panl_hc
+    if not panel then
+        return
+    end
+    self._hcExtraSlots = self._hcExtraSlots or {}
+    self._hcExtraBtns = self._hcExtraBtns or {}
+    local slotPos = {
+        { 28, 120 }, { 148, 120 }, { 268, 120 }, { 388, 120 },
+    }
+    local btnPos = {
+        { 22, 205 }, { 142, 205 }, { 262, 205 }, { 382, 205 },
+    }
+    for i = 1, 4 do
+        local slotName = "xzqhitem" .. i
+        local slotObj = self.rightbg[slotName] or self._hcExtraSlots[i]
+        if not slotObj then
+            slotObj = FGUI:CreateObject(panel, "A_EquipDuanZao", "item_select2", false)
+            if slotObj then
+                pcall(function() slotObj.name = slotName end)
+                local c1 = FGUI:getController(slotObj, "c1")
+                local c3 = FGUI:getController(slotObj, "c3")
+                if c1 then FGUI:Controller_setSelectedIndex(c1, 8) end
+                if c3 then FGUI:Controller_setSelectedIndex(c3, 3) end
+                self._hcExtraSlots[i] = slotObj
+            end
+        end
+        if slotObj then
+            self.rightbg[slotName] = slotObj
+            self._hcExtraSlots[i] = slotObj
+            FGUI:setPosition(slotObj, slotPos[i][1], slotPos[i][2])
+            FGUI:setVisible(slotObj, true)
+            self["xzqhitem" .. i] = FGUI:ui_delegate(slotObj)
+            local slotUi = self["xzqhitem" .. i]
+            if slotUi and slotUi.n10 then
+                FGUI:GTextField_setText(slotUi.n10, "合成石" .. i)
+            end
+        end
+        local btnName = "qhbtn" .. i
+        local btnObj = self.rightbg[btnName] or self._hcExtraBtns[i]
+        if not btnObj then
+            btnObj = FGUI:CreateObject(panel, "A_EquipDuanZao", "fangbtn", false)
+            if btnObj then
+                pcall(function() btnObj.name = btnName end)
+                FGUI:setSize(btnObj, 85, 40)
+                FGUI:GButton_setTitle(btnObj, "合成")
+                self._hcExtraBtns[i] = btnObj
+            end
+        end
+        if btnObj then
+            self.rightbg[btnName] = btnObj
+            self._hcExtraBtns[i] = btnObj
+            FGUI:setPosition(btnObj, btnPos[i][1], btnPos[i][2])
+            FGUI:setVisible(btnObj, true)
+        end
+    end
+    if self.rightbg.xzequip then
+        FGUI:setPosition(self.rightbg.xzequip, 213, 18)
+    end
+    if self.rightbg.xzitem1 then
+        FGUI:setPosition(self.rightbg.xzitem1, 213, 320)
+    end
+    if self.rightbg.costfont3 then
+        FGUI:setPosition(self.rightbg.costfont3, 137, 260)
+    end
+    if self.rightbg.costfont4 then
+        FGUI:setPosition(self.rightbg.costfont4, 112, 288)
+    end
+    if self.rightbg.costfont2 then
+        FGUI:setPosition(self.rightbg.costfont2, 24, 433)
+    end
+    if self.rightbg.costitem1 then
+        FGUI:setPosition(self.rightbg.costitem1, 80, 443)
+    end
+    if self.rightbg.ischeck then
+        FGUI:setPosition(self.rightbg.ischeck, 279, 430)
+    end
+    if self.rightbg.costfont1 then
+        FGUI:setPosition(self.rightbg.costfont1, 321, 419)
+    end
+    if self.rightbg.btn_clear then
+        FGUI:setPosition(self.rightbg.btn_clear, 170, 510)
+    end
+    if self.rightbg.qhbtn then
+        FGUI:setVisible(self.rightbg.qhbtn, false)
+    end
+    if self.rightbg.n40 then FGUI:setVisible(self.rightbg.n40, false) end
+    if self.rightbg.n41 then FGUI:setVisible(self.rightbg.n41, false) end
+end
+
+-----------------------------------------------------------------------
+--- BindHcSlotEvents: 合成页槽位选择 + 独立合成按钮
+-----------------------------------------------------------------------
+function EquipDuanZao:BindHcSlotEvents()
+    if self.pageControlle.selectedIndex ~= 0 then
+        return
+    end
+    for i = 1, 4 do
+        local slotObj = self.rightbg and self.rightbg["xzqhitem" .. i]
+        if slotObj then
+            FGUI:setOnClickEvent(slotObj, function()
+                self:SetHcActiveSlot(i)
+            end)
+        end
+        local btnObj = self.rightbg and self.rightbg["qhbtn" .. i]
+        if btnObj then
+            FGUI:setOnClickEvent(btnObj, function()
+                if self:IsQhBtnInCd() then return end
+                self:SendHeChengRequest(i)
+            end)
+        end
+    end
+    self:SetHcActiveSlot(self.hcActiveSlot or 1)
+end
+
+function EquipDuanZao:SetHcActiveSlot(slot)
+    slot = tonumber(slot) or 1
+    if slot < 1 then slot = 1 end
+    if slot > 4 then slot = 4 end
+    self.hcActiveSlot = slot
+    for i = 1, 4 do
+        local slotUi = self["xzqhitem" .. i]
+        if slotUi and slotUi.shan_di then
+            FGUI:setVisible(slotUi.shan_di, i == slot)
+        end
+    end
+end
+
+function EquipDuanZao:GetHcSlotUi(slot)
+    return self["xzqhitem" .. (tonumber(slot) or 0)]
+end
+
+function EquipDuanZao:ClearHcStoneSlot(slot)
+    slot = tonumber(slot) or 0
+    if slot < 1 or slot > 4 then return end
+    local slotUi = self:GetHcSlotUi(slot)
+    if slotUi then
+        if slotUi.itemRoot and FGUI:GetChildCount(slotUi.itemRoot) > 0 then
+            FGUI:RemoveChildAt(slotUi.itemRoot, 0, true)
+        end
+        if slotUi.num then
+            FGUI:GTextField_setText(slotUi.num, "")
+        end
+        self:setSlotCloseVisible(slotUi, false)
+    end
+    if self.hcStoneIds then
+        self.hcStoneIds[slot] = 0
+    end
+    if self.hcStoneMakeIds then
+        self.hcStoneMakeIds[slot] = 0
+    end
+    if slot == 1 then
+        self.qhitem3 = 0
+        self.qhitem3Makeid = 0
+    end
+end
+
+function EquipDuanZao:ShowHcStoneInSlot(slot, itemID, makeIndex)
+    slot = tonumber(slot) or 0
+    itemID = tonumber(itemID) or 0
+    if slot < 1 or slot > 4 or itemID == 0 then return end
+    local slotUi = self:GetHcSlotUi(slot)
+    if not slotUi or not slotUi.itemRoot then return end
+    if FGUI:GetChildCount(slotUi.itemRoot) > 0 then
+        FGUI:RemoveChildAt(slotUi.itemRoot, 0, true)
+    end
+    local itemData = SL:GetValue("ITEM_DATA", itemID)
+    if not itemData then return end
+    local extData = {}
+    extData.hideTip = false
+    extData.itemTipData = { isEquipQH = false }
+    extData.clickCallback = false
+    extData.doubleClickCallback = false
+    extData.bgVisible = false
+    local itemobj = ItemUtil:ItemShow_Create(itemData, slotUi.itemRoot, extData)
+    if itemobj and itemobj.hideArrow then
+        itemobj:hideArrow()
+    end
+    FGUI:setVisible(slotUi.itemRoot, true)
+    self:setSlotCloseVisible(slotUi, true)
+    self.hcStoneIds = self.hcStoneIds or { 0, 0, 0, 0 }
+    self.hcStoneMakeIds = self.hcStoneMakeIds or { 0, 0, 0, 0 }
+    self.hcStoneIds[slot] = itemID
+    self.hcStoneMakeIds[slot] = makeIndex or 0
+    if slot == 1 then
+        self.qhitem3 = itemID
+        self.qhitem3Makeid = makeIndex or 0
+    end
 end
 
 -----------------------------------------------------------------------
@@ -726,6 +931,7 @@ function EquipDuanZao:hideAllSlotCloseButtons()
     self:setSlotCloseVisible(self.xzqhitem1, false)
     self:setSlotCloseVisible(self.xzqhitem2, false)
     self:setSlotCloseVisible(self.xzqhitem3, false)
+    self:setSlotCloseVisible(self.xzqhitem4, false)
 end
 
 function EquipDuanZao:BindSlotCloseButtons()
@@ -755,18 +961,30 @@ function EquipDuanZao:BindSlotCloseButtons()
             end)
         end
     end
-    if self.xzqhitem1 and self.xzqhitem1.closeitembtn then
-        FGUI:setOnClickEvent(self.xzqhitem1.closeitembtn, function()
-            if self.pageControlle.selectedIndex == 3 then
-                self:clearZhuHeCloak()
-            else
-                self:clearQhStoneSlots()
+    if self.pageControlle.selectedIndex == 0 then
+        for i = 1, 4 do
+            local slotUi = self["xzqhitem" .. i]
+            if slotUi and slotUi.closeitembtn then
+                FGUI:setOnClickEvent(slotUi.closeitembtn, function()
+                    self:ClearHcStoneSlot(i)
+                    self:succfont()
+                end)
             end
-            self:succfont()
-        end)
+        end
+    else
+        if self.xzqhitem1 and self.xzqhitem1.closeitembtn then
+            FGUI:setOnClickEvent(self.xzqhitem1.closeitembtn, function()
+                if self.pageControlle.selectedIndex == 3 then
+                    self:clearZhuHeCloak()
+                else
+                    self:clearQhStoneSlots()
+                end
+                self:succfont()
+            end)
+        end
+        bindQhStoneClose(self.xzqhitem2)
+        bindQhStoneClose(self.xzqhitem3)
     end
-    bindQhStoneClose(self.xzqhitem2)
-    bindQhStoneClose(self.xzqhitem3)
 end
 
 function EquipDuanZao:clearZhuHeCloak()
@@ -795,26 +1013,32 @@ function EquipDuanZao:clearEquipOnly()
 end
 
 function EquipDuanZao:clearQhStoneSlots()
-    local slots = { self.xzqhitem1, self.xzqhitem2, self.xzqhitem3 }
-    for i = 1, #slots do
-        local slotUi = slots[i]
-        if slotUi then
-            if slotUi.itemRoot and FGUI:GetChildCount(slotUi.itemRoot) > 0 then
-                FGUI:RemoveChildAt(slotUi.itemRoot, 0, true)
-            end
-            if slotUi.num then
-                FGUI:GTextField_setText(slotUi.num, "")
-            end
-            self:setSlotCloseVisible(slotUi, false)
-            if self.selectEquipStdMode == 0 and self.pageControlle.selectedIndex ~= 3 then
-                if slotUi.itemRoot then
-                    FGUI:setVisible(slotUi.itemRoot, false)
+    if self.pageControlle.selectedIndex == 0 then
+        for i = 1, 4 do
+            self:ClearHcStoneSlot(i)
+        end
+    else
+        local slots = { self.xzqhitem1, self.xzqhitem2, self.xzqhitem3 }
+        for i = 1, #slots do
+            local slotUi = slots[i]
+            if slotUi then
+                if slotUi.itemRoot and FGUI:GetChildCount(slotUi.itemRoot) > 0 then
+                    FGUI:RemoveChildAt(slotUi.itemRoot, 0, true)
+                end
+                if slotUi.num then
+                    FGUI:GTextField_setText(slotUi.num, "")
+                end
+                self:setSlotCloseVisible(slotUi, false)
+                if self.selectEquipStdMode == 0 and self.pageControlle.selectedIndex ~= 3 then
+                    if slotUi.itemRoot then
+                        FGUI:setVisible(slotUi.itemRoot, false)
+                    end
                 end
             end
         end
+        self.qhitem3 = 0
+        self.qhitem3Makeid = 0
     end
-    self.qhitem3 = 0
-    self.qhitem3Makeid = 0
     if self.rightbg and self.rightbg.costfont4 then
         FGUI:GTextField_setText(self.rightbg.costfont4, "")
     end
@@ -1007,21 +1231,40 @@ function EquipDuanZao:TryLockReq()
 end
 
 -----------------------------------------------------------------------
---- SendHeChengRequest: 发合成请求（含点击锁）
+--- SendHeChengRequest: 发合成请求（slot 1-4 对应孔位 0-3）
 -----------------------------------------------------------------------
-function EquipDuanZao:SendHeChengRequest()
+function EquipDuanZao:SendHeChengRequest(slot)
+    slot = tonumber(slot) or (self.hcActiveSlot or 1)
+    if slot < 1 then slot = 1 end
+    if slot > 4 then slot = 4 end
+    if self.qhequipMakeIndex == 0 then
+        SL:ShowSystemTips("请先放入武器/装备！")
+        return
+    end
+    local stoneId = self.hcStoneIds and self.hcStoneIds[slot] or 0
+    local stoneMake = self.hcStoneMakeIds and self.hcStoneMakeIds[slot] or 0
+    if (not stoneId or stoneId == 0) and slot == 1 then
+        stoneId = self.qhitem3 or 0
+        stoneMake = self.qhitem3Makeid or 0
+    end
+    if not stoneId or stoneId == 0 or not stoneMake or stoneMake == 0 or stoneMake == "0" then
+        SL:ShowSystemTips("请先在合成石" .. slot .. "放入合成石！")
+        return
+    end
     if self:IsQhBtnInCd() then return end
     if not self:TryLockReq() then return end
     if not self:TryStartQhBtnCd() then
         self:UnlockReqLock()
         return
     end
-    self:SaveHCSnapshot()
+    self:SetHcActiveSlot(slot)
+    self:SaveHCSnapshot(slot)
     local EquipDuanZaoData = SL:RequireFile("FGUILayout/A_EquipDuanZao/EquipDuanZaoData")
     EquipDuanZaoData:RequestHeCheng({
-        self.qhitem1, self.qhitem2, self.qhitem3,
-        self.qhequipMakeIndex, self.qhitem3Makeid,
-        self.checkBoxIsSelected.selectedIndex, self.isbag
+        self.qhitem1, self.qhitem2, stoneId,
+        self.qhequipMakeIndex, stoneMake,
+        self.checkBoxIsSelected.selectedIndex, self.isbag,
+        slot - 1
     })
 end
 
@@ -1062,16 +1305,15 @@ end
 -----------------------------------------------------------------------
 --- SaveHCSnapshot: 合成前保存槽位快照
 -----------------------------------------------------------------------
-function EquipDuanZao:SaveHCSnapshot()
+function EquipDuanZao:SaveHCSnapshot(slot)
     if self.pageControlle.selectedIndex ~= 0 then return end
     if self.qhequipMakeIndex == 0 then return end
+    slot = tonumber(slot) or (self.hcActiveSlot or 1)
     self._hcSnap = {
         makeIndex = self.qhequipMakeIndex,
         isbag = self.isbag or 0,
         stdMode = self.selectEquipStdMode,
-        qhequiplv = self.qhequiplv or 0,
-        qhitem1 = self.qhitem1 or 0,
-        qhitem3 = self.qhitem3 or 0,
+        slot = slot,
         useYuanbao = self.checkBoxIsSelected and self.checkBoxIsSelected.selectedIndex or 0,
     }
 end
@@ -1094,44 +1336,31 @@ function EquipDuanZao:SaveFYSnapshot()
 end
 
 -----------------------------------------------------------------------
---- ShowHCStoneInSlot: 合成页回填合成石(背包找同款)
+--- ShowHCStoneInSlot: 合成页回填合成石(背包找同款)，默认回填到指定/当前槽
 -----------------------------------------------------------------------
-function EquipDuanZao:ShowHCStoneInSlot(itemID)
+function EquipDuanZao:ShowHCStoneInSlot(itemID, slot)
     itemID = tonumber(itemID) or 0
     if itemID == 0 then return end
     if not EquipQHItemTab[itemID] or EquipQHItemTab[itemID].itemtype ~= 3 then return end
     local makeIndex = self:FindBagMakeIndexByItemId(itemID)
     if not makeIndex then return end
-    local itemData = SL:GetValue("ITEM_DATA", itemID)
-    if not itemData then return end
-    self.qhitem3 = itemID
-    self.qhitem3Makeid = makeIndex
-    local extData = {}
-    extData.hideTip = false
-    extData.itemTipData = { isEquipQH = false }
-    extData.clickCallback = false
-    extData.doubleClickCallback = false
-    extData.bgVisible = false
-    local itemobj = ItemUtil:ItemShow_Create(itemData, self.xzqhitem1.itemRoot, extData)
-    if itemobj and itemobj.hideArrow then
-        itemobj:hideArrow()
-    end
-    FGUI:setVisible(self.xzqhitem1.itemRoot, true)
+    slot = tonumber(slot) or (self.hcActiveSlot or 1)
+    self:ShowHcStoneInSlot(slot, itemID, makeIndex)
 end
 
 -----------------------------------------------------------------------
---- TryAutoReinsertHC: 合成成功/失败后自动重新放入
+--- TryAutoReinsertHC: 合成结果刷新（无「重新放入」：保留装备，清本次石槽+幸运符）
 -----------------------------------------------------------------------
-function EquipDuanZao:TryAutoReinsertHC()
+function EquipDuanZao:TryAutoReinsertHC(data)
     local snap = self._hcSnap
     self._hcSnap = nil
     if not snap then
         self:clearequip()
         return
     end
-    if not self.chkReinsertCtrl or self.chkReinsertCtrl.selectedIndex ~= 1 then
-        self:clearequip()
-        return
+    local usedSlot = tonumber(snap.slot) or 1
+    if data and data.slotIndex ~= nil then
+        usedSlot = tonumber(data.slotIndex) + 1
     end
     local itemData
     if snap.isbag == 0 then
@@ -1143,7 +1372,7 @@ function EquipDuanZao:TryAutoReinsertHC()
         self:clearequip()
         return
     end
-    local newHclv = snap.qhequiplv
+    local newHclv = 0
     if itemData.Values then
         for j = 1, #itemData.Values do
             if itemData.Values[j]['Id'] == 2 then
@@ -1152,28 +1381,17 @@ function EquipDuanZao:TryAutoReinsertHC()
             end
         end
     end
-    local maxHc = ItemEquip_cfg[itemData.ID] and ItemEquip_cfg[itemData.ID].SyntheticStone or 0
-    if newHclv >= maxHc then
-        self:clearequip()
-        return
-    end
     self.qhequipMakeIndex = snap.makeIndex
     self.isbag = snap.isbag
     self.selectEquipStdMode = snap.stdMode
     self.qhequiplv = newHclv
-    self:clearitem1()
-    self:clearitem2()
-    self:clearitem3()
     self:addequipshow({ index = 0 })
-    if snap.qhitem1 and snap.qhitem1 > 0 then
-        self:ReinsertQHMaterial(snap.qhitem1)
-    end
-    if snap.qhitem3 and snap.qhitem3 > 0 then
-        self:ShowHCStoneInSlot(snap.qhitem3)
-    end
+    self:ClearHcStoneSlot(usedSlot)
+    self:clearitem1()
     if self.checkBoxIsSelected and snap.useYuanbao == 1 then
         FGUI:Controller_setSelectedIndex(self.checkBoxIsSelected, 1)
     end
+    self:SetHcActiveSlot(usedSlot)
     self:succfont()
 end
 
@@ -1536,12 +1754,19 @@ function EquipDuanZao:upitem1num(itemid,shanType)
             FGUI:setVisible(self.xzitem2.itemRoot, true)
             self:setSlotCloseVisible(self.xzitem2, true)
         elseif itemType == 3 then   -- 合成石 
-            extData.itemTipData = bagequiplist[self.page2selectindex+1]
-            local itemobj = ItemUtil:ItemShow_Create(itemData, self.xzqhitem1.itemRoot, extData)
-            self.qhitem3 = itemid
-            self.qhitem3Makeid = bagequiplist[self.page2selectindex+1].MakeIndex
-            FGUI:setVisible(self.xzqhitem1.itemRoot, true)
-            self:setSlotCloseVisible(self.xzqhitem1, true)
+            local makeIndex = bagequiplist[self.page2selectindex+1] and bagequiplist[self.page2selectindex+1].MakeIndex or 0
+            if self.pageControlle.selectedIndex == 0 then
+                local slot = self.hcActiveSlot or 1
+                self:ShowHcStoneInSlot(slot, itemid, makeIndex)
+                self:SetHcActiveSlot(slot)
+            else
+                extData.itemTipData = bagequiplist[self.page2selectindex+1]
+                local itemobj = ItemUtil:ItemShow_Create(itemData, self.xzqhitem1.itemRoot, extData)
+                self.qhitem3 = itemid
+                self.qhitem3Makeid = makeIndex
+                FGUI:setVisible(self.xzqhitem1.itemRoot, true)
+                self:setSlotCloseVisible(self.xzqhitem1, true)
+            end
         elseif itemType == 5 then   -- 强化石 
             FGUI:setVisible(self.xzqhitem1.itemRoot, true)
             FGUI:setVisible(self.xzqhitem2.itemRoot, true)
@@ -1624,9 +1849,24 @@ end
 -----------------------------------------------------------------------
 function EquipDuanZao:succfont()
     local basesuc = 0
+    local absRate = 0
+    local rateSlot = (self.hcActiveSlot or 1) - 1
+    if self.pageControlle.selectedIndex == 0 then
+        -- 合成：按当前选中孔显示绝对成功率
+        local page = self.pageControlle.selectedIndex + 1
+        local hcIdx = equippos2[page] and equippos2[page][self.selectEquipStdMode]
+        if hcIdx and EquipHCTab[hcIdx] and EquipHCTab[hcIdx]['EquipHCRatio_arr'] then
+            local rateVal = EquipHCTab[hcIdx]['EquipHCRatio_arr'][rateSlot + 1] or 0
+            absRate = math.floor(rateVal / 100)
+        end
+    end
     if EquipQHItemTab[self.qhitem1] then
         local minlv, maxlv = EquipQHItemTab[self.qhitem1]['level_arr'][1] or 0, EquipQHItemTab[self.qhitem1]['level_arr'][2] or 999
-        if self.qhequiplv >= minlv and self.qhequiplv <= maxlv and EquipQHItemTab[self.qhitem1]['addsuccess'] then
+        local cmpLv = self.qhequiplv
+        if self.pageControlle.selectedIndex == 0 then
+            cmpLv = rateSlot
+        end
+        if cmpLv >= minlv and cmpLv <= maxlv and EquipQHItemTab[self.qhitem1]['addsuccess'] then
             basesuc = basesuc + EquipQHItemTab[self.qhitem1]['addsuccess']
         end
     end
@@ -1652,8 +1892,13 @@ function EquipDuanZao:succfont()
         if self.checkBoxIsSelected.selectedIndex == 1 then
             basesuc = basesuc + gxcgl
         end
-        FGUI:GTextField_setText(self.rightbg.costfont3, "成功率加成：" .. basesuc .. "%")
-        FGUI:GTextField_setText(self.rightbg.costfont1, "使用" .. gxyb .. "元宝提升" .. gxcgl .. "%成功率")
+        if self.pageControlle.selectedIndex == 0 then
+            FGUI:GTextField_setText(self.rightbg.costfont3, "成功率：" .. (absRate + basesuc) .. "%")
+            FGUI:GTextField_setText(self.rightbg.costfont1, "消耗：" .. gxyb .. "元宝\n成功率：+" .. gxcgl .. "%")
+        else
+            FGUI:GTextField_setText(self.rightbg.costfont3, "成功率加成：" .. basesuc .. "%")
+            FGUI:GTextField_setText(self.rightbg.costfont1, "使用" .. gxyb .. "元宝提升" .. gxcgl .. "%成功率")
+        end
     end
     FGUI:GTextField_setText(self.rightbg.costfont4, "")
     -- 更新右侧银两消耗显示 ItemEquip_cfg

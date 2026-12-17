@@ -714,7 +714,7 @@ local function checkHcStoneEquipLevel(actor, hcsid, equipItemId)
     return true
 end
 
--- 合成
+-- 合成（支持指定孔位镶嵌/覆盖替换；未传 slotIndex 时保持旧版顺序填下一空孔）
 function EquipDuanZao.hecheng(actor, data)
     local equipmakeIndex = tostring(data[4])
     local xhitemid = tonumber(data[1])
@@ -722,6 +722,7 @@ function EquipDuanZao.hecheng(actor, data)
     local xhitemid3 = tonumber(data[3]) or 0
     local xhitem3makeIndex = tostring(data[5])
     local gxybxh = tonumber(data[6])
+    local slotIndex = data[8] ~= nil and tonumber(data[8]) or nil
     if equipmakeIndex == "0" then
         return
     end
@@ -729,20 +730,16 @@ function EquipDuanZao.hecheng(actor, data)
         sendmsg(actor, 9, "请选择合成石道具！")
         return
     end
-    -- linkitembymakeindex(actor, xhitem3makeIndex)
-    -- local hcattrid = custitemattinfo(actor, "-1_0_1_ID")  --合成石属性id
-    -- local hcattrvalue = custitemattinfo(actor, "-1_0_1_VALUE")  --合成石属性id
     local itemObj = itemobjbymakeindex(actor, xhitem3makeIndex)
     local hcsid = tonumber(getiteminfo(itemObj, "INDEX"))
     
     local equipObj = itemobjbymakeindex(actor, equipmakeIndex)
-    local qhlv = tonumber(getiteminfo(equipObj, "INTVALUE0") or 0) -- 强化等级
-    -- if qhlv > 0 then
-    --     sendmsg(actor, 9, "已强化道具不能合成！")
-    --     return
-    -- end
     linkitembymakeindex(actor, equipmakeIndex)
     local itemid = tonumber(getiteminfo(equipObj, "INDEX") or 0)
+    if not EquipQHItemTab[hcsid] then
+        sendmsg(actor, 9, "请选择合成石道具！")
+        return
+    end
     if EquipQHItemTab[hcsid].limitLevel then
         local need = ItemEquip_cfg[itemid]['Need'] or ""
         local lvdata = Strsplit(need, "#")
@@ -770,13 +767,31 @@ function EquipDuanZao.hecheng(actor, data)
         return
     end
     local hclv = tonumber(getiteminfo(equipObj, "INTVALUE2") or 0)  --已镶嵌合成石数量
-    local nextlv = hclv+1
     local hccnum = ItemEquip_cfg[itemid]['SyntheticStone'] or 0
-    if nextlv > hccnum then
-        sendmsg(actor, 9, "已达到当前装备合成槽上限！")
-        return
+    local isReplace = false
+    local targetSlot = hclv  -- 默认：下一空孔（0-based）
+    if slotIndex ~= nil then
+        if slotIndex < 0 or slotIndex > 3 or (hccnum > 0 and slotIndex >= hccnum) then
+            sendmsg(actor, 9, "请选择正确的合成孔位！")
+            return
+        end
+        if slotIndex < hclv then
+            isReplace = true
+            targetSlot = slotIndex
+        elseif slotIndex == hclv then
+            targetSlot = slotIndex
+        else
+            sendmsg(actor, 9, "请先按顺序合成前面的孔位！")
+            return
+        end
     end
-    --xhitemid3 = 2013
+    local rateIndex = targetSlot + 1
+    if not isReplace then
+        if rateIndex > hccnum then
+            sendmsg(actor, 9, "已达到当前装备合成槽上限！")
+            return
+        end
+    end
     if not EquipQHItemTab[xhitemid3] then
         sendmsg(actor, 9, "请选择合成石道具！")
         return
@@ -784,18 +799,17 @@ function EquipDuanZao.hecheng(actor, data)
     -- 银两消耗 ItemEquip_cfg
     if ItemEquip_cfg[itemid] and ItemEquip_cfg[itemid]['SynthesisCost'] then
         local needYL = ItemEquip_cfg[itemid]['SynthesisCost'] or 0
-        local name, num = Player.checkItemNumByTable(actor, {{1,needYL}})       -- 判断银两数量
-        if name then    -- 数量不足
+        local name, num = Player.checkItemNumByTable(actor, {{1,needYL}})
+        if name then
             sendmsg(actor, 9, "" .. name .. "不足")    
             return
         end
     end
     
-    -- 播放音效id 音效index 职业 职业音效index
     local soundID,soundIndex,soundGender,soundGenderIndex = 0,0,gender(actor),0
     
     local sum = math.random(1,10000)
-    local basesuc = EquipHCTab[posindex]['EquipHCRatio_arr'][nextlv]
+    local basesuc = EquipHCTab[posindex]['EquipHCRatio_arr'][rateIndex] or 0
     if gxybxh == 1 then
         local ybnum = getItemNum(actor,"元宝")
         local needyb = EquipHCTab[posindex]['addsucc_arr'][1]
@@ -806,52 +820,45 @@ function EquipDuanZao.hecheng(actor, data)
         delItemNum(actor,"元宝",needyb)
         basesuc = basesuc+EquipHCTab[posindex]['addsucc_arr'][2]
     end
-    -- delitembymakeindex(actor, xhitem3makeIndex)
     Player.takeItemByTable(actor, {{hcsid,1}})
-    -- 银两消耗 ItemEquip_cfg
     if ItemEquip_cfg[itemid] and ItemEquip_cfg[itemid]['SynthesisCost'] then
         local needYL = ItemEquip_cfg[itemid]['SynthesisCost'] or 0
         Player.takeItemByTable(actor, {{1,needYL}})
     end
-    if EquipQHItemTab[xhitemid] then   --幸运符道具
+    if EquipQHItemTab[xhitemid] then   --幸运符道具（按目标孔位判定）
         local minlv,maxlv = EquipQHItemTab[xhitemid]['level_arr'][1],EquipQHItemTab[xhitemid]['level_arr'][2]
-        if hclv >= minlv and hclv <= maxlv then
+        if targetSlot >= minlv and targetSlot <= maxlv then
             delItemNum(actor,xhitemid,1)
             if EquipQHItemTab[xhitemid]['addsuccess'] then
                 basesuc = basesuc+EquipQHItemTab[xhitemid]['addsuccess']*100
             end
         end
     end
-    local luckySuc = getLogin_luckyAddSuc(actor,1)	-- 有没有合成运势
+    local luckySuc = getLogin_luckyAddSuc(actor,1)
     basesuc = basesuc+luckySuc
-    -- 检测是否有 无极金尊符 升级加成
     local attrSuc = (abil(actor, 153)/100) or 0
     basesuc = basesuc + attrSuc
     
     GameEvent.push(EventCfg.onHeCheng, actor, sum > basesuc)    
     
-    -- 是否pc
     local ispc = clientflag(actor) == 1
     
     if sum > basesuc then
-        sendmsg(actor, 9, "镶嵌合成石失败！")
-        --sendmymsg(actor, 10015, 0, 0, 0, "" )
+        sendmsg(actor, 9, isReplace and "合成石替换失败！" or "镶嵌合成石失败！")
         if ispc then
-            Message.sendmsgEx(actor, "PcEquipDuanZao","UpdataHC",{param1=0})
+            Message.sendmsgEx(actor, "PcEquipDuanZao","UpdataHC",{param1=0, slotIndex=targetSlot})
             Message.sendmsgEx(actor, "PcEquipDuanZao", "PlayFailEffect")
         else
-            Message.sendmsgEx(actor, "EquipDuanZao","UpdataHC",{param1=0})
+            Message.sendmsgEx(actor, "EquipDuanZao","UpdataHC",{param1=0, slotIndex=targetSlot})
             Message.sendmsgEx(actor, "EquipDuanZao", "PlayFailEffect")
         end
-        -- 播放音效
         soundGenderIndex = soundGender*2+2
         soundIndex = math.random(1,#EquipQHTab[1]['sound'][soundGenderIndex])
         soundID = EquipQHTab[1]['sound'][soundGenderIndex][soundIndex]
         playsound(actor, soundID, 1, 0)
         return
     else
-        sendmsg(actor, 9, "镶嵌合成石成功！")
-        -- 播放音效
+        sendmsg(actor, 9, isReplace and "合成石替换成功！" or "镶嵌合成石成功！")
         soundGenderIndex = soundGender*2+1
         soundIndex = math.random(1,#EquipQHTab[1]['sound'][soundGenderIndex])
         soundID = EquipQHTab[1]['sound'][soundGenderIndex][soundIndex]
@@ -863,32 +870,21 @@ function EquipDuanZao.hecheng(actor, data)
         end
     end
     
-    
-    -- nextlv = 16
-    -- changecustomitemtext(actor, -1, 2, "[合成石]")
-    -- 镶嵌宝石
-    setinlay(actor, equipObj, nextlv-1, "+", hcsid, 1, true)
-    changeitemaddvalue(actor, equipObj, 2, "=", nextlv)  --已镶嵌数
-    
-    -- 属性刷新
-    -- changecustomitemabil(actor, -1, 2, hclv, hcattrid, hcattrvalue)
-    updateitemtoclient(actor,equipObj)  -- 将修改后的属性刷新到客户端
-    
-    --sendmymsg(actor, 10015, 1, 0, 0, "" )
-    if nextlv == hccnum then
-        if ispc then
-            Message.sendmsgEx(actor, "PcEquipDuanZao","UpdataHC",{param1=1})
-        else
-            Message.sendmsgEx(actor, "EquipDuanZao","UpdataHC",{param1=1})
-        end
+    if isReplace then
+        setinlay(actor, equipObj, targetSlot, "-", 0)
+        setinlay(actor, equipObj, targetSlot, "+", hcsid, 1, true)
     else
-        if ispc then
-            Message.sendmsgEx(actor, "PcEquipDuanZao","UpdataHC",{param1=0})
-        else
-            Message.sendmsgEx(actor, "EquipDuanZao","UpdataHC",{param1=0})
-        end
+        setinlay(actor, equipObj, targetSlot, "+", hcsid, 1, true)
+        changeitemaddvalue(actor, equipObj, 2, "=", hclv + 1)
     end
+    updateitemtoclient(actor,equipObj)
     
+    -- param1=0：保留面板并由客户端按槽回填；替换不改变孔数，不再强制清空
+    if ispc then
+        Message.sendmsgEx(actor, "PcEquipDuanZao","UpdataHC",{param1=0, slotIndex=targetSlot})
+    else
+        Message.sendmsgEx(actor, "EquipDuanZao","UpdataHC",{param1=0, slotIndex=targetSlot})
+    end
 end
 
 --组合
