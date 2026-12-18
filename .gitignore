@@ -108,6 +108,8 @@ desktop.ini
 /Mirserver/Mir200/Output/
 /Mirserver/Mir200/UserData/
 /Mirserver/Mir200/Envir/QuestDiary/inifile/
+# 运行期生成的本地数据，不参与版本管理
+/Mirserver/Mir200/Envir/QuestDiary/inifile/ItemLimit.ini
 /Mirserver/Mir200/OffLinMsg.ini
 /Mirserver/Mir200/Map/102311.map
 
@@ -118,6 +120,8 @@ desktop.ini
 /Mirserver/Config.Json
 /Mirserver/*.dll
 /Mirserver/*.exe
+# 数据库附带的 exe（约 50 MB），不参与版本管理
+/Mirserver/JMySql.exe
 /Mirserver/*.bat
 /Mirserver/*.doc
 /Mirserver/引擎说明书文档.txt
